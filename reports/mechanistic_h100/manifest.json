@@ -1,0 +1,153 @@
+{
+  "schema_version": 1,
+  "program": "mechanistic-h100",
+  "generated_at_utc": "2026-11-09T17:08:22.857733+00:00",
+  "status": "NEGATIVE_BOUNDED_RESULT",
+  "commits": {
+    "benchmark": "5982abb",
+    "twin_prototype": "2a0ed4f",
+    "head_at_manifest_generation": "92c83d336eb04bb65a5c8369ce06e029b96ba011",
+    "dirty_state_at_generation": [
+      "?? reports/mechanistic_h100/manifest.json"
+    ]
+  },
+  "environment": {
+    "manifest_generation": {
+      "hostname": "DESKTOP-C2MF2DI",
+      "platform": "Windows-10-10.0.19045-SP0",
+      "python": "3.13.5",
+      "numpy": "2.3.1",
+      "pandas": "2.3.3",
+      "scikit_learn": "1.9.1",
+      "torch": "2.7.1+cpu"
+    },
+    "official_run": {
+      "hostname": "train-h100-02-0-0",
+      "python": "3.12.3",
+      "numpy": "1.26.4",
+      "pandas": "2.2.3",
+      "scikit_learn": "1.6.1",
+      "torch": "2.8.0a0+5228986c39.nv25.06",
+      "compute": "H100 pod; CPU closed-form ridge"
+    }
+  },
+  "inputs": {
+    "baskoylu_2026": {
+      "doi": "doi:10.5061/dryad.w9ghx3g4v",
+      "license": "CC0-1.0",
+      "n_animals": 27,
+      "frames_per_animal": 1600,
+      "per_file_sha256": {
+        "2023-03-30-01": "2dc5ab7376e6836ae1c01e79d8bfae3de20096ccce72630b3fb91a71411ef76c",
+        "2023-06-21-01": "d62e60bc19e36f6d54e2d9788aba87d92fe4de9b459e31de13c99354b01d1ce5",
+        "2023-06-23-08": "f41592615ac7eefd6edb5401f4e4cd16f442329860bba132a4c8bdffb89d17bb",
+        "2023-06-29-01": "691accf6aea0544d9489d450735b6943f30070cadec3d21a27e8258213a55e2e",
+        "2023-06-29-13": "05bbbc61001c9aa87e5e1501858d32bffa67aa496d03becc2826dcd19c90f486",
+        "2023-07-14-08": "bb218f3c2f208a7fb077de82a4291f210a230ce6f0b982509c98f9547efb80e4",
+        "2023-07-14-14": "b4f2121e1cc1a984752881147c1a50a3cc507ef27341c20f39b5ce6005f79b5a",
+        "2023-07-27-01": "4c7673d5d7d5d85aba5bf28f7beb2b4f99a28c5df4b4149f879e0c637852267a",
+        "2023-07-27-08": "250b1e49558ee2f715ddf01cfbb09ee9f4c6d55a750975ae858336a87fc016da",
+        "2023-08-08-07": "d927212f9ec5a9ed0cc4e8226c2b5ddf445df5c028f90d3f1439c25db18b6f19",
+        "2023-08-14-01": "70b9c13f18ba3fe93afbee7aac8734ae6a637354a05ad4fa1f56ce19e2d7213e",
+        "2023-08-15-01": "8b5a4b4d4106c38677600427c09a123ce5fd9b32d55317a5dcec4a67fbd21100",
+        "2023-08-16-01": "524e2b41ad7dea71ca4177d5b4b99051cd3527819518df10039d7f166cb93883",
+        "2023-08-21-01": "da16357e7a60ac69a863ff6dd107b8f0c5e6c7c6548ef01b994fd31f42552d37",
+        "2023-09-07-01": "9853291781c2b9147c8e483dddae67617feb1b7f98fc122bed1680b3a2cb668a",
+        "2023-09-14-01": "2d556c12e9c319052270e50138925f46b906db503b6af922761bd8e4837a98d4",
+        "2023-09-25-01": "0d22de3e8743788e952fa73b1f14e1a84e4ae6e7725bd8d5409c5db725c5fe74",
+        "2023-10-05-01": "360c22200c15bed7a25ee9a6d3804efa2409bc733dec4b4ffa99b2c3f089543d",
+        "2023-12-11-01": "bbdaf02e7581ef16e506b111e769c3fc60583d5e465a7d757439d6608448e2fe",
+        "2024-02-01-07": "324864ac8805498c840f251a11227dd502502561f72f61e79d24cb5fa25348fe",
+        "2024-05-22-15": "f88e637b46f3f01ad42a5888e9d5d18130c607fcc365d9ce0e9fa28700fbc317",
+        "2024-05-22-21": "29cf670e39e62d5812326e1952c5e8a7f25611ea7878e502ac31c4e028366297",
+        "2024-05-28-02": "e1dae4bb36228b8a6aa3d12f2d1fca707fb5d567e8044daa7985e49085fc4477",
+        "2024-05-28-10": "6d6fdb4f2349d4d4d11dd27de02646db78526cae7919ea9483ca9d63517f43c9",
+        "2024-06-18-01": "2cbba506ac67a1bbb7e8f8a93cf165486776993486ea451261842e5c9a9f0a15",
+        "2024-06-18-07": "e46e91fd48c039869daf8accbce4ea4cc84cda7e260f9ee55aacbb5dfafb3acb",
+        "2024-06-18-12": "81402bbb58d401215292caca0521bdd3936467fa40b144d543fe7a2a8b165083"
+      }
+    },
+    "randi_2023_archive": {
+      "path": "data/raw/randi2023/exported_data.tar.gz",
+      "sha256": "d6e7b3d93175b40b7ae17bde2182835e9c2144388142c522ee9be3832f6ce836"
+    },
+    "connectome": {
+      "path": "references/external/aconnectome_witvliet_2020_8_utf8.csv",
+      "sha256": "04877a54cefa992c94e12a4ec305af382789d6a93c027295d171da8da060fbfe",
+      "note": "Hash verified in the main checkout; the reference table is untracked in the isolated worktree but present on the pod."
+    },
+    "files_hashed_in_worktree": {
+      "data/raw/baskoylu2026/neuropal_labels.tsv": "not_present",
+      "references/external/aconnectome_witvliet_2020_8_utf8.csv": "not_present"
+    }
+  },
+  "commands": {
+    "phase_a": "PYTHONPATH=src python scripts/mechanistic_audit.py --data-dir data/raw/baskoylu2026/files --labels data/raw/baskoylu2026/neuropal_labels.tsv --connectome references/external/aconnectome_witvliet_2020_8_utf8.csv --out reports/mechanistic_h100",
+    "phase_b": "PYTHONPATH=src python scripts/mechanistic_benchmark.py --data-dir data/raw/baskoylu2026/files --labels data/raw/baskoylu2026/neuropal_labels.tsv --connectome references/external/aconnectome_witvliet_2020_8_utf8.csv --out reports/mechanistic_h100 --n-boot 2000 --source-head 5982abb",
+    "phase_c": "PYTHONPATH=src python scripts/phase2a_optogenetic_benchmark.py --rebuild-table",
+    "phase_d": "PYTHONPATH=src python scripts/mechanistic_twin_prototype.py --data-dir data/raw/baskoylu2026/files --labels data/raw/baskoylu2026/neuropal_labels.tsv --connectome references/external/aconnectome_witvliet_2020_8_utf8.csv --out reports/mechanistic_h100"
+  },
+  "outputs": {
+    "reports/mechanistic_h100/summary.json": {
+      "sha256": "142bcb3debcdace56ef7f12b0f1897acb2ee41cf090db4fe95ae3ecf0131c1ce",
+      "bytes": 14761
+    },
+    "reports/mechanistic_h100/data_foundation.json": {
+      "sha256": "6d3314498d4ed8a0d678b04a34eb9b5556e969475c06f26737d6b97523c496b0",
+      "bytes": 14880
+    },
+    "reports/mechanistic_h100/dataset_audit.json": {
+      "sha256": "7c4b30b7bbb04ddb933201e2ed6136bf0fbbefb3f60173bebf5cdad05b7c6293",
+      "bytes": 7731
+    },
+    "reports/mechanistic_h100/metrics.csv": {
+      "sha256": "404897b108445b2f8bd904508db1b372b72af50d4c8c8cf5318866eae2baf563",
+      "bytes": 2916
+    },
+    "reports/mechanistic_h100/test_predictions.npz": {
+      "sha256": "1a7c6d4897f30d13c78e97f5671a51fc2ea0a0a14fe0dbf41440f39a38c70cb5",
+      "bytes": 21307446
+    },
+    "reports/mechanistic_h100/models.npz": {
+      "sha256": "40990a293c0e20142ab7acd8efc62552e538590a03ff58c4034b9b23953b83fa",
+      "bytes": 44354
+    },
+    "reports/mechanistic_h100/twin_prototype.json": {
+      "sha256": "73cca8493c3cab4f3e70855c9a422428f57057504872f431a6745dad39715e0f",
+      "bytes": 1795
+    },
+    "reports/mechanistic_h100/figures/primary_h20.png": {
+      "sha256": "5ee77ce5d180604e32ee15ba900d8ba1662f7371d9fa1dfe536cd3fda9fb53f2",
+      "bytes": 51263
+    },
+    "reports/mechanistic_h100/figures/twin_prototype.png": {
+      "sha256": "a34e958000d72bb5660eb341def6d2f9f4a0b7f47ac696560a8520100852a488",
+      "bytes": 57624
+    },
+    "reports/mechanistic_h100/phase_c/benchmark_aggregate_response.csv": {
+      "sha256": "037a11b4cedabe11c46bf5296e1d12302baf5bb83d6f8f69932a18ff4c3da2ba",
+      "bytes": 4479
+    },
+    "reports/mechanistic_h100/phase_c/benchmark_aggregate_response_residual.csv": {
+      "sha256": "f2641e02ccd749e5b0f66085d5bca6aeb3e646d57c994792b1d60f99a3bdeefc",
+      "bytes": 4502
+    },
+    "reports/mechanistic_h100/phase_c/randi_coverage.json": {
+      "sha256": "dcb9a104694a1791385fb20d35aa625f4f1bb184094ce89c889e2107ca05b6d0",
+      "bytes": 9622
+    },
+    "reports/mechanistic_h100/phase_c/response_reliability.json": {
+      "sha256": "56c168a6aca5dd9577d44f770e6b9810c1fd33cd6427f68c4f9dbb25cc54de2f",
+      "bytes": 791
+    }
+  },
+  "test_access_disclosure": "An exploratory local run on the same split preceded protocol freeze; the pod run is a protocol-frozen replication, not a pristine first-look confirmatory test. No model or endpoint was changed after test.",
+  "claims": {
+    "mechanistic_simulation": false,
+    "validated_connectome_model": false,
+    "digital_twin": false,
+    "causal_validation": false,
+    "predictive_negative_result": true
+  },
+  "secrets": "No SSH keys, tokens, or private credentials are stored in this manifest."
+}
