@@ -1,0 +1,62 @@
+{
+  "generated_at_utc": "2026-11-09T17:02:34.861181+00:00",
+  "status": "PROTOTYPE_ONLY_NOT_A_VALIDATED_DIGITAL_TWIN",
+  "protocol": {
+    "question": "Does online observation of a subset of cells improve prediction of the unobserved remainder relative to open-loop rollout?",
+    "observe_fraction": 0.5,
+    "ridge": 0.01,
+    "test_animals": [
+      "2023-06-23-08",
+      "2023-07-14-14",
+      "2023-08-16-01",
+      "2023-12-11-01",
+      "2024-02-01-07"
+    ],
+    "seed": 17,
+    "warning": "State estimation only; no perturbation, no causal claim."
+  },
+  "per_animal": {
+    "2023-06-23-08": {
+      "mse_open_loop": 0.9617682319946118,
+      "mse_assimilated": 1.0154917515512811,
+      "improvement": -0.05585911217430417,
+      "n_observed": 24,
+      "n_hidden": 25
+    },
+    "2023-07-14-14": {
+      "mse_open_loop": 0.9668323253714098,
+      "mse_assimilated": 0.9311179698352483,
+      "improvement": 0.03693955466625698,
+      "n_observed": 22,
+      "n_hidden": 22
+    },
+    "2023-08-16-01": {
+      "mse_open_loop": 0.9820810930469193,
+      "mse_assimilated": 1.0023779088112872,
+      "improvement": -0.020667148474874608,
+      "n_observed": 23,
+      "n_hidden": 23
+    },
+    "2023-12-11-01": {
+      "mse_open_loop": 1.603146188181264,
+      "mse_assimilated": 1.5911366679770846,
+      "improvement": 0.0074912196359360195,
+      "n_observed": 24,
+      "n_hidden": 23
+    },
+    "2024-02-01-07": {
+      "mse_open_loop": 0.7088230230899649,
+      "mse_assimilated": 0.7052037720313555,
+      "improvement": 0.005106000991378701,
+      "n_observed": 24,
+      "n_hidden": 23
+    }
+  },
+  "summary": {
+    "mean_improvement": -0.005397897071121416,
+    "ci_low": -0.034743933954646436,
+    "ci_high": 0.01952854703196647,
+    "n_animals": 5,
+    "n_positive": 3
+  }
+}

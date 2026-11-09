@@ -55,9 +55,8 @@ def main() -> None:
         "coverage": coverage,
         "cell_presence": dict(sorted(cell_presence.items())),
         "connectome": {
-            "cells_in_connectome": int(
-                np.count_nonzero(np.triu(dataset.adjacency, 1) + np.tril(dataset.adjacency, -1))
-            ),
+            "off_diagonal_pairs": int(np.count_nonzero(np.triu(dataset.adjacency, 1))),
+            "directed_nonzero_entries": int(np.count_nonzero(dataset.adjacency)),
             "support_entries": int(dataset.mask.sum()),
             "support_density": float(dataset.mask.mean()),
             "chemical_nonzero": int(np.count_nonzero(dataset.chemical)),
