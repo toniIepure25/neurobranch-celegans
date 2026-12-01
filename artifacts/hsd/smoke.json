@@ -1,0 +1,131 @@
+{
+  "experiment": "hsd_switching_var_smoke",
+  "synthetic_only": true,
+  "warning": "Synthetic code check; not biological evidence and not a causal intervention.",
+  "config": {
+    "n_neurons": 16,
+    "dz": 4,
+    "n_bases": 2,
+    "hidden": 32,
+    "basis_rank": 4,
+    "kernel_length": 12,
+    "rollout_steps": 3,
+    "kl_weight": 0.001,
+    "epochs": 200,
+    "seed": 11
+  },
+  "dataset": {
+    "generator": "switching_var",
+    "n_steps": 2000,
+    "n_neurons": 16,
+    "n_states": 2,
+    "mean_dwell": 180,
+    "split": {
+      "train": 1400,
+      "val": 200,
+      "test": 400
+    },
+    "test_starts": [
+      20,
+      72,
+      125,
+      177,
+      230,
+      282,
+      335,
+      388
+    ],
+    "standardized": true,
+    "context_switch_count": 4
+  },
+  "results": {
+    "context_dependent": {
+      "r2": {
+        "1": 0.12929648373242275,
+        "5": -0.3405785696957446,
+        "10": -0.018253895287215105
+      },
+      "crps": {
+        "1": 0.60982722650715,
+        "5": 0.7366366878270257,
+        "10": 0.7858566939758234
+      },
+      "mse": {
+        "1": 0.5541215776689394,
+        "5": 0.816263952565812,
+        "10": 0.9244559809369151
+      },
+      "energy_score": {
+        "1": 2.917156516567588,
+        "5": 3.5062489850115,
+        "10": 3.741792555016011
+      },
+      "coverage_50": {
+        "1": 0.0,
+        "5": 0.0,
+        "10": 0.0
+      },
+      "coverage_90": {
+        "1": 0.0,
+        "5": 0.0,
+        "10": 0.0234375
+      },
+      "n_parameters": 8332,
+      "train_seconds": 54.228,
+      "best_epoch": 85,
+      "best_val_loss": 1.7138099670410156
+    },
+    "no_context": {
+      "r2": {
+        "1": 0.12506668108035957,
+        "5": -0.3454950033195361,
+        "10": -0.009895841278653617
+      },
+      "crps": {
+        "1": 0.611201010231478,
+        "5": 0.7380173706794658,
+        "10": 0.7819706068360058
+      },
+      "mse": {
+        "1": 0.5568134525436806,
+        "5": 0.8192575164142883,
+        "10": 0.9168678410309743
+      },
+      "energy_score": {
+        "1": 2.9239335386063314,
+        "5": 3.512863424819394,
+        "10": 3.721432038071627
+      },
+      "coverage_50": {
+        "1": 0.0,
+        "5": 0.0,
+        "10": 0.015625
+      },
+      "coverage_90": {
+        "1": 0.0,
+        "5": 0.0,
+        "10": 0.0234375
+      },
+      "n_parameters": 8066,
+      "train_seconds": 48.735,
+      "best_epoch": 85,
+      "best_val_loss": 1.7235066890716553
+    }
+  },
+  "delta_context_minus_no_context": {
+    "r2_h1": 0.004229802652063186,
+    "r2_h5": 0.004916433623791461,
+    "r2_h10": -0.008358054008561489,
+    "crps_h10": -0.003886087139817529
+  },
+  "histories_tail": {
+    "context_dependent": {
+      "final_train_loss": 1.5711597204208374,
+      "final_val_loss": 1.880507469177246
+    },
+    "no_context": {
+      "final_train_loss": 1.5733402570088704,
+      "final_val_loss": 1.8831138610839844
+    }
+  }
+}
