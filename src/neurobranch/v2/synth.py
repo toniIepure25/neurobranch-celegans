@@ -106,6 +106,7 @@ def lowrank_sparse(n: int = 10, animals: int = 6, frames: int = 1600, *, seed: i
     U = rng.standard_normal((n, rank)) / np.sqrt(n)
     V = rng.standard_normal((rank, n)) / np.sqrt(rank)
     S = _stable_matrix(n, 0.5, rng, sparsity=0.1)
+    S = 0.5 * (S + S.T)  # symmetric sparse part: keeps the structure, avoids transient blow-up
     A = 0.5 * (U @ V) + 0.4 * S
     A = A * (0.9 / max(np.max(np.abs(np.linalg.eigvals(A))), 1e-9))
     seqs = []
@@ -121,20 +122,27 @@ def calcium_observation(n: int = 8, animals: int = 6, frames: int = 1600, *, see
     """Spike-driven latent dynamics observed through a causal exponential kernel."""
 
     rng = np.random.default_rng(seed)
-    A = _stable_matrix(n, 0.85, rng, sparsity=0.4)
+    A = _stable_matrix(n, 0.90, rng, sparsity=0.4)
     seqs, spikes_all = [], []
+    baseline = -2.2  # keeps the logistic rate in a physiological 0.03-0.35 range
     for _ in range(animals):
         s = np.zeros((frames, n))
+        s[0] = (rng.random(n) < 0.1).astype(float)
         for t in range(1, frames):
-            drive = A @ s[t - 1]
-            rate = np.maximum(drive, 0.0)
-            s[t] = (rng.random(n) < np.clip(rate, 0, 1)).astype(float)
+            drive = A @ s[t - 1] + baseline
+            rate = 1.0 / (1.0 + np.exp(-drive))  # Bernoulli-logistic point process
+            s[t] = (rng.random(n) < rate).astype(float)
         c = np.zeros((frames, n))
         for t in range(1, frames):
             c[t] = tau * c[t - 1] + s[t]
         seqs.append((c + 0.05 * rng.standard_normal(c.shape)).astype(np.float32))
         spikes_all.append(s)
-    return System("S5-calcium", seqs, {"A": A, "tau": tau, "spikes": spikes_all}, "calcium convolution; tests whether an observation model is needed")
+    return System(
+        "S5-calcium",
+        seqs,
+        {"A": A, "tau": tau, "spikes": spikes_all, "link": "bernoulli-logistic", "baseline": baseline},
+        "Bernoulli-logistic spiking dynamics observed through a causal exponential kernel",
+    )
 
 
 def observationally_equivalent_pair(n: int = 4, animals: int = 6, frames: int = 1600, *, seed: int = 5) -> tuple[System, System]:
