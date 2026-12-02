@@ -46,6 +46,9 @@ MODEL_IDS = (
     "M13",  # Koopman lift with linear dynamics
     "M14",  # temporal convolution, direct multi-horizon
     "M15",  # deep ensemble of the reduced HSD core
+    "M16",  # per-neuron AR(2), no coupling
+    "M17",  # latent switching linear dynamics (rSLDS-lite)
+    "M18",  # kernel ridge (RBF), direct heads
 )
 
 MODEL_NOTES = {
@@ -65,6 +68,9 @@ MODEL_NOTES = {
     "M13": "MLP lift to a lifted space with a single linear transition, linear decoder",
     "M14": "dilated temporal convolution over the window, direct Gaussian head per horizon",
     "M15": "deep ensemble (3 members) of the reduced HSD core, mixture predictive moments",
+    "M16": "independent per-neuron AR(2): the no-coupling null",
+    "M17": "PCA latent with K Gaussian-gated VAR(1) modes (rSLDS-lite), recursive decode",
+    "M18": "RBF kernel ridge on the lagged window with direct multi-horizon heads",
 }
 
 
@@ -878,7 +884,7 @@ def build(model_id: str, n_neurons: int, config: dict | None = None) -> Forecast
             n_bases=int(config.get("n_bases", 3)),
             epochs=int(config.get("epochs", 40)),
         )
-    if model_id in {"M12", "M13", "M14", "M15"}:
+    if model_id in {"M12", "M13", "M14", "M15", "M16", "M17", "M18"}:
         from neurobranch.v2 import models_extra
 
         if model_id == "M12":
@@ -894,6 +900,19 @@ def build(model_id: str, n_neurons: int, config: dict | None = None) -> Forecast
         if model_id == "M14":
             return models_extra.TemporalConvDirect(
                 hidden=int(config.get("hidden", 64)), epochs=int(config.get("epochs", 40))
+            )
+        if model_id == "M16":
+            return models_extra.PerNeuronAR2()
+        if model_id == "M17":
+            return models_extra.LatentSwitching(
+                latent_dim=int(config.get("latent_dim", 6)),
+                n_modes=int(config.get("n_modes", 2)),
+                em_iters=int(config.get("em_iters", 6)),
+            )
+        if model_id == "M18":
+            return models_extra.KernelRidgeDirect(
+                lookback=int(config.get("lookback", 16)),
+                max_samples=int(config.get("max_samples", 1800)),
             )
         return models_extra.DeepEnsemble(
             model_id="M09", n_neurons=n_neurons, config={**config, "n_members": int(config.get("n_members", 3))}

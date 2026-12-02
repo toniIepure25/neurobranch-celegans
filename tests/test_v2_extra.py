@@ -22,7 +22,7 @@ def _sequences(n: int = 5, frames: int = 160, neurons: int = 5, seed: int = 0):
     return seqs
 
 
-@pytest.mark.parametrize("model_id", ["M12", "M13", "M14", "M15"])
+@pytest.mark.parametrize("model_id", ["M12", "M13", "M14", "M15", "M16", "M17", "M18"])
 def test_extended_models_fit_and_predict(model_id):
     seqs = _sequences()
     model = build(model_id, seqs[0].shape[1], {"epochs": 2, "n_members": 2, "em_iters": 2})
@@ -52,9 +52,9 @@ def test_extended_models_reduce_their_training_loss(model_id):
     assert trace[-1] < trace[0]
 
 
-def test_registry_has_eighteen_models():
-    assert len(MODEL_IDS) == 18
-    assert MODEL_IDS[-4:] == ("M12", "M13", "M14", "M15")
+def test_registry_covers_m00_to_m18():
+    assert len(MODEL_IDS) == 21
+    assert MODEL_IDS[-7:] == ("M12", "M13", "M14", "M15", "M16", "M17", "M18")
     assert len(set(MODEL_IDS)) == len(MODEL_IDS)
 
 
