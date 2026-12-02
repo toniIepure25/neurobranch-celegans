@@ -96,6 +96,41 @@ def fit_var_sparse(
     return replace(fit, noise_cov=cov_struct)
 
 
+def fit_var_reduced_rank(
+    seqs: list[np.ndarray],
+    order: int = 1,
+    rank: int = 5,
+    *,
+    ridge: float = 1e-3,
+) -> VARFit:
+    """Reduced-rank VAR: ``W = U Vᵀ`` with ``rank(U) = rank(V) = r`` so that ``p·r·2N + r·N`` parameters.
+
+    Longer memory at a *fixed* parameter budget: a VAR(6) of rank 5 on 10 neurons has the same number of
+    free coefficients as a full VAR(3). The restricted estimator is obtained by truncating the singular
+    value decomposition of the unconstrained ridge solution and then re-solving the loading matrix given
+    the truncation (one alternating step). This is the standard reduced-rank regression approximation; it
+    is not the exact constrained MLE, and the residual sum of squares is therefore an upper bound on what
+    the constrained model could achieve.
+    """
+
+    fit = fit_var(seqs, order=order, ridge=ridge)
+    n, p = fit.n_neurons, fit.order
+    design, target, _ = _lagged_design(seqs, order)
+    np_lags = n * p
+    rank = int(min(max(rank, 1), min(np_lags, n)))
+    weights = fit.coef.reshape(np_lags, n)
+    u, s, vt = np.linalg.svd(weights, full_matrices=False)
+    u_r = u[:, :rank]
+    z = design @ u_r
+    loading = np.linalg.solve(z.T @ z + ridge * np.eye(rank), z.T @ target)  # rank x n
+    coef = (u_r @ loading).reshape(p, n, n)
+    resid = target - design @ (u_r @ loading) - fit.intercept
+    cov = resid.T @ resid / max(len(resid) - 1, 1)
+    out = replace(fit, coef=coef, noise_cov=0.5 * (cov + cov.T), residual_sd=np.sqrt(np.clip(np.diag(cov), 1e-12, None)))
+    out.n_free_parameters = int(rank * (np_lags + n) + n)
+    return out
+
+
 def covariance_diagnostics(fit: VARFit) -> dict[str, float]:
     """Conditioning and parameter count of the innovation covariance actually used for simulation."""
 
