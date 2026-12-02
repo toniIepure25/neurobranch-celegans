@@ -42,6 +42,10 @@ MODEL_IDS = (
     "M09",  # HSD no-context (V1 reduced core)
     "M10",  # HSD full (V1)
     "M11",  # adaptive common state with gated residual
+    "M12",  # mixture-of-experts VAR (soft switching)
+    "M13",  # Koopman lift with linear dynamics
+    "M14",  # temporal convolution, direct multi-horizon
+    "M15",  # deep ensemble of the reduced HSD core
 )
 
 MODEL_NOTES = {
@@ -57,6 +61,10 @@ MODEL_NOTES = {
     "M09": "HSD reduced core (no operator bank, no residual MLP)",
     "M10": "HSD full V1 architecture (operator bank + residual MLP)",
     "M11": "adaptive common state: operator bank + gated (near-zero init) residual MLP",
+    "M12": "soft switching between K VAR(1) experts, Gaussian gate on the observed state",
+    "M13": "MLP lift to a lifted space with a single linear transition, linear decoder",
+    "M14": "dilated temporal convolution over the window, direct Gaussian head per horizon",
+    "M15": "deep ensemble (3 members) of the reduced HSD core, mixture predictive moments",
 }
 
 
@@ -698,6 +706,39 @@ class AdaptiveCommonState(_TorchBase):
             log_var[h] = head(zs[:, i]).clamp(-8, 4)
         return mean, log_var, torch_zero()
 
+    # instrumentation ------------------------------------------------------------------
+    def diagnostics(self, past: np.ndarray) -> dict[str, float]:
+        """Measure whether the bank and the gate are actually used.
+
+        `bank_ratio` is ||z B(z)|| / ||W_base z|| averaged over the batch: if it stays
+        near zero the bank is suppressed by the parameterisation, not unhelpful. `entropy`
+        is the normalised entropy of the mixture weights (1 = uniform, 0 = collapsed).
+        """
+        torch = _torch()
+        net = self.model_
+        with torch.no_grad():
+            x = torch.from_numpy(np.ascontiguousarray(np.asarray(past, dtype=np.float32)))
+            _, h = net.gru(x)
+            z = net.to_z(h[-1])
+            w = torch.softmax(net.alpha(z), dim=-1)
+            basis_u = (net.bases * w[..., None, None]).sum(dim=1)
+            basis_v = (net.basis_out * w[..., None, None]).sum(dim=1)
+            bank = basis_u @ basis_v
+            lin = z @ net.base.weight.T + net.base.bias
+            dyn_bank = (z.unsqueeze(1) @ bank).squeeze(1)
+            gamma = torch.sigmoid(net.gate(z))
+            res = net.res(z)
+            ratio = float((dyn_bank.norm(dim=1) / (lin.norm(dim=1) + 1e-8)).mean())
+            entropy = float((-(w * torch.log(w + 1e-8)).sum(dim=1)).mean() / np.log(w.shape[1]))
+            return {
+                "bank_ratio": ratio,
+                "gate_mean": float(gamma.mean()),
+                "gate_satur_hi": float((gamma > 0.9).float().mean()),
+                "gate_satur_lo": float((gamma < 0.1).float().mean()),
+                "residual_ratio": float((gamma * res).norm(dim=1).mean() / (lin.norm(dim=1) + 1e-8).mean()),
+                "mixture_entropy": entropy,
+            }
+
 
 # --------------------------------------------------------------------------------------
 # direct multi-horizon linear ceilings
@@ -836,6 +877,26 @@ def build(model_id: str, n_neurons: int, config: dict | None = None) -> Forecast
             hidden=int(config.get("hidden", 64)),
             n_bases=int(config.get("n_bases", 3)),
             epochs=int(config.get("epochs", 40)),
+        )
+    if model_id in {"M12", "M13", "M14", "M15"}:
+        from neurobranch.v2 import models_extra
+
+        if model_id == "M12":
+            return models_extra.MixtureOfExpertsVAR(
+                n_experts=int(config.get("n_experts", 3)), em_iters=int(config.get("em_iters", 6))
+            )
+        if model_id == "M13":
+            return models_extra.KoopmanLift(
+                lift_dim=int(config.get("lift_dim", 32)),
+                hidden=int(config.get("hidden", 64)),
+                epochs=int(config.get("epochs", 40)),
+            )
+        if model_id == "M14":
+            return models_extra.TemporalConvDirect(
+                hidden=int(config.get("hidden", 64)), epochs=int(config.get("epochs", 40))
+            )
+        return models_extra.DeepEnsemble(
+            model_id="M09", n_neurons=n_neurons, config={**config, "n_members": int(config.get("n_members", 3))}
         )
     raise ValueError(f"unknown model id {model_id!r}")
 

@@ -203,4 +203,7 @@ def test_parameter_counts_are_reported_for_every_model():
 
 
 def test_model_registry_is_complete():
-    assert set(MODEL_IDS) <= {"M00", "M01", "M01r", "M02", "M03", "M04", "M04r", "M05", "M06", "M07", "M08", "M09", "M10", "M11"}
+    assert set(MODEL_IDS) <= {
+        "M00", "M01", "M01r", "M02", "M03", "M04", "M04r", "M05", "M06", "M07", "M08", "M09",
+        "M10", "M11", "M12", "M13", "M14", "M15",
+    }

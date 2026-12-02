@@ -51,8 +51,11 @@ from .metrics import (
 )
 from .models import MODEL_NOTES, build
 
-DEFAULT_MODELS = ("M00", "M01", "M01r", "M02", "M03", "M04", "M04r", "M05", "M06", "M07", "M08", "M09", "M10", "M11")
-STOCHASTIC = {"M07", "M08", "M09", "M10", "M11"}
+DEFAULT_MODELS = (
+    "M00", "M01", "M01r", "M02", "M03", "M04", "M04r", "M05", "M06",
+    "M07", "M08", "M09", "M10", "M11", "M12", "M13", "M14", "M15",
+)
+STOCHASTIC = {"M07", "M08", "M09", "M10", "M11", "M13", "M14", "M15"}
 
 
 def _score(mean: np.ndarray, std: np.ndarray, target: np.ndarray) -> dict:
