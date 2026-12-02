@@ -111,6 +111,7 @@ def run_fold(
     horizons: tuple[int, ...] = (1, 5, 10),
     epochs: int = 40,
     tune_pca: bool = True,
+    model_config: dict | None = None,
 ) -> dict:
     started = time.time()
     recordings = load_recordings(data_dir)
@@ -132,6 +133,7 @@ def run_fold(
     rows = []
     for model_id in models:
         config = dict(pca_config)
+        config.update(model_config or {})
         config.update({"epochs": epochs})
         model_seeds = seeds if model_id in STOCHASTIC else (0,)
         for seed in model_seeds:
