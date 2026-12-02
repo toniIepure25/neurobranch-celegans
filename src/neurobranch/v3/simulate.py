@@ -68,6 +68,15 @@ class VARFit:
     def spectral_radius(self) -> float:
         return float(np.max(np.abs(np.linalg.eigvals(self.companion()))))
 
+    def one_step_predictions(self, seq: np.ndarray) -> np.ndarray:
+        """Conditional means for ``t = order .. T-1`` given the observed history (no future data)."""
+
+        x = np.asarray(seq, dtype=np.float64)
+        p = self.order
+        rows = np.stack([x[t - p : t][::-1].reshape(-1) for t in range(p, x.shape[0])])
+        flat = rows @ np.concatenate(list(self.coef), axis=1).T
+        return flat + self.intercept[None, :]
+
 
 def _lagged_design(seqs: list[np.ndarray], p: int) -> tuple[np.ndarray, np.ndarray, np.ndarray]:
     """Stack ``[x_{t-1} ... x_{t-p}]`` rows and the corresponding targets."""
