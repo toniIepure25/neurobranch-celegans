@@ -62,7 +62,8 @@ def var1_latent(T, d, N, rho=0.85, gamma=0.0, q=0.5, r=0.3, seed=0, mechanism='v
                            {'rho': rho, 'q': q, 'r': r, 'seed': seed}, oracle=oracle)
 
 
-def shared_latent_two_recordings(T, d, N, rho=0.85, gamma=0.9, q=0.5, r=0.3, n_rec=3, seed=0):
+def shared_latent_two_recordings(T, d, N, rho=0.85, gamma=0.9, q=0.5, r=0.3, n_rec=3, seed=0,
+                                 identical_loadings=False):
     """Several recordings of the SAME latent dynamics, each with its own loading matrix and its own noise.
 
     This is the alignment problem in its cleanest form: the latents are shared, the observation coordinates are not.
@@ -71,6 +72,7 @@ def shared_latent_two_recordings(T, d, N, rho=0.85, gamma=0.9, q=0.5, r=0.3, n_r
     rng = np.random.default_rng(seed)
     A = _stable(rng.standard_normal((d, d)) / np.sqrt(d), rho)
     Q = q * np.eye(d)
+    C_shared = rng.standard_normal((N, d)) / np.sqrt(d)
     recs = []
     for k in range(n_rec):
         x = np.zeros(d)
@@ -78,7 +80,7 @@ def shared_latent_two_recordings(T, d, N, rho=0.85, gamma=0.9, q=0.5, r=0.3, n_r
         for t in range(T):
             x = A @ x + np.sqrt(q) * rng.standard_normal(d)
             lat[t] = x
-        C = rng.standard_normal((N, d)) / np.sqrt(d)
+        C = C_shared if identical_loadings else rng.standard_normal((N, d)) / np.sqrt(d)
         clean = lat @ C.T
         if gamma > 0:
             c = np.zeros(N)
@@ -90,7 +92,8 @@ def shared_latent_two_recordings(T, d, N, rho=0.85, gamma=0.9, q=0.5, r=0.3, n_r
             obs_clean = clean
         obs = obs_clean + np.sqrt(r) * rng.standard_normal((T, N))
         recs.append(SyntheticSystem(obs, lat, A, C, Q, r * np.ones(N), gamma, 'shared_latent',
-                                    {'rho': rho, 'q': q, 'r': r, 'recording': k, 'seed': seed}))
+                                    {'rho': rho, 'q': q, 'r': r, 'recording': k, 'seed': seed,
+                                     'identical_loadings': identical_loadings}))
     return recs
 
 
