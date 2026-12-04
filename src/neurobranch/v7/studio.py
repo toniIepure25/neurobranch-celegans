@@ -44,6 +44,8 @@ class SyntheticInterventionLab:
         if isinstance(self.system, tuple):
             self.system = self.system[0]
         self.engine = None
+        self.learned_model = None
+        self.scaler = None
 
     # ------------------------------------------------------------------ guards
     def _refuse_biology(self, action: str):
@@ -61,7 +63,42 @@ class SyntheticInterventionLab:
                 'semantics_available': ['A_fan', 'B_counterfactual', 'C_mechanism_change'],
                 'semantics_refused_without_mechanism': ['C_mechanism_change'],
                 'biological_intervention_enabled': False,
+                'learned_model': None if self.learned_model is None else {
+                    'name': self.learned_model.name, 'latent_dim': self.learned_model.d,
+                    'role': 'deployable predictive model; fitted from permitted y and u only'},
                 'abstention_rule': None if self.engine is None else 'support-range (pre-registered candidate rules recorded)'}
+
+    def fit_learned(self, Y_train: np.ndarray, U_train: np.ndarray, r: int = 6) -> 'SyntheticInterventionLab':
+        """Fit the deployable B4 subspace model. It sees only `Y_train` and `U_train`, never `self.system`."""
+        from neurobranch.v7.identification import Scaler, subspace_identify
+        self.scaler = Scaler.fit(np.asarray(Y_train, float))
+        self.learned_model = subspace_identify(self.scaler.apply(Y_train), U_train, r)
+        self.notes.append(f'learned B4 subspace fitted with r={r}; no generator access')
+        return self
+
+    def learned_predictive_law(self, Y_window: np.ndarray, U_window: np.ndarray, inputs: np.ndarray):
+        """Predictive law from the learned model. `Y_window` is chronological (L, m), `U_window` is (L,).
+
+        This is the deployable counterpart of `predictive_law`: it has no access to `self.system`. The future observations
+        in the padded array are placeholders and are never read by the filter.
+        """
+        if self.learned_model is None or self.scaler is None:
+            raise RuntimeError('call fit_learned before learned_predictive_law')
+        Yw = np.asarray(Y_window, float)
+        if Yw.shape != (self.L, self.system.m):
+            raise ValueError(f'Y_window must be {(self.L, self.system.m)}, got {Yw.shape}')
+        Uw = np.asarray(U_window, float).reshape(-1)
+        fut = np.asarray(inputs, float).reshape(-1)
+        if fut.size < self.K:
+            fut = np.concatenate([fut, np.zeros(self.K - fut.size)])
+        fut = fut[:self.K]
+        Ypad = np.vstack([self.scaler.apply(Yw), np.zeros((self.K, self.system.m))])
+        Ufull = np.concatenate([Uw, fut]).reshape(-1, 1)
+        out = self.learned_model.predict(Ypad, Ufull, self.L - 1, self.K, self.L)
+        mean = self.scaler.inverse(out['mean'])
+        scale = self.scaler.scale
+        covs = [c * np.outer(scale, scale) for c in out['cov']]
+        return mean, covs
 
     def calibrate(self, Y_cal: np.ndarray, U_cal: np.ndarray, W: np.ndarray) -> 'SyntheticInterventionLab':
         rows = np.arange(self.L, len(Y_cal) - self.K - 1)

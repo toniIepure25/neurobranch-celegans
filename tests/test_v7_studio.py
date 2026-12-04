@@ -48,3 +48,17 @@ def test_describe_reports_the_available_semantics():
     d = SyntheticInterventionLab().describe()
     assert 'A_fan' in d['semantics_available']
     assert 'C_mechanism_change' in d['semantics_refused_without_mechanism']
+
+
+def test_learned_model_is_optional_and_deployable_from_arrays_only():
+    lab = SyntheticInterventionLab(family='S7', seed=100)
+    rng = np.random.default_rng(0)
+    U = rng.standard_normal((1200, 1))
+    Y = lab.system.simulate(1200, U, seed=1)
+    with pytest.raises(RuntimeError):
+        lab.learned_predictive_law(Y[:8], U[:8, 0], np.zeros(4))
+    lab.fit_learned(Y, U, r=4)
+    assert lab.describe()['learned_model']['latent_dim'] == 4
+    mean, covs = lab.learned_predictive_law(Y[-8:], U[-8:, 0], np.zeros(4))
+    assert mean.shape == (lab.K, lab.system.m) and len(covs) == lab.K
+    assert 'no generator access' in ' '.join(lab.notes)

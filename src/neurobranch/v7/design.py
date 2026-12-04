@@ -19,9 +19,9 @@ from __future__ import annotations
 
 import numpy as np
 
-__all__ = ['DESIGNS', 'make_input', 'matched', 'response_error']
+__all__ = ['DESIGNS', 'make_input', 'matched', 'matched_triple', 'response_error']
 
-DESIGNS = ['E0', 'E1', 'E2', 'E3', 'E4', 'E5', 'E6', 'E7', 'E8']
+DESIGNS = ['E0', 'E1', 'E2', 'E3', 'E4', 'E5', 'E6', 'E7', 'E8', 'E9']
 
 
 def matched(u: np.ndarray, energy: float) -> np.ndarray:
@@ -31,6 +31,27 @@ def matched(u: np.ndarray, energy: float) -> np.ndarray:
     if cur < 1e-12:
         return u
     return u * (np.sqrt(energy) / cur)
+
+
+def matched_triple(u: np.ndarray, energy: float, duration: int, peak: float) -> np.ndarray:
+    """Match energy, number of active frames and peak amplitude.
+
+    Keeps the `duration` largest-magnitude entries, sets them to `peak`, and rescales; because a `duration`-sparse
+    vector at amplitude `peak` has energy `duration * peak^2`, the three targets are compatible only when
+    `energy = duration * peak^2`. The function enforces peak and duration and returns the attainable energy, with the
+    caller responsible for choosing a compatible triple. This is deliberate: silently rescaling after clipping would
+    make a "matched" comparison false.
+    """
+    u = np.asarray(u, dtype=float).reshape(-1)
+    if duration <= 0 or peak <= 0:
+        raise ValueError('duration and peak must be positive')
+    keep = np.argsort(-np.abs(u))[:duration]
+    out = np.zeros_like(u)
+    out[keep] = np.sign(u[keep]) * peak
+    target_energy = duration * peak ** 2
+    if abs(target_energy - energy) > 1e-6 * max(1.0, energy):
+        raise ValueError(f'incompatible triple: duration*peak^2={target_energy}, energy={energy}')
+    return out
 
 
 def make_input(name: str, T: int, seed: int = 0, energy: float | None = None,
@@ -98,6 +119,30 @@ def make_input(name: str, T: int, seed: int = 0, energy: float | None = None,
         u = np.zeros(X.shape[0])
         u[selected] = 1.0
         return matched(u, energy)
+    if name == 'E9':
+        # Randomised closed loop: half of the probe slots are activity-triggered, half are exogenous random slots.
+        # The arm is assigned by a coin flip independent of the state, so the mixed policy is randomised rather than
+        # endogenously selected as in E7. Duration and peak are matched to the energy-matched E7 design.
+        if activity is None:
+            raise ValueError('E9 requires the observed activity to trigger on')
+        a = np.asarray(activity, dtype=float).reshape(-1)[:T]
+        level = np.quantile(a, 0.8)
+        trigger = np.zeros(T)
+        trigger[1:] = (a[:-1] > level).astype(float)
+        duration = int(trigger.sum())
+        if duration == 0:
+            return np.zeros(T)
+        peak = np.sqrt(energy / duration)
+        arm = rng.random(T) < 0.5
+        keep = (trigger > 0) & arm
+        n_keep = int(keep.sum())
+        remaining = duration - n_keep
+        if remaining > 0:
+            candidates = np.setdiff1d(np.arange(T), np.where(keep)[0])
+            extra = rng.choice(candidates, size=min(remaining, len(candidates)), replace=False)
+            keep[extra] = True
+        u = keep.astype(float) * peak
+        return u
     raise ValueError(f'unknown design {name}')
 
 
