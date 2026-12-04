@@ -221,6 +221,9 @@ def _base_params(fam: str, seed: int):
         u0 /= np.linalg.norm(u0); v0 /= np.linalg.norm(v0)
         N[0] = 0.90 * np.outer(u0, v0)
         note = 'rank-1 state-dependent mechanism N = 0.90 u v^T'
+    # structured edits can make the autonomous block unstable for some seeds; rescale only when needed
+    if np.max(np.abs(np.linalg.eigvals(A))) >= 0.99:
+        A = _stable(A, 0.90)
     return d, m, k, A, B, N, C, Q, R, note
 
 
@@ -231,12 +234,12 @@ def make_n(fam: str, seed: int, split: str = 'dev') -> BilinearControlled:
     d, m, k, A, B, N, C, Q, R, note = _base_params(fam, seed + off)
     system = BilinearControlled(f'{fam}-{split}-{seed}', A, B, N, C, Q, R, note=note)
     # enforce the admissible-input stability bound by scaling only the state-dependent part
-    for _ in range(20):
+    for _ in range(30):
         try:
             chk = system.check()
             break
         except ValueError:
-            system.N = [n * 0.8 for n in system.N]
+            system.N = [n * 0.5 for n in system.N]
     else:
         raise ValueError(f'{fam}: could not stabilise the state-dependent part')
     if chk['max_spectral_radius'] >= 0.98:
