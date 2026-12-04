@@ -90,8 +90,14 @@ class SyntheticInterventionLab:
             raise ValueError('fan implements semantics A only; use counterfactual or mechanism_change')
         return BR.fan(self.predictive_law, history, inputs, n=self.n_draws, seed=self.seed)
 
-    def counterfactual(self, history, inputs_a, inputs_b):
-        self._refuse_biology('biological_counterfactual')
+    def paired_scenarios(self, history, inputs_a, inputs_b):
+        """Semantics B: two scenarios under common random numbers.
+
+        This is a computational coupling, not an individual causal counterfactual: no abduction, action or prediction step
+        is implemented, and the shared noise is a modelling choice. The paired difference is exactly the mean difference
+        only for additive linear systems with identical noise propagation.
+        """
+        self._refuse_biology('biological_paired_scenarios')
         return BR.counterfactual_pair(self.predictive_law, history, inputs_a, inputs_b, n=self.n_draws, seed=self.seed)
 
     def mechanism_change(self, alternative, history, inputs):

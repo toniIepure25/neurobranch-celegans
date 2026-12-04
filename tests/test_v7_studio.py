@@ -37,10 +37,10 @@ def test_mechanism_change_requires_an_alternative():
         lab.mechanism_change(None, hist, np.ones(4))
 
 
-def test_counterfactual_branch_is_labelled_and_paired():
+def test_paired_scenario_branch_is_labelled_and_paired():
     lab = SyntheticInterventionLab(n_draws=128)
     hist = np.zeros(lab.system.L * lab.system.m)
-    diff, mean_diff = lab.counterfactual(hist, np.zeros(4), np.ones(4))
+    diff, mean_diff = lab.paired_scenarios(hist, np.zeros(4), np.ones(4))
     assert np.allclose(diff, mean_diff[None], atol=1e-9)
 
 
