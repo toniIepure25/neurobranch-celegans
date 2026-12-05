@@ -1,0 +1,36 @@
+{
+  "gate_id": "v12-stochastic-acceptance-v1",
+  "frozen_at": "2026-12-05",
+  "status": "frozen_before_correction_evaluation",
+  "purpose": "Bounded acceptance gate for covariance-consistent autonomous rollouts. Frozen before any S0-S5 autonomous score was computed.",
+  "reference": "V11 P3 failed calibration and autonomous fidelity; V11 P0 is stochastic persistence.",
+  "primary_requirements": [
+    "Autonomous variance ratio (simulated mean variance / observed mean variance) in [0.75, 1.33].",
+    "Autonomous 90% interval coverage in [0.80, 0.98].",
+    "Conditional h5 joint 90% ellipsoid coverage >= 0.75 (V11 P3 was 0.193; V12 V11-compatible reconstruction reports both marginal and joint coverage).",
+    "Joint energy score at least 5% lower than stochastic persistence and 2% lower than frozen P3.",
+    "Variogram score at least 5% lower than frozen P3.",
+    "Conditional h5 NLL no worse than 0.90 x frozen P3.",
+    "Autonomous lag-1 autocorrelation difference <= 0.20.",
+    "Autonomous PSD log-correlation >= 0.85."
+  ],
+  "anti-gaming": [
+    "Variance matching alone fails if autocorrelation or PSD criteria fail.",
+    "Interval inflation alone fails if coverage exceeds 0.98 or energy/variogram do not improve.",
+    "A scalar variance rescaling is not an acceptable correction.",
+    "Fitted stationary covariance is not biological stationarity.",
+    "S4 must disclose PSD projection and cannot be described as an exact covariance match."
+  ],
+  "decision": {
+    "pass": "All primary requirements hold for at least one correction, with the best correction named.",
+    "partial": "Variance/coverage improve but one or more temporal or joint criteria fail.",
+    "fail": "No correction improves both conditional calibration and autonomous temporal fidelity.",
+    "blocked": "Data or model reconstruction invalid."
+  },
+  "prohibited_claims": [
+    "validated digital twin",
+    "biologically faithful noise",
+    "independent confirmation",
+    "L5 biological stochastic simulation"
+  ]
+}
