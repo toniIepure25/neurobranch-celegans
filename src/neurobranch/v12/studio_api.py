@@ -29,7 +29,7 @@ def capabilities() -> list[dict[str, Any]]:
             "status": c["status"],
             "claim_level": c["claim_level"],
             "label": c["studio"].get("label", ""),
-            "exposed": bool(c["studio"].get("exposed")),
+            "exposed": bool(c["studio"].get("api_exposed", c["studio"].get("exposed"))),
             "promotion": c["promotion"],
         }
         for c in m["capabilities"]
@@ -43,6 +43,16 @@ def forecast_payload() -> dict[str, Any]:
         "models": raw["forecasting"]["summary"],
         "per_recording": raw["forecasting"]["per_recording"],
         "note": "Lower ratio is better. The shifted-target control is part of the payload.",
+    }
+
+
+def population_payload() -> dict[str, Any]:
+    m = _load(METRICS)
+    return {
+        "contract": "exploratory; Baskoylu 2026; matched targets and features; not causal",
+        "h1": m["population"]["h1"],
+        "h5": m["population"]["h5"],
+        "note": m["population"].get("note", ""),
     }
 
 

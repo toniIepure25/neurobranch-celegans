@@ -114,3 +114,18 @@ def test_stable_cov_psd():
     X = np.random.default_rng(0).standard_normal((100, 5))
     S = stable_cov(X)
     assert np.linalg.eigvalsh(S).min() > 0
+
+
+def test_studio_api_is_read_only():
+    from neurobranch.v12 import studio_api
+
+    caps = {c["id"]: c for c in studio_api.capabilities()}
+    assert caps["fluorescence_forecast_benchmark"]["exposed"] is True
+    assert caps["stochastic_rollout"]["exposed"] is False
+    assert caps["biological_intervention_prediction"]["status"] == "disabled_permanent"
+    assert caps["digital_twin"]["status"] == "disabled"
+    with pytest.raises(PermissionError):
+        studio_api.intervention_payload()
+    with pytest.raises(PermissionError):
+        studio_api.digital_twin_payload()
+    assert studio_api.population_payload()["contract"].startswith("exploratory")
