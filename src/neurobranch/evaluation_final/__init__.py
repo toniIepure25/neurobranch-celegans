@@ -24,6 +24,14 @@ from .scores import (
     variogram_score_empirical,
     within_trajectory_variance,
 )
+from .deterministic import (
+    deterministic_panel,
+    mae,
+    mse,
+    prediction_score,
+    relative_mse,
+    rmse,
+)
 from .inference import (
     cluster_bootstrap_ci,
     equal_recording_mean,
@@ -42,6 +50,12 @@ from .spec import (
 
 __all__ = [
     "SPEC_VERSION",
+    "deterministic_panel",
+    "mae",
+    "mse",
+    "prediction_score",
+    "relative_mse",
+    "rmse",
     "cluster_bootstrap_ci",
     "equal_recording_mean",
     "exact_sign_flip_paired",
