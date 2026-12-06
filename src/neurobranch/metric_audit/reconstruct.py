@@ -1,9 +1,8 @@
 """Frozen-artifact reconstruction for the V13-A audit.
 
 Only the V12 *data loader* and frozen parameter arrays are used.  No production
-metric or production simulator function is imported.  The EC simulator is an
-independent re-expression of the declared LGSSM sampling law; exact reproduction
-of the archived seed is checked separately.
+metric, simulator or model class is imported.  The EC simulator is an independent
+re-expression of the declared LGSSM sampling law.
 """
 
 from __future__ import annotations
@@ -77,32 +76,3 @@ def simulate_ec(params: dict, prefix: np.ndarray, horizon: int, n: int, seed: in
         out[:, k, :] = y
     return out
 
-
-def exact_ec_simulator_check(params: dict, prefix: np.ndarray, horizon: int, n: int, seed: int):
-    """Compare the independent simulator with the frozen production simulator once."""
-    from neurobranch.v13.reevaluation import LinearCandidate
-
-    prod = LinearCandidate(
-        model_id="check",
-        label="check",
-        family="error_correction",
-        source="audit reconstruction check",
-        equation="EC",
-        fit_scope="check",
-        model_class="ErrorCorrectionVA",
-        A=params["A"],
-        G=params["G"],
-        Q=params["Q"],
-        H=params["H"],
-        R=params["R"],
-        offset=params["offset"],
-        state_kind="ec",
-        base_q=params["Q"],
-    )
-    a = simulate_ec(params, prefix, horizon, n, seed)
-    b = prod.simulate(np.asarray(prefix), horizon, n, seed)
-    return {
-        "shape": list(a.shape),
-        "max_abs": float(np.max(np.abs(a - b))),
-        "allclose": bool(np.allclose(a, b, rtol=0, atol=0)),
-    }
