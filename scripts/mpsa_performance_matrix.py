@@ -79,6 +79,23 @@ def add_structured(path: Path, rows: list[dict]) -> None:
             rows.append(row("D1 structured loss", name, "normalized_mse", v["mean_nmse"], v["ci95"], v["n_subjects"], h))
 
 
+def add_adaptive(path: Path, rows: list[dict]) -> None:
+    d = json.loads(path.read_text(encoding="utf-8"))
+    for h, block in d["horizons"].items():
+        for name, v in block.items():
+            if name == "comparison":
+                continue
+            rows.append(row("D1 adaptive memory", name, "normalized_mse", v["mean_nmse"], v["ci95"], v["n_subjects"], h))
+
+
+def add_abstraction(path: Path, rows: list[dict]) -> None:
+    d = json.loads(path.read_text(encoding="utf-8"))
+    for k, v in d["forecast_h2"].items():
+        rows.append(row("D1 abstraction sweep", f"forecast_pca{k}", "normalized_mse", v["mean_nmse"], v["ci95"], v["n_subjects"], "h = 0.5 s"))
+    for k, v in d["decoding"].items():
+        rows.append(row("D1 abstraction sweep", f"decoding_pca{k}", "balanced_accuracy", v["subject_mean"], v["ci95"], v["n_subjects"], "cross-subject"))
+
+
 def add_synthetic(path: Path, rows: list[dict]) -> None:
     d = json.loads(path.read_text(encoding="utf-8"))
     for kind in ("linear", "switching", "markov"):
@@ -113,6 +130,8 @@ def main() -> None:
         ("eeg_robustness_results.json", add_robustness),
         ("eeg_encoder_ablation.json", add_encoder),
         ("eeg_structured_dropout.json", add_structured),
+        ("eeg_adaptive_memory.json", add_adaptive),
+        ("eeg_abstraction_levels.json", add_abstraction),
         ("synthetic_context_results.json", add_synthetic),
     ):
         path = raw / name
