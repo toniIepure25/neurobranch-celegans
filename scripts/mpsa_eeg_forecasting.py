@@ -161,7 +161,7 @@ def run_horizon(xs, ys, pers, subjects, fold_map, horizon_name):
     return summary
 
 
-def run_markov(series, horizon=2, k_state=8):
+def run_markov(series, horizon=2, k_state=8, tag_suffix=""):
     """M0..M3: does latent history help beyond the current latent state?"""
     # Build current-observation latent and its lags, plus the full-history reference.
     z_series = {}
@@ -173,7 +173,7 @@ def run_markov(series, horizon=2, k_state=8):
         z_series.setdefault(subject, []).append((P, idx))
     ys = {s: np.concatenate(v) for s, v in y_series.items()}
     fold_map = grouped_folds(sorted(ys), k=5, seed=20261207)
-    configs = {"M0_state": 0, "M1_plus1lag": 1, "M2_plus3lags": 3}
+    configs = {f"M0_state{tag_suffix}": 0, f"M1_plus1lag{tag_suffix}": 1, f"M2_plus3lags{tag_suffix}": 3}
     results = {}
     for fold in range(5):
         train, test = outer_split(fold_map, fold)
@@ -212,7 +212,7 @@ def run_markov(series, horizon=2, k_state=8):
         off = 0
         for s in test:
             n = len(ys[s])
-            results.setdefault("M3_observed_history", {}).setdefault(s, []).append(
+            results.setdefault(f"M3_observed_history{tag_suffix}", {}).setdefault(s, []).append(
                 {"nmse": M.normalized_mse(ys[s], pred[off : off + n], ref_var), "alpha": alpha}
             )
             off += n
@@ -283,6 +283,9 @@ def main() -> int:
         out.write_text(json.dumps(record, indent=2) + "\n", encoding="utf-8", newline="\n")
     record["markov"] = run_markov(series)
     print("done markov")
+    out.write_text(json.dumps(record, indent=2) + "\n", encoding="utf-8", newline="\n")
+    record["markov_k64"] = run_markov(series, k_state=64, tag_suffix="_k64")
+    print("done markov k64")
     out.write_text(json.dumps(record, indent=2) + "\n", encoding="utf-8", newline="\n")
     print(f"wrote {out}")
     return 0

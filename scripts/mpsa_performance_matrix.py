@@ -26,6 +26,8 @@ def add_forecasting(path: Path, rows: list[dict]) -> None:
             rows.append(row("D1 forecasting", name, "normalized_mse", v["mean_nmse"], v["ci95"], v["n_subjects"], h))
     for name, v in d["markov"].items():
         rows.append(row("D1 markov diagnostic", name, "normalized_mse", v["mean_nmse"], v["ci95"], v["n_subjects"], "h=2"))
+    for name, v in d.get("markov_k64", {}).items():
+        rows.append(row("D1 markov diagnostic", name, "normalized_mse", v["mean_nmse"], v["ci95"], v["n_subjects"], "h=2, capacity-matched k=64"))
 
 
 def add_decoding(path: Path, rows: list[dict]) -> None:
