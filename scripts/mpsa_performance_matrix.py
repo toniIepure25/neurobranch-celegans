@@ -1,0 +1,88 @@
+"""Assemble MODEL_PERFORMANCE_MATRIX.json from the raw experiment records."""
+
+from __future__ import annotations
+
+import argparse
+import json
+from pathlib import Path
+
+
+def row(experiment: str, model: str, metric: str, mean, ci=None, n=None, notes: str = "") -> dict:
+    return {
+        "experiment": experiment,
+        "model": model,
+        "metric": metric,
+        "mean": mean,
+        "ci95": ci,
+        "n_units": n,
+        "notes": notes,
+    }
+
+
+def add_forecasting(path: Path, rows: list[dict]) -> None:
+    d = json.loads(path.read_text(encoding="utf-8"))
+    for h, block in d["horizons"].items():
+        for name, v in block.items():
+            rows.append(row("D1 forecasting", name, "normalized_mse", v["mean_nmse"], v["ci95"], v["n_subjects"], h))
+    for name, v in d["markov"].items():
+        rows.append(row("D1 markov diagnostic", name, "normalized_mse", v["mean_nmse"], v["ci95"], v["n_subjects"], "h=2"))
+
+
+def add_decoding(path: Path, rows: list[dict]) -> None:
+    d = json.loads(path.read_text(encoding="utf-8"))
+    for name, v in d["cross_subject"].items():
+        rows.append(row("D1 decoding", name, "balanced_accuracy",
+                        v.get("subject_mean_balanced_accuracy", v["balanced_accuracy"]),
+                        v.get("subject_ci95"), v["n_subjects"], "cross-subject, 5-fold, subject-level"))
+    for name, v in d["cross_run_within_subject"].items():
+        rows.append(row("D1 decoding", name, "balanced_accuracy", v["mean_balanced_accuracy"], v["ci95"], v["n_subjects"], "cross-run within subject"))
+
+
+def add_synthetic(path: Path, rows: list[dict]) -> None:
+    d = json.loads(path.read_text(encoding="utf-8"))
+    for kind in ("linear", "switching", "markov"):
+        for h in ("h1", "h4"):
+            block = d[kind][h]
+            for name in ("L1", "L2", "L4", "L8", "L16", "L32", "raw_L1", "raw_L32", "pca32_L32"):
+                if name not in block:
+                    continue
+                v = block[name]
+                rows.append(row(f"synthetic {kind}", name, "normalized_mse", v["mean_nmse"], v["ci95"], v["n_subjects"], h))
+            rec = block["latent_recovery"]
+            for tag in ("L1", "L32", "raw_L32"):
+                if tag not in rec:
+                    continue
+                rows.append(row(f"synthetic {kind}", f"latent_recovery_{tag}", "r2", rec[tag]["mean_r2"], rec[tag]["ci95"], None, h))
+            if block["oracle"]["mean_nmse"] is not None:
+                rows.append(row(f"synthetic {kind}", "oracle", "normalized_mse", block["oracle"]["mean_nmse"], None, block["oracle"]["n_subjects"], h))
+
+
+def main() -> None:
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--raw", default=".research/neurobranch-mpsa/raw")
+    ap.add_argument("--out", default=".research/neurobranch-mpsa/MODEL_PERFORMANCE_MATRIX.json")
+    args = ap.parse_args()
+    raw = Path(args.raw)
+    rows: list[dict] = []
+    for name, fn in (
+        ("eeg_forecasting_results.json", add_forecasting),
+        ("eeg_decoding_results.json", add_decoding),
+        ("synthetic_context_results.json", add_synthetic),
+    ):
+        path = raw / name
+        if path.exists():
+            fn(path, rows)
+        else:
+            print(f"missing {path}")
+    payload = {
+        "schema": "mpsa-model-performance-matrix-1",
+        "created": "2026-12-07",
+        "note": "Rows are transcribed mechanically from the raw result JSON. Metrics are not comparable across experiments unless the protocol matches.",
+        "rows": rows,
+    }
+    Path(args.out).write_text(json.dumps(payload, indent=2) + "\n", encoding="utf-8", newline="\n")
+    print(f"wrote {args.out} with {len(rows)} rows")
+
+
+if __name__ == "__main__":
+    main()
