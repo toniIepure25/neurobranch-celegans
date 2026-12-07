@@ -185,7 +185,7 @@ def execute(parameters, out):
     np.savez_compressed(out / "copper_predictions.npz", **saved)
     result["runtime"] = {"wall_seconds": time.monotonic() - started, "process_cpu_seconds": time.process_time() - cpu_started}
     (out / "copper_results.json").write_text(json.dumps(result, indent=2, allow_nan=False) + "\n", encoding="utf-8")
-    (out / "atlas.json").write_text(json.dumps(atlas, indent=2, allow_nan=False) + "\n", encoding="utf-8")
+    (out / "ATLAS_RAW_RESULTS.json").write_text(json.dumps(atlas, indent=2, allow_nan=False) + "\n", encoding="utf-8")
     print({name: round(data["relative_improvement"] * 100, 3) for name, data in atlas["gain"].items()})
 
 
