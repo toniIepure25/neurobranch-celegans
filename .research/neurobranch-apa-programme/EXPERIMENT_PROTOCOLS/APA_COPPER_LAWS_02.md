@@ -1,0 +1,5 @@
+# Copper covariance refit by predictive mean
+
+This follow-on keeps the same targets, forecast means, information budgets, calibration animals, draws and score definitions as [the first factorial](APA_COPPER_LAWS_01.md). The first factorial fixed the local residual covariance base across means to isolate the direct effect of mean substitution. Refit the fixed and population-conditioned covariance estimates separately to the five validation animals' residuals for each forecast mean. This checks whether variance attribution depends on the shared fit. For the local mean also score diagonal and horizon-block covariance with the same residual sample and ridge floor. Retain the own-activity variance control.
+
+The original threshold remains in force. Population variance must lower fair Energy by at least 1% at the same mean, beat own-activity conditioning in the local-mean arm, and improve joint NLL against the fixed-distribution arm. Report each score and any direction changes. This reused evaluation remains descriptive and cannot establish superiority on new animals.
