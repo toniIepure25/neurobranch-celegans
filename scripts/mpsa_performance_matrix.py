@@ -114,6 +114,24 @@ def add_locked(path: Path, rows: list[dict]) -> None:
             )
 
 
+def add_v3(path: Path, rows: list[dict]) -> None:
+    d = json.loads(path.read_text(encoding="utf-8"))
+    for h, block in d["horizons"].items():
+        for key in ("vs_best_fixed", "vs_8w", "vs_16w"):
+            v = block[key]
+            rows.append(
+                row(
+                    "D1 v3 estimation",
+                    f"adaptive_vs_{v['base']}",
+                    "normalized_mse_difference",
+                    v["mean_difference"],
+                    v["ci95_difference"],
+                    v["n_subjects"],
+                    h,
+                )
+            )
+
+
 def add_synthetic(path: Path, rows: list[dict]) -> None:
     d = json.loads(path.read_text(encoding="utf-8"))
     for kind in ("linear", "switching", "markov"):
@@ -151,6 +169,7 @@ def main() -> None:
         ("eeg_adaptive_memory.json", add_adaptive),
         ("eeg_abstraction_levels.json", add_abstraction),
         ("eeg_locked_adaptive_check.json", add_locked),
+        ("eeg_v3_effect_estimate.json", add_v3),
         ("synthetic_context_results.json", add_synthetic),
     ):
         path = raw / name
