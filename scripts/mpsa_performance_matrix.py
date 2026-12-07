@@ -96,6 +96,24 @@ def add_abstraction(path: Path, rows: list[dict]) -> None:
         rows.append(row("D1 abstraction sweep", f"decoding_pca{k}", "balanced_accuracy", v["subject_mean"], v["ci95"], v["n_subjects"], "cross-subject"))
 
 
+def add_locked(path: Path, rows: list[dict]) -> None:
+    d = json.loads(path.read_text(encoding="utf-8"))
+    for h, block in d["horizons"].items():
+        for key in ("adaptive_vs_best_fixed_locked", "adaptive_vs_8w", "adaptive_vs_16w"):
+            v = block[key]
+            rows.append(
+                row(
+                    "D1 locked test",
+                    f"adaptive_vs_{v['base']}",
+                    "normalized_mse_difference",
+                    v["mean_difference"],
+                    v["ci95_difference"],
+                    v["n_subjects"],
+                    h,
+                )
+            )
+
+
 def add_synthetic(path: Path, rows: list[dict]) -> None:
     d = json.loads(path.read_text(encoding="utf-8"))
     for kind in ("linear", "switching", "markov"):
@@ -132,6 +150,7 @@ def main() -> None:
         ("eeg_structured_dropout.json", add_structured),
         ("eeg_adaptive_memory.json", add_adaptive),
         ("eeg_abstraction_levels.json", add_abstraction),
+        ("eeg_locked_adaptive_check.json", add_locked),
         ("synthetic_context_results.json", add_synthetic),
     ):
         path = raw / name
