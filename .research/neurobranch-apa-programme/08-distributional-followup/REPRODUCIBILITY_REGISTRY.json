@@ -1,0 +1,27 @@
+{
+  "schema": "apa-distributional-followup-reproducibility-1",
+  "cwd": "neurobranch-hsd",
+  "environment": {
+    "PYTHONPATH": "$PWD/src",
+    "OPENBLAS_NUM_THREADS": 1,
+    "OMP_NUM_THREADS": 1
+  },
+  "variables": {
+    "<archive>": "../.research/neurobranch-apa-programme",
+    "<raw>": "<archive>/08-distributional-followup/raw"
+  },
+  "commands": {
+    "memory": "python scripts/apa_followup_copper.py --archive <archive> --out <raw>/memory",
+    "distribution": "python scripts/apa_distributional_value.py --out <raw>/distribution",
+    "online": "python scripts/apa_delayed_regimes.py --out <raw>/online",
+    "biology": "python scripts/apa_biological_dependence.py --archive <archive> --out <raw>/biology",
+    "frontier": "python scripts/apa_information_frontier.py --out <raw>/frontier",
+    "external_reduction": "python scripts/apa_capt_metric_check.py --archive <archive> --out <raw>/external/capt_metric_check.json",
+    "plot": "python scripts/apa_distributional_atlas.py --source <raw>/biology/bio_dependence.json --out <archive>/08-distributional-followup/distributional_atlas.png",
+    "verify": "python scripts/apa_verify_followup.py --raw <raw> --out <new scratch file>"
+  },
+  "code": "a60b8c2",
+  "pod_execution_code": "0cc20a0",
+  "primary_platform_for_distribution_and_online": "train-01-0-0 Linux CPU, conda Python 3.13",
+  "protocol": "../EXPERIMENT_PROTOCOLS/APA_DISTRIBUTIONAL_FOLLOWUP_01.md"
+}

@@ -1,0 +1,4592 @@
+{
+  "schema": "apa-bio-dependence-01",
+  "metric": "v14-eval-1 with analytic Gaussian extension",
+  "seed": 43911,
+  "targets": [
+    "AIB",
+    "AIN",
+    "ASE",
+    "ASG",
+    "AVA",
+    "AVD",
+    "AVJ",
+    "AWA"
+  ],
+  "auxiliary": [
+    "AWB",
+    "AWC",
+    "CEP",
+    "FLP",
+    "I2",
+    "IL1",
+    "IL2",
+    "NSM",
+    "OLL",
+    "OLQ",
+    "RIA",
+    "RIV",
+    "RMD",
+    "RME",
+    "SMD"
+  ],
+  "n_evaluation_recordings": 6,
+  "score": {
+    "local_ownV_staticD": {
+      "equal_recording": {
+        "squared_error": 0.08984215446578583,
+        "crps": 0.1411387892075404,
+        "joint_nll": -9.34639568319468,
+        "marginal_nll": -0.02688452451724231,
+        "fair_energy": 1.1132850879234342,
+        "temporal_variogram": 0.041484619332091965,
+        "spatial_variogram": 0.044286128121548904,
+        "spatiotemporal_variogram": 0.04813821462811364,
+        "horizon_nll": -0.49070333799675725
+      },
+      "per_recording": {
+        "2023-07-27-08": {
+          "squared_error": 0.049429839007694626,
+          "crps": 0.11207543853615137,
+          "joint_nll": -14.009225324361584,
+          "marginal_nll": -0.24837929022721367,
+          "fair_energy": 0.8832879084528119,
+          "temporal_variogram": 0.037496440347749516,
+          "spatial_variogram": 0.037337126571569866,
+          "spatiotemporal_variogram": 0.03988664820249402,
+          "horizon_nll": -2.1080683080843596
+        },
+        "2023-09-14-01": {
+          "squared_error": 0.11952800587087686,
+          "crps": 0.15155919313200106,
+          "joint_nll": -12.965237526037326,
+          "marginal_nll": -0.06679883234049243,
+          "fair_energy": 1.2697327573316706,
+          "temporal_variogram": 0.03828116265242057,
+          "spatial_variogram": 0.05238360149092537,
+          "spatiotemporal_variogram": 0.058384723320488816,
+          "horizon_nll": -0.9623892652619519
+        },
+        "2023-09-25-01": {
+          "squared_error": 0.07983940097991556,
+          "crps": 0.1366332413968781,
+          "joint_nll": -9.775412015965593,
+          "marginal_nll": -0.0657330209530403,
+          "fair_energy": 1.0548266316275194,
+          "temporal_variogram": 0.039707977048567496,
+          "spatial_variogram": 0.03786154116613532,
+          "spatiotemporal_variogram": 0.042140150523134585,
+          "horizon_nll": -0.7861803802238787
+        },
+        "2023-10-05-01": {
+          "squared_error": 0.09058226481180322,
+          "crps": 0.13670037264537663,
+          "joint_nll": -12.740682296621767,
+          "marginal_nll": -0.10421898476841555,
+          "fair_energy": 1.1015767986182396,
+          "temporal_variogram": 0.039357497687104954,
+          "spatial_variogram": 0.04075826734386309,
+          "spatiotemporal_variogram": 0.045953317955592,
+          "horizon_nll": -1.0791518929894632
+        },
+        "2024-05-28-02": {
+          "squared_error": 0.11975665959096983,
+          "crps": 0.17234847108144513,
+          "joint_nll": 2.5527379134316988,
+          "marginal_nll": 0.36229279819574944,
+          "fair_energy": 1.3197301931418397,
+          "temporal_variogram": 0.05216785492614044,
+          "spatial_variogram": 0.05739733323444032,
+          "spatiotemporal_variogram": 0.060128766969557546,
+          "horizon_nll": 2.5354631613794125
+        },
+        "2024-05-28-10": {
+          "squared_error": 0.07991675653345495,
+          "crps": 0.13751601845339007,
+          "joint_nll": -9.140554849613507,
+          "marginal_nll": -0.038469817010041395,
+          "fair_energy": 1.050556238368524,
+          "temporal_variogram": 0.04189678333056877,
+          "spatial_variogram": 0.03997889892235945,
+          "spatiotemporal_variogram": 0.0423356807974149,
+          "horizon_nll": -0.5438933428003021
+        }
+      }
+    },
+    "M0V0D1": {
+      "equal_recording": {
+        "squared_error": 0.08984215446578583,
+        "crps": 0.1411387892075404,
+        "joint_nll": -9.304558282899785,
+        "marginal_nll": -0.02688452451724231,
+        "fair_energy": 1.1130066185174805,
+        "temporal_variogram": 0.041498542865679874,
+        "spatial_variogram": 0.04427574367851068,
+        "spatiotemporal_variogram": 0.048127064483601094,
+        "horizon_nll": -0.4834154272626726
+      },
+      "per_recording": {
+        "2023-07-27-08": {
+          "squared_error": 0.049429839007694626,
+          "crps": 0.11207543853615137,
+          "joint_nll": -13.928870409273438,
+          "marginal_nll": -0.24837929022721367,
+          "fair_energy": 0.8827902098135694,
+          "temporal_variogram": 0.037609756752440354,
+          "spatial_variogram": 0.03730277681763147,
+          "spatiotemporal_variogram": 0.03988781185217131,
+          "horizon_nll": -2.097663069704035
+        },
+        "2023-09-14-01": {
+          "squared_error": 0.11952800587087686,
+          "crps": 0.15155919313200106,
+          "joint_nll": -12.94900476883815,
+          "marginal_nll": -0.06679883234049243,
+          "fair_energy": 1.2689209229659109,
+          "temporal_variogram": 0.03821417203588107,
+          "spatial_variogram": 0.05237254868718405,
+          "spatiotemporal_variogram": 0.058351602956082785,
+          "horizon_nll": -0.9426297082087532
+        },
+        "2023-09-25-01": {
+          "squared_error": 0.07983940097991556,
+          "crps": 0.1366332413968781,
+          "joint_nll": -9.687632261320848,
+          "marginal_nll": -0.0657330209530403,
+          "fair_energy": 1.0551764923953206,
+          "temporal_variogram": 0.03978397160183174,
+          "spatial_variogram": 0.03783046519477173,
+          "spatiotemporal_variogram": 0.042113525008975194,
+          "horizon_nll": -0.7765321414721901
+        },
+        "2023-10-05-01": {
+          "squared_error": 0.09058226481180322,
+          "crps": 0.13670037264537663,
+          "joint_nll": -12.709377193157357,
+          "marginal_nll": -0.10421898476841555,
+          "fair_energy": 1.1024998648160447,
+          "temporal_variogram": 0.03934437621433072,
+          "spatial_variogram": 0.040817211974030744,
+          "spatiotemporal_variogram": 0.04600050914438162,
+          "horizon_nll": -1.0697198431626298
+        },
+        "2024-05-28-02": {
+          "squared_error": 0.11975665959096983,
+          "crps": 0.17234847108144513,
+          "joint_nll": 2.6474327536954796,
+          "marginal_nll": 0.36229279819574944,
+          "fair_energy": 1.31885193728796,
+          "temporal_variogram": 0.05214797261464379,
+          "spatial_variogram": 0.05737835182041057,
+          "spatiotemporal_variogram": 0.06012586281001338,
+          "horizon_nll": 2.540777872288808
+        },
+        "2024-05-28-10": {
+          "squared_error": 0.07991675653345495,
+          "crps": 0.13751601845339007,
+          "joint_nll": -9.199897818504395,
+          "marginal_nll": -0.038469817010041395,
+          "fair_energy": 1.049800283826078,
+          "temporal_variogram": 0.04189100797495154,
+          "spatial_variogram": 0.03995310757703544,
+          "spatiotemporal_variogram": 0.04228307512998228,
+          "horizon_nll": -0.5547256733172352
+        }
+      }
+    },
+    "M0V1D0": {
+      "equal_recording": {
+        "squared_error": 0.08984215446578583,
+        "crps": 0.1409371248811821,
+        "joint_nll": -9.350971894563628,
+        "marginal_nll": -0.025164060887963843,
+        "fair_energy": 1.1116956359663897,
+        "temporal_variogram": 0.040916276749632816,
+        "spatial_variogram": 0.04417531818210488,
+        "spatiotemporal_variogram": 0.04801644655052346,
+        "horizon_nll": -0.47856804481878495
+      },
+      "per_recording": {
+        "2023-07-27-08": {
+          "squared_error": 0.049429839007694626,
+          "crps": 0.11144471364342853,
+          "joint_nll": -14.388474759231784,
+          "marginal_nll": -0.2617585501705231,
+          "fair_energy": 0.8795044711106721,
+          "temporal_variogram": 0.036455618906665724,
+          "spatial_variogram": 0.036967535722793717,
+          "spatiotemporal_variogram": 0.03954914515298652,
+          "horizon_nll": -2.209647401899725
+        },
+        "2023-09-14-01": {
+          "squared_error": 0.11952800587087686,
+          "crps": 0.15156826635556467,
+          "joint_nll": -13.029746734792255,
+          "marginal_nll": -0.06304694765814763,
+          "fair_energy": 1.2699774119067053,
+          "temporal_variogram": 0.03765025573110038,
+          "spatial_variogram": 0.05235764560133258,
+          "spatiotemporal_variogram": 0.058390834276675976,
+          "horizon_nll": -0.9427292571363144
+        },
+        "2023-09-25-01": {
+          "squared_error": 0.07983940097991556,
+          "crps": 0.1365123915032669,
+          "joint_nll": -9.64964621103979,
+          "marginal_nll": -0.06242665305799239,
+          "fair_energy": 1.053423483516267,
+          "temporal_variogram": 0.03924101374036156,
+          "spatial_variogram": 0.0378718514230285,
+          "spatiotemporal_variogram": 0.04215340244398598,
+          "horizon_nll": -0.7587503338028739
+        },
+        "2023-10-05-01": {
+          "squared_error": 0.09058226481180322,
+          "crps": 0.13633536510485691,
+          "joint_nll": -13.028811849677986,
+          "marginal_nll": -0.10831607811361237,
+          "fair_energy": 1.0990219270119461,
+          "temporal_variogram": 0.038731799038790024,
+          "spatial_variogram": 0.04054512876618059,
+          "spatiotemporal_variogram": 0.04565970430662763,
+          "horizon_nll": -1.1124559061171075
+        },
+        "2024-05-28-02": {
+          "squared_error": 0.11975665959096983,
+          "crps": 0.17230146300053262,
+          "joint_nll": 3.107234959554399,
+          "marginal_nll": 0.38032333250139616,
+          "fair_energy": 1.3198012504831458,
+          "temporal_variogram": 0.051814120415155804,
+          "spatial_variogram": 0.05742900508183452,
+          "spatiotemporal_variogram": 0.06007723565796905,
+          "horizon_nll": 2.6807527920731395
+        },
+        "2024-05-28-10": {
+          "squared_error": 0.07991675653345495,
+          "crps": 0.13746054967944296,
+          "joint_nll": -9.116386772194348,
+          "marginal_nll": -0.03575946882890373,
+          "fair_energy": 1.0484452717695998,
+          "temporal_variogram": 0.04160485266572337,
+          "spatial_variogram": 0.039880742497459355,
+          "spatiotemporal_variogram": 0.04226835746489558,
+          "horizon_nll": -0.5285781620298283
+        }
+      }
+    },
+    "M0V1D1": {
+      "equal_recording": {
+        "squared_error": 0.08984215446578583,
+        "crps": 0.1409371248811821,
+        "joint_nll": -9.324824231070856,
+        "marginal_nll": -0.025164060887963843,
+        "fair_energy": 1.1114100123013622,
+        "temporal_variogram": 0.040888987924266,
+        "spatial_variogram": 0.04416885939085902,
+        "spatiotemporal_variogram": 0.04800610816293474,
+        "horizon_nll": -0.47052211644710806
+      },
+      "per_recording": {
+        "2023-07-27-08": {
+          "squared_error": 0.049429839007694626,
+          "crps": 0.11144471364342853,
+          "joint_nll": -14.301921985465063,
+          "marginal_nll": -0.2617585501705231,
+          "fair_energy": 0.8790289848353446,
+          "temporal_variogram": 0.03652148354723653,
+          "spatial_variogram": 0.036947064965371645,
+          "spatiotemporal_variogram": 0.03956131562587592,
+          "horizon_nll": -2.1976168306726813
+        },
+        "2023-09-14-01": {
+          "squared_error": 0.11952800587087686,
+          "crps": 0.15156826635556467,
+          "joint_nll": -13.007731682040529,
+          "marginal_nll": -0.06304694765814763,
+          "fair_energy": 1.2691427733871767,
+          "temporal_variogram": 0.03755738992316075,
+          "spatial_variogram": 0.05236048276840403,
+          "spatiotemporal_variogram": 0.05836082185870449,
+          "horizon_nll": -0.9194737217604116
+        },
+        "2023-09-25-01": {
+          "squared_error": 0.07983940097991556,
+          "crps": 0.1365123915032669,
+          "joint_nll": -9.572500657849808,
+          "marginal_nll": -0.06242665305799239,
+          "fair_energy": 1.0537334294872875,
+          "temporal_variogram": 0.03928365460159259,
+          "spatial_variogram": 0.03784407431522147,
+          "spatiotemporal_variogram": 0.0421385110122647,
+          "horizon_nll": -0.7456127955043885
+        },
+        "2023-10-05-01": {
+          "squared_error": 0.09058226481180322,
+          "crps": 0.13633536510485691,
+          "joint_nll": -13.006738200269744,
+          "marginal_nll": -0.10831607811361237,
+          "fair_energy": 1.0999088481863417,
+          "temporal_variogram": 0.038669245638108446,
+          "spatial_variogram": 0.04059695484911802,
+          "spatiotemporal_variogram": 0.045697120371318824,
+          "horizon_nll": -1.102550689827221
+        },
+        "2024-05-28-02": {
+          "squared_error": 0.11975665959096983,
+          "crps": 0.17230146300053262,
+          "joint_nll": 3.1560364549884268,
+          "marginal_nll": 0.38032333250139616,
+          "fair_energy": 1.3189494493891678,
+          "temporal_variogram": 0.051755301627294546,
+          "spatial_variogram": 0.05740358329844264,
+          "spatiotemporal_variogram": 0.06005162279312731,
+          "horizon_nll": 2.683160240213932
+        },
+        "2024-05-28-10": {
+          "squared_error": 0.07991675653345495,
+          "crps": 0.13746054967944296,
+          "joint_nll": -9.216089315788418,
+          "marginal_nll": -0.03575946882890373,
+          "fair_energy": 1.0476965885228544,
+          "temporal_variogram": 0.041546852208203144,
+          "spatial_variogram": 0.039860996148596325,
+          "spatiotemporal_variogram": 0.042227257316317164,
+          "horizon_nll": -0.5410389011318767
+        }
+      }
+    },
+    "M1V0D0": {
+      "equal_recording": {
+        "squared_error": 0.08768831005457693,
+        "crps": 0.14007396640186556,
+        "joint_nll": -9.31777559116075,
+        "marginal_nll": -0.03155818069211589,
+        "fair_energy": 1.1044292592294631,
+        "temporal_variogram": 0.041780646215704265,
+        "spatial_variogram": 0.04403465583912712,
+        "spatiotemporal_variogram": 0.04794434236622041,
+        "horizon_nll": -0.5122318421692236
+      },
+      "per_recording": {
+        "2023-07-27-08": {
+          "squared_error": 0.04840215568433023,
+          "crps": 0.11150781670870762,
+          "joint_nll": -13.919541008285718,
+          "marginal_nll": -0.249833168527685,
+          "fair_energy": 0.8769413143623641,
+          "temporal_variogram": 0.037669458954764846,
+          "spatial_variogram": 0.037513679935891484,
+          "spatiotemporal_variogram": 0.040184648166714375,
+          "horizon_nll": -2.098212259990509
+        },
+        "2023-09-14-01": {
+          "squared_error": 0.11403533299170088,
+          "crps": 0.14982892364623257,
+          "joint_nll": -12.96922300280433,
+          "marginal_nll": -0.07268870253084223,
+          "fair_energy": 1.2524713530741014,
+          "temporal_variogram": 0.03875573011694597,
+          "spatial_variogram": 0.05182978869005323,
+          "spatiotemporal_variogram": 0.057839779696428534,
+          "horizon_nll": -0.9815384229975049
+        },
+        "2023-09-25-01": {
+          "squared_error": 0.07875190550919614,
+          "crps": 0.13665297367246665,
+          "joint_nll": -9.652431470077746,
+          "marginal_nll": -0.06283299004016443,
+          "fair_energy": 1.0494935570156132,
+          "temporal_variogram": 0.039839443380197494,
+          "spatial_variogram": 0.0377386543017642,
+          "spatiotemporal_variogram": 0.0419850834590198,
+          "horizon_nll": -0.7595649366682399
+        },
+        "2023-10-05-01": {
+          "squared_error": 0.09188161646127341,
+          "crps": 0.13722132616055932,
+          "joint_nll": -12.67042100660938,
+          "marginal_nll": -0.10332009661831834,
+          "fair_energy": 1.1101314319873143,
+          "temporal_variogram": 0.03982623024694818,
+          "spatial_variogram": 0.04150052619406088,
+          "spatiotemporal_variogram": 0.046602777131782055,
+          "horizon_nll": -1.0820147152205868
+        },
+        "2024-05-28-02": {
+          "squared_error": 0.11625884342026066,
+          "crps": 0.1706989624792826,
+          "joint_nll": 2.512462737163812,
+          "marginal_nll": 0.35350900121595513,
+          "fair_energy": 1.3074378498254897,
+          "temporal_variogram": 0.05255869238217745,
+          "spatial_variogram": 0.05642502860306032,
+          "spatiotemporal_variogram": 0.059359790469129384,
+          "horizon_nll": 2.4893102252452564
+        },
+        "2024-05-28-10": {
+          "squared_error": 0.0768000062607003,
+          "crps": 0.13453379574394456,
+          "joint_nll": -9.207499796351138,
+          "marginal_nll": -0.05418312765164045,
+          "fair_energy": 1.0301000491118957,
+          "temporal_variogram": 0.0420343222131916,
+          "spatial_variogram": 0.03920025730993261,
+          "spatiotemporal_variogram": 0.04169397527424832,
+          "horizon_nll": -0.6413709433837572
+        }
+      }
+    },
+    "M1V0D1": {
+      "equal_recording": {
+        "squared_error": 0.08768831005457693,
+        "crps": 0.14007396640186556,
+        "joint_nll": -9.280934241784019,
+        "marginal_nll": -0.03155818069211589,
+        "fair_energy": 1.1041934432855973,
+        "temporal_variogram": 0.0417996225611159,
+        "spatial_variogram": 0.04401838440039816,
+        "spatiotemporal_variogram": 0.047923426324539185,
+        "horizon_nll": -0.5067582419933242
+      },
+      "per_recording": {
+        "2023-07-27-08": {
+          "squared_error": 0.04840215568433023,
+          "crps": 0.11150781670870762,
+          "joint_nll": -13.843689913530623,
+          "marginal_nll": -0.249833168527685,
+          "fair_energy": 0.8764049582938719,
+          "temporal_variogram": 0.03776914066860494,
+          "spatial_variogram": 0.037479407674530056,
+          "spatiotemporal_variogram": 0.040171449939703355,
+          "horizon_nll": -2.0888126520233494
+        },
+        "2023-09-14-01": {
+          "squared_error": 0.11403533299170088,
+          "crps": 0.14982892364623257,
+          "joint_nll": -12.95721281557202,
+          "marginal_nll": -0.07268870253084223,
+          "fair_energy": 1.2515209374413174,
+          "temporal_variogram": 0.038695579135143425,
+          "spatial_variogram": 0.0518059647816225,
+          "spatiotemporal_variogram": 0.05776025733014894,
+          "horizon_nll": -0.9657103703598705
+        },
+        "2023-09-25-01": {
+          "squared_error": 0.07875190550919614,
+          "crps": 0.13665297367246665,
+          "joint_nll": -9.565714679886764,
+          "marginal_nll": -0.06283299004016443,
+          "fair_energy": 1.0497864650623312,
+          "temporal_variogram": 0.03990261942918527,
+          "spatial_variogram": 0.037697235835794124,
+          "spatiotemporal_variogram": 0.041969515539732445,
+          "horizon_nll": -0.7485095996291262
+        },
+        "2023-10-05-01": {
+          "squared_error": 0.09188161646127341,
+          "crps": 0.13722132616055932,
+          "joint_nll": -12.651621827771649,
+          "marginal_nll": -0.10332009661831834,
+          "fair_energy": 1.1112726245601914,
+          "temporal_variogram": 0.03981255890365812,
+          "spatial_variogram": 0.04155444762710302,
+          "spatiotemporal_variogram": 0.04666466771839294,
+          "horizon_nll": -1.077213112483418
+        },
+        "2024-05-28-02": {
+          "squared_error": 0.11625884342026066,
+          "crps": 0.1706989624792826,
+          "joint_nll": 2.5922695820473507,
+          "marginal_nll": 0.35350900121595513,
+          "fair_energy": 1.3067498695587414,
+          "temporal_variogram": 0.052563738955742026,
+          "spatial_variogram": 0.056400141493495544,
+          "spatiotemporal_variogram": 0.059344920067543994,
+          "horizon_nll": 2.49184707217824
+        },
+        "2024-05-28-10": {
+          "squared_error": 0.0768000062607003,
+          "crps": 0.13453379574394456,
+          "joint_nll": -9.259635795990405,
+          "marginal_nll": -0.05418312765164045,
+          "fair_energy": 1.0294258047971299,
+          "temporal_variogram": 0.04205409827436161,
+          "spatial_variogram": 0.039173108989843664,
+          "spatiotemporal_variogram": 0.04162974735171343,
+          "horizon_nll": -0.6521507896424215
+        }
+      }
+    },
+    "M1V1D0": {
+      "equal_recording": {
+        "squared_error": 0.08768831005457693,
+        "crps": 0.13988037199420264,
+        "joint_nll": -9.31432152783853,
+        "marginal_nll": -0.029905024746180033,
+        "fair_energy": 1.1028087157171047,
+        "temporal_variogram": 0.041211320336239796,
+        "spatial_variogram": 0.0439364821735299,
+        "spatiotemporal_variogram": 0.04783310332565312,
+        "horizon_nll": -0.4998356428390279
+      },
+      "per_recording": {
+        "2023-07-27-08": {
+          "squared_error": 0.04840215568433023,
+          "crps": 0.11088011981630219,
+          "joint_nll": -14.290881474463859,
+          "marginal_nll": -0.2631614056165552,
+          "fair_energy": 0.8731029906578637,
+          "temporal_variogram": 0.03662843330493703,
+          "spatial_variogram": 0.03716450268031577,
+          "spatiotemporal_variogram": 0.039866373333151385,
+          "horizon_nll": -2.1983255929531103
+        },
+        "2023-09-14-01": {
+          "squared_error": 0.11403533299170088,
+          "crps": 0.14988795933533663,
+          "joint_nll": -13.021366976834134,
+          "marginal_nll": -0.06851398648428797,
+          "fair_energy": 1.2527088317642785,
+          "temporal_variogram": 0.038128027848969584,
+          "spatial_variogram": 0.05185032376264516,
+          "spatiotemporal_variogram": 0.05788046507680776,
+          "horizon_nll": -0.9566055476220965
+        },
+        "2023-09-25-01": {
+          "squared_error": 0.07875190550919614,
+          "crps": 0.1365756536658819,
+          "joint_nll": -9.502016534670009,
+          "marginal_nll": -0.058772780944692585,
+          "fair_energy": 1.04814439123851,
+          "temporal_variogram": 0.0393657898137209,
+          "spatial_variogram": 0.037748757991968085,
+          "spatiotemporal_variogram": 0.04201214711721068,
+          "horizon_nll": -0.7259119569795015
+        },
+        "2023-10-05-01": {
+          "squared_error": 0.09188161646127341,
+          "crps": 0.13690445625932124,
+          "joint_nll": -12.948515320910156,
+          "marginal_nll": -0.10725735420196687,
+          "fair_energy": 1.1076964336846307,
+          "temporal_variogram": 0.03920180534089216,
+          "spatial_variogram": 0.04129816410580527,
+          "spatiotemporal_variogram": 0.04631798701651707,
+          "horizon_nll": -1.11460500946504
+        },
+        "2024-05-28-02": {
+          "squared_error": 0.11625884342026066,
+          "crps": 0.17065207054033174,
+          "joint_nll": 3.0665395250544614,
+          "marginal_nll": 0.3712550537411641,
+          "fair_energy": 1.307544405217048,
+          "temporal_variogram": 0.052203380989639316,
+          "spatial_variogram": 0.05643984859505989,
+          "spatiotemporal_variogram": 0.05930527417836986,
+          "horizon_nll": 2.6330474957018652
+        },
+        "2024-05-28-10": {
+          "squared_error": 0.0768000062607003,
+          "crps": 0.13438197234804217,
+          "joint_nll": -9.18968838520749,
+          "marginal_nll": -0.05297967497074163,
+          "fair_energy": 1.0276552417402969,
+          "temporal_variogram": 0.0417404847192798,
+          "spatial_variogram": 0.03911729590538521,
+          "spatiotemporal_variogram": 0.04161637323186194,
+          "horizon_nll": -0.6366132457162851
+        }
+      }
+    },
+    "M1V1D1": {
+      "equal_recording": {
+        "squared_error": 0.08768831005457693,
+        "crps": 0.13988037199420264,
+        "joint_nll": -9.294134750545922,
+        "marginal_nll": -0.029905024746180033,
+        "fair_energy": 1.1025620707773447,
+        "temporal_variogram": 0.04118685058256748,
+        "spatial_variogram": 0.04391912824037051,
+        "spatiotemporal_variogram": 0.047814402470797206,
+        "horizon_nll": -0.49375020419307913
+      },
+      "per_recording": {
+        "2023-07-27-08": {
+          "squared_error": 0.04840215568433023,
+          "crps": 0.11088011981630219,
+          "joint_nll": -14.210671683650324,
+          "marginal_nll": -0.2631614056165552,
+          "fair_energy": 0.872590370061504,
+          "temporal_variogram": 0.03667786366990328,
+          "spatial_variogram": 0.03714359328604713,
+          "spatiotemporal_variogram": 0.03985649306467637,
+          "horizon_nll": -2.1874600037988223
+        },
+        "2023-09-14-01": {
+          "squared_error": 0.11403533299170088,
+          "crps": 0.14988795933533663,
+          "joint_nll": -13.004533411708836,
+          "marginal_nll": -0.06851398648428797,
+          "fair_energy": 1.2517290430771437,
+          "temporal_variogram": 0.03803385714702216,
+          "spatial_variogram": 0.05182834613765804,
+          "spatiotemporal_variogram": 0.057799251494827016,
+          "horizon_nll": -0.9377562478997923
+        },
+        "2023-09-25-01": {
+          "squared_error": 0.07875190550919614,
+          "crps": 0.1365756536658819,
+          "joint_nll": -9.427109062923991,
+          "marginal_nll": -0.058772780944692585,
+          "fair_energy": 1.0483956527033553,
+          "temporal_variogram": 0.039377590891647093,
+          "spatial_variogram": 0.03770216969036136,
+          "spatiotemporal_variogram": 0.041992294371897596,
+          "horizon_nll": -0.7112877672080377
+        },
+        "2023-10-05-01": {
+          "squared_error": 0.09188161646127341,
+          "crps": 0.13690445625932124,
+          "joint_nll": -12.939299745545412,
+          "marginal_nll": -0.10725735420196687,
+          "fair_energy": 1.10879287988296,
+          "temporal_variogram": 0.03914804414598624,
+          "spatial_variogram": 0.041351466008086625,
+          "spatiotemporal_variogram": 0.046384209388598545,
+          "horizon_nll": -1.1095293999787117
+        },
+        "2024-05-28-02": {
+          "squared_error": 0.11625884342026066,
+          "crps": 0.17065207054033174,
+          "joint_nll": 3.0983085313220298,
+          "marginal_nll": 0.3712550537411641,
+          "fair_energy": 1.3068808607450135,
+          "temporal_variogram": 0.05216423915644164,
+          "spatial_variogram": 0.056404240268579126,
+          "spatiotemporal_variogram": 0.05928561751362188,
+          "horizon_nll": 2.6326953807076032
+        },
+        "2024-05-28-10": {
+          "squared_error": 0.0768000062607003,
+          "crps": 0.13438197234804217,
+          "joint_nll": -9.281503130769002,
+          "marginal_nll": -0.05297967497074163,
+          "fair_energy": 1.026983618194091,
+          "temporal_variogram": 0.041719508484404415,
+          "spatial_variogram": 0.03908495405149079,
+          "spatiotemporal_variogram": 0.04156854899116185,
+          "horizon_nll": -0.649163186980714
+        }
+      }
+    },
+    "own_activity_D": {
+      "equal_recording": {
+        "squared_error": 0.08984215446578583,
+        "crps": 0.1411387892075404,
+        "joint_nll": -9.32075734815165,
+        "marginal_nll": -0.02688452451724231,
+        "fair_energy": 1.1129605766703803,
+        "temporal_variogram": 0.0415094740518142,
+        "spatial_variogram": 0.04431590326066128,
+        "spatiotemporal_variogram": 0.04814709681376851,
+        "horizon_nll": -0.4831734599915224
+      },
+      "per_recording": {
+        "2023-07-27-08": {
+          "squared_error": 0.049429839007694626,
+          "crps": 0.11207543853615137,
+          "joint_nll": -14.016754103493605,
+          "marginal_nll": -0.24837929022721367,
+          "fair_energy": 0.8838618127193103,
+          "temporal_variogram": 0.03748278727895351,
+          "spatial_variogram": 0.03736375323309331,
+          "spatiotemporal_variogram": 0.03986757885493719,
+          "horizon_nll": -2.1195294370099393
+        },
+        "2023-09-14-01": {
+          "squared_error": 0.11952800587087686,
+          "crps": 0.15155919313200106,
+          "joint_nll": -12.967653942416689,
+          "marginal_nll": -0.06679883234049243,
+          "fair_energy": 1.2675951160951056,
+          "temporal_variogram": 0.038253035018794145,
+          "spatial_variogram": 0.05237662580066414,
+          "spatiotemporal_variogram": 0.05833437822317057,
+          "horizon_nll": -0.9533892114697279
+        },
+        "2023-09-25-01": {
+          "squared_error": 0.07983940097991556,
+          "crps": 0.1366332413968781,
+          "joint_nll": -9.738323858424836,
+          "marginal_nll": -0.0657330209530403,
+          "fair_energy": 1.0540740659479229,
+          "temporal_variogram": 0.03975525924340405,
+          "spatial_variogram": 0.037859437555966505,
+          "spatiotemporal_variogram": 0.042105876047062576,
+          "horizon_nll": -0.7893826278279981
+        },
+        "2023-10-05-01": {
+          "squared_error": 0.09058226481180322,
+          "crps": 0.13670037264537663,
+          "joint_nll": -12.705865737999062,
+          "marginal_nll": -0.10421898476841555,
+          "fair_energy": 1.1019020204742307,
+          "temporal_variogram": 0.03946780866080402,
+          "spatial_variogram": 0.040876264000945794,
+          "spatiotemporal_variogram": 0.046107016643906956,
+          "horizon_nll": -1.0643841596706825
+        },
+        "2024-05-28-02": {
+          "squared_error": 0.11975665959096983,
+          "crps": 0.17234847108144513,
+          "joint_nll": 2.5009159726760206,
+          "marginal_nll": 0.36229279819574944,
+          "fair_energy": 1.3195736018616486,
+          "temporal_variogram": 0.05196247997558312,
+          "spatial_variogram": 0.05736536927907384,
+          "spatiotemporal_variogram": 0.06007938027642295,
+          "horizon_nll": 2.560005159021123
+        },
+        "2024-05-28-10": {
+          "squared_error": 0.07991675653345495,
+          "crps": 0.13751601845339007,
+          "joint_nll": -8.996862419251729,
+          "marginal_nll": -0.038469817010041395,
+          "fair_energy": 1.0507568429240637,
+          "temporal_variogram": 0.042135474133346354,
+          "spatial_variogram": 0.0400539696942241,
+          "spatiotemporal_variogram": 0.042388350837110865,
+          "horizon_nll": -0.5323604829919085
+        }
+      }
+    },
+    "irrelevant_D": {
+      "equal_recording": {
+        "squared_error": 0.08984215446578583,
+        "crps": 0.1411387892075404,
+        "joint_nll": -9.262023480600305,
+        "marginal_nll": -0.02688452451724231,
+        "fair_energy": 1.113021890178958,
+        "temporal_variogram": 0.04148971666024195,
+        "spatial_variogram": 0.04430166700552356,
+        "spatiotemporal_variogram": 0.04814224484287598,
+        "horizon_nll": -0.48912765688158344
+      },
+      "per_recording": {
+        "2023-07-27-08": {
+          "squared_error": 0.049429839007694626,
+          "crps": 0.11207543853615137,
+          "joint_nll": -14.008765875905588,
+          "marginal_nll": -0.24837929022721367,
+          "fair_energy": 0.882608176542956,
+          "temporal_variogram": 0.037509597119166294,
+          "spatial_variogram": 0.03730683776447568,
+          "spatiotemporal_variogram": 0.03985744947328832,
+          "horizon_nll": -2.108751087807249
+        },
+        "2023-09-14-01": {
+          "squared_error": 0.11952800587087686,
+          "crps": 0.15155919313200106,
+          "joint_nll": -12.941248933688918,
+          "marginal_nll": -0.06679883234049243,
+          "fair_energy": 1.269353783525145,
+          "temporal_variogram": 0.038326293571526934,
+          "spatial_variogram": 0.052384445572957204,
+          "spatiotemporal_variogram": 0.058367136899526384,
+          "horizon_nll": -0.9559133274212142
+        },
+        "2023-09-25-01": {
+          "squared_error": 0.07983940097991556,
+          "crps": 0.1366332413968781,
+          "joint_nll": -9.779142783965476,
+          "marginal_nll": -0.0657330209530403,
+          "fair_energy": 1.0542054597234125,
+          "temporal_variogram": 0.03967566981861764,
+          "spatial_variogram": 0.03790817286862765,
+          "spatiotemporal_variogram": 0.04218314470213574,
+          "horizon_nll": -0.7973489603222951
+        },
+        "2023-10-05-01": {
+          "squared_error": 0.09058226481180322,
+          "crps": 0.13670037264537663,
+          "joint_nll": -12.647877110283344,
+          "marginal_nll": -0.10421898476841555,
+          "fair_energy": 1.1013860427751816,
+          "temporal_variogram": 0.039341414420031036,
+          "spatial_variogram": 0.04080772026234834,
+          "spatiotemporal_variogram": 0.046002534253692745,
+          "horizon_nll": -1.061824228701193
+        },
+        "2024-05-28-02": {
+          "squared_error": 0.11975665959096983,
+          "crps": 0.17234847108144513,
+          "joint_nll": 2.916758665197135,
+          "marginal_nll": 0.36229279819574944,
+          "fair_energy": 1.3192558686038938,
+          "temporal_variogram": 0.05224743242217646,
+          "spatial_variogram": 0.05739222924477577,
+          "spatiotemporal_variogram": 0.06011546081924634,
+          "horizon_nll": 2.527967598591059
+        },
+        "2024-05-28-10": {
+          "squared_error": 0.07991675653345495,
+          "crps": 0.13751601845339007,
+          "joint_nll": -9.111864844955644,
+          "marginal_nll": -0.038469817010041395,
+          "fair_energy": 1.0513220099031586,
+          "temporal_variogram": 0.04183789260993333,
+          "spatial_variogram": 0.04001059631995674,
+          "spatiotemporal_variogram": 0.04232774290936637,
+          "horizon_nll": -0.5388959356286089
+        }
+      }
+    },
+    "misaligned_D": {
+      "equal_recording": {
+        "squared_error": 0.08984215446578583,
+        "crps": 0.1411387892075404,
+        "joint_nll": -9.273796421950966,
+        "marginal_nll": -0.02688452451724231,
+        "fair_energy": 1.1134600016316665,
+        "temporal_variogram": 0.0415081124016976,
+        "spatial_variogram": 0.04429211724723179,
+        "spatiotemporal_variogram": 0.04813301944927423,
+        "horizon_nll": -0.48544480494086206
+      },
+      "per_recording": {
+        "2023-07-27-08": {
+          "squared_error": 0.049429839007694626,
+          "crps": 0.11207543853615137,
+          "joint_nll": -14.00452431150812,
+          "marginal_nll": -0.24837929022721367,
+          "fair_energy": 0.884289232873346,
+          "temporal_variogram": 0.03754106527929746,
+          "spatial_variogram": 0.0373525136059559,
+          "spatiotemporal_variogram": 0.039900512843977734,
+          "horizon_nll": -2.1138229930487036
+        },
+        "2023-09-14-01": {
+          "squared_error": 0.11952800587087686,
+          "crps": 0.15155919313200106,
+          "joint_nll": -12.930937992038437,
+          "marginal_nll": -0.06679883234049243,
+          "fair_energy": 1.2702875535843678,
+          "temporal_variogram": 0.038268167278873784,
+          "spatial_variogram": 0.05239392901349836,
+          "spatiotemporal_variogram": 0.0583789035810301,
+          "horizon_nll": -0.958235959888074
+        },
+        "2023-09-25-01": {
+          "squared_error": 0.07983940097991556,
+          "crps": 0.1366332413968781,
+          "joint_nll": -9.750564507834795,
+          "marginal_nll": -0.0657330209530403,
+          "fair_energy": 1.0548663282415833,
+          "temporal_variogram": 0.03977169604464461,
+          "spatial_variogram": 0.037863853516270723,
+          "spatiotemporal_variogram": 0.04213166881214885,
+          "horizon_nll": -0.7911022427462139
+        },
+        "2023-10-05-01": {
+          "squared_error": 0.09058226481180322,
+          "crps": 0.13670037264537663,
+          "joint_nll": -12.67682938840616,
+          "marginal_nll": -0.10421898476841555,
+          "fair_energy": 1.1007310941124713,
+          "temporal_variogram": 0.039366043279210436,
+          "spatial_variogram": 0.040756427211022184,
+          "spatiotemporal_variogram": 0.04595012532941583,
+          "horizon_nll": -1.0627048758518443
+        },
+        "2024-05-28-02": {
+          "squared_error": 0.11975665959096983,
+          "crps": 0.17234847108144513,
+          "joint_nll": 2.813658324693489,
+          "marginal_nll": 0.36229279819574944,
+          "fair_energy": 1.3204230524146265,
+          "temporal_variogram": 0.052222227294998556,
+          "spatial_variogram": 0.057414890883244515,
+          "spatiotemporal_variogram": 0.06011316411954805,
+          "horizon_nll": 2.563520921580885
+        },
+        "2024-05-28-10": {
+          "squared_error": 0.07991675653345495,
+          "crps": 0.13751601845339007,
+          "joint_nll": -9.093580656611772,
+          "marginal_nll": -0.038469817010041395,
+          "fair_energy": 1.0501627485636031,
+          "temporal_variogram": 0.04187947523316072,
+          "spatial_variogram": 0.03997108925339907,
+          "spatiotemporal_variogram": 0.042323742009524816,
+          "horizon_nll": -0.5503236796912224
+        }
+      }
+    },
+    "independent_D": {
+      "equal_recording": {
+        "squared_error": 0.08984215446578583,
+        "crps": 0.1411387892075404,
+        "joint_nll": -0.8603047845517553,
+        "marginal_nll": -0.02688452451724231,
+        "fair_energy": 1.1276338421841923,
+        "temporal_variogram": 0.06445817532045513,
+        "spatial_variogram": 0.04490852428526896,
+        "spatiotemporal_variogram": 0.04864605440301832,
+        "horizon_nll": -0.21507619613793857
+      },
+      "per_recording": {
+        "2023-07-27-08": {
+          "squared_error": 0.049429839007694626,
+          "crps": 0.11207543853615137,
+          "joint_nll": -7.948137287270839,
+          "marginal_nll": -0.24837929022721367,
+          "fair_energy": 0.8993666560578377,
+          "temporal_variogram": 0.06308418826751747,
+          "spatial_variogram": 0.0387660525027758,
+          "spatiotemporal_variogram": 0.041115014580187896,
+          "horizon_nll": -1.9870343218177093
+        },
+        "2023-09-14-01": {
+          "squared_error": 0.11952800587087686,
+          "crps": 0.15155919313200106,
+          "joint_nll": -2.137562634895759,
+          "marginal_nll": -0.06679883234049243,
+          "fair_energy": 1.2858841432730457,
+          "temporal_variogram": 0.06150066803384119,
+          "spatial_variogram": 0.05261392656100643,
+          "spatiotemporal_variogram": 0.058449636697855974,
+          "horizon_nll": -0.5343906587239395
+        },
+        "2023-09-25-01": {
+          "squared_error": 0.07983940097991556,
+          "crps": 0.1366332413968781,
+          "joint_nll": -2.1034566704972892,
+          "marginal_nll": -0.0657330209530403,
+          "fair_energy": 1.070787184765195,
+          "temporal_variogram": 0.062244688535139994,
+          "spatial_variogram": 0.038457780863536045,
+          "spatiotemporal_variogram": 0.04269198543901876,
+          "horizon_nll": -0.5258641676243221
+        },
+        "2023-10-05-01": {
+          "squared_error": 0.09058226481180322,
+          "crps": 0.13670037264537663,
+          "joint_nll": -3.3350075125893,
+          "marginal_nll": -0.10421898476841555,
+          "fair_energy": 1.115518626933062,
+          "temporal_variogram": 0.06336941768104852,
+          "spatial_variogram": 0.041273511429801686,
+          "spatiotemporal_variogram": 0.04654504244955328,
+          "horizon_nll": -0.8337518781473248
+        },
+        "2024-05-28-02": {
+          "squared_error": 0.11975665959096983,
+          "crps": 0.17234847108144513,
+          "joint_nll": 11.59336954226398,
+          "marginal_nll": 0.36229279819574944,
+          "fair_energy": 1.328242254112489,
+          "temporal_variogram": 0.07184037231305838,
+          "spatial_variogram": 0.05782976099571484,
+          "spatiotemporal_variogram": 0.060387680666047966,
+          "horizon_nll": 2.898342385565995
+        },
+        "2024-05-28-10": {
+          "squared_error": 0.07991675653345495,
+          "crps": 0.13751601845339007,
+          "joint_nll": -1.231034144321325,
+          "marginal_nll": -0.038469817010041395,
+          "fair_energy": 1.0660041879635238,
+          "temporal_variogram": 0.06470971709212514,
+          "spatial_variogram": 0.040510113358779014,
+          "spatiotemporal_variogram": 0.04268696658544605,
+          "horizon_nll": -0.3077585360803314
+        }
+      }
+    },
+    "fixed_V_static_D": {
+      "equal_recording": {
+        "squared_error": 0.08984215446578583,
+        "crps": 0.14313856578421502,
+        "joint_nll": -7.507343453494041,
+        "marginal_nll": 0.028443157207901,
+        "fair_energy": 1.1205047773713932,
+        "temporal_variogram": 0.04420847177043169,
+        "spatial_variogram": 0.04466454559924843,
+        "spatiotemporal_variogram": 0.04862789485268415,
+        "horizon_nll": -0.03478610136891115
+      },
+      "per_recording": {
+        "2023-07-27-08": {
+          "squared_error": 0.049429839007694626,
+          "crps": 0.11353127850756396,
+          "joint_nll": -12.889831421717902,
+          "marginal_nll": -0.2090221484905951,
+          "fair_energy": 0.8863600487018604,
+          "temporal_variogram": 0.03941508889827673,
+          "spatial_variogram": 0.037450158123266755,
+          "spatiotemporal_variogram": 0.04001591291783818,
+          "horizon_nll": -1.777456933416437
+        },
+        "2023-09-14-01": {
+          "squared_error": 0.11952800587087686,
+          "crps": 0.15396087353029125,
+          "joint_nll": -11.30614044130552,
+          "marginal_nll": -0.012061047390004676,
+          "fair_energy": 1.2781128654474923,
+          "temporal_variogram": 0.04148631478972782,
+          "spatial_variogram": 0.05255991615332773,
+          "spatiotemporal_variogram": 0.05878256043631222,
+          "horizon_nll": -0.5329657639716013
+        },
+        "2023-09-25-01": {
+          "squared_error": 0.07983940097991556,
+          "crps": 0.13913641744824035,
+          "joint_nll": -7.6597965618502615,
+          "marginal_nll": -0.003580663834381285,
+          "fair_energy": 1.0642248509644023,
+          "temporal_variogram": 0.04255166407840521,
+          "spatial_variogram": 0.03828388286460404,
+          "spatiotemporal_variogram": 0.04275859643946435,
+          "horizon_nll": -0.2838892357279921
+        },
+        "2023-10-05-01": {
+          "squared_error": 0.09058226481180322,
+          "crps": 0.13924574033756532,
+          "joint_nll": -11.217420255982676,
+          "marginal_nll": -0.06193970496757619,
+          "fair_energy": 1.1110036218426202,
+          "temporal_variogram": 0.04343138439627987,
+          "spatial_variogram": 0.0413691091234433,
+          "spatiotemporal_variogram": 0.04682646871110339,
+          "horizon_nll": -0.7028701493817854
+        },
+        "2024-05-28-02": {
+          "squared_error": 0.11975665959096983,
+          "crps": 0.17347234544744494,
+          "joint_nll": 5.417851762313244,
+          "marginal_nll": 0.4438129167651528,
+          "fair_energy": 1.322058730702732,
+          "temporal_variogram": 0.0535820711857392,
+          "spatial_variogram": 0.05769402766221463,
+          "spatiotemporal_variogram": 0.06039099207275551,
+          "horizon_nll": 3.203945334791707
+        },
+        "2024-05-28-10": {
+          "squared_error": 0.07991675653345495,
+          "crps": 0.13948473943418438,
+          "joint_nll": -7.388723802421135,
+          "marginal_nll": 0.01344959116481041,
+          "fair_energy": 1.0612685465692517,
+          "temporal_variogram": 0.04478430727416132,
+          "spatial_variogram": 0.0406301796686341,
+          "spatiotemporal_variogram": 0.042992838538631256,
+          "horizon_nll": -0.11547986050735826
+        }
+      }
+    },
+    "budget_ranked_4": {
+      "equal_recording": {
+        "squared_error": 0.08984215446578583,
+        "crps": 0.1411387892075404,
+        "joint_nll": -9.243924214152571,
+        "marginal_nll": -0.02688452451724231,
+        "fair_energy": 1.1131770654472715,
+        "temporal_variogram": 0.04155044897376314,
+        "spatial_variogram": 0.04426800302997092,
+        "spatiotemporal_variogram": 0.04811539025969497,
+        "horizon_nll": -0.4838164811538071
+      },
+      "per_recording": {
+        "2023-07-27-08": {
+          "squared_error": 0.049429839007694626,
+          "crps": 0.11207543853615137,
+          "joint_nll": -13.885263394406236,
+          "marginal_nll": -0.24837929022721367,
+          "fair_energy": 0.8832885920404714,
+          "temporal_variogram": 0.037649634273257626,
+          "spatial_variogram": 0.0372757846572462,
+          "spatiotemporal_variogram": 0.03985286852147191,
+          "horizon_nll": -2.0997046756289035
+        },
+        "2023-09-14-01": {
+          "squared_error": 0.11952800587087686,
+          "crps": 0.15155919313200106,
+          "joint_nll": -12.937686959245235,
+          "marginal_nll": -0.06679883234049243,
+          "fair_energy": 1.2699890767808946,
+          "temporal_variogram": 0.03845791746517418,
+          "spatial_variogram": 0.05235155748201234,
+          "spatiotemporal_variogram": 0.05834072952367916,
+          "horizon_nll": -1.0064183255515844
+        },
+        "2023-09-25-01": {
+          "squared_error": 0.07983940097991556,
+          "crps": 0.1366332413968781,
+          "joint_nll": -9.636360827537167,
+          "marginal_nll": -0.0657330209530403,
+          "fair_energy": 1.0542035415743534,
+          "temporal_variogram": 0.03985483282344576,
+          "spatial_variogram": 0.03779137806890862,
+          "spatiotemporal_variogram": 0.04207434846883998,
+          "horizon_nll": -0.7725606349612604
+        },
+        "2023-10-05-01": {
+          "squared_error": 0.09058226481180322,
+          "crps": 0.13670037264537663,
+          "joint_nll": -12.669474736201593,
+          "marginal_nll": -0.10421898476841555,
+          "fair_energy": 1.1008354738316988,
+          "temporal_variogram": 0.03914441216515006,
+          "spatial_variogram": 0.04082242222229226,
+          "spatiotemporal_variogram": 0.04596493452760419,
+          "horizon_nll": -1.0671463018652214
+        },
+        "2024-05-28-02": {
+          "squared_error": 0.11975665959096983,
+          "crps": 0.17234847108144513,
+          "joint_nll": 2.7888451719136422,
+          "marginal_nll": 0.36229279819574944,
+          "fair_energy": 1.3205191188558056,
+          "temporal_variogram": 0.0522460869164909,
+          "spatial_variogram": 0.057418606799440136,
+          "spatiotemporal_variogram": 0.06014878397353553,
+          "horizon_nll": 2.593281835858777
+        },
+        "2024-05-28-10": {
+          "squared_error": 0.07991675653345495,
+          "crps": 0.13751601845339007,
+          "joint_nll": -9.12360453943883,
+          "marginal_nll": -0.038469817010041395,
+          "fair_energy": 1.0502265896004046,
+          "temporal_variogram": 0.041949810199060356,
+          "spatial_variogram": 0.03994826894992594,
+          "spatiotemporal_variogram": 0.04231067654303901,
+          "horizon_nll": -0.5503507847746496
+        }
+      },
+      "mean_aux_read": 4.0,
+      "fully_missing_fraction": 0.0
+    },
+    "budget_ranked_8": {
+      "equal_recording": {
+        "squared_error": 0.08984215446578583,
+        "crps": 0.1411387892075404,
+        "joint_nll": -9.293619170280827,
+        "marginal_nll": -0.02688452451724231,
+        "fair_energy": 1.1134933711511765,
+        "temporal_variogram": 0.04148123116133995,
+        "spatial_variogram": 0.044287247208392326,
+        "spatiotemporal_variogram": 0.048138433160075475,
+        "horizon_nll": -0.4857197642793329
+      },
+      "per_recording": {
+        "2023-07-27-08": {
+          "squared_error": 0.049429839007694626,
+          "crps": 0.11207543853615137,
+          "joint_nll": -13.972952951894413,
+          "marginal_nll": -0.24837929022721367,
+          "fair_energy": 0.8836970198870726,
+          "temporal_variogram": 0.03757301656753266,
+          "spatial_variogram": 0.03731124234027522,
+          "spatiotemporal_variogram": 0.039894304952195314,
+          "horizon_nll": -2.104971626801397
+        },
+        "2023-09-14-01": {
+          "squared_error": 0.11952800587087686,
+          "crps": 0.15155919313200106,
+          "joint_nll": -12.875310015730875,
+          "marginal_nll": -0.06679883234049243,
+          "fair_energy": 1.2696521366820326,
+          "temporal_variogram": 0.03835427822882464,
+          "spatial_variogram": 0.05235655819826479,
+          "spatiotemporal_variogram": 0.058381489611069065,
+          "horizon_nll": -0.9596270824076649
+        },
+        "2023-09-25-01": {
+          "squared_error": 0.07983940097991556,
+          "crps": 0.1366332413968781,
+          "joint_nll": -9.741167486558018,
+          "marginal_nll": -0.0657330209530403,
+          "fair_energy": 1.054563264321212,
+          "temporal_variogram": 0.03980300069954607,
+          "spatial_variogram": 0.037808706207711096,
+          "spatiotemporal_variogram": 0.0420828922092403,
+          "horizon_nll": -0.778944316015291
+        },
+        "2023-10-05-01": {
+          "squared_error": 0.09058226481180322,
+          "crps": 0.13670037264537663,
+          "joint_nll": -12.731405791685221,
+          "marginal_nll": -0.10421898476841555,
+          "fair_energy": 1.1016993708308593,
+          "temporal_variogram": 0.03917594229222199,
+          "spatial_variogram": 0.04080910391108766,
+          "spatiotemporal_variogram": 0.045955376091629634,
+          "horizon_nll": -1.0783261344120774
+        },
+        "2024-05-28-02": {
+          "squared_error": 0.11975665959096983,
+          "crps": 0.17234847108144513,
+          "joint_nll": 2.7990007051831505,
+          "marginal_nll": 0.36229279819574944,
+          "fair_energy": 1.3208951219826932,
+          "temporal_variogram": 0.05217701898490076,
+          "spatial_variogram": 0.05742415293860327,
+          "spatiotemporal_variogram": 0.06017216606553758,
+          "horizon_nll": 2.5624802032406135
+        },
+        "2024-05-28-10": {
+          "squared_error": 0.07991675653345495,
+          "crps": 0.13751601845339007,
+          "joint_nll": -9.239879480999576,
+          "marginal_nll": -0.038469817010041395,
+          "fair_energy": 1.0504533132031897,
+          "temporal_variogram": 0.04180413019501357,
+          "spatial_variogram": 0.04001371965441193,
+          "spatiotemporal_variogram": 0.04234437003078094,
+          "horizon_nll": -0.5549296292801811
+        }
+      },
+      "mean_aux_read": 8.0,
+      "fully_missing_fraction": 0.0
+    },
+    "budget_ranked_15": {
+      "equal_recording": {
+        "squared_error": 0.08984215446578583,
+        "crps": 0.1411387892075404,
+        "joint_nll": -9.304558282899785,
+        "marginal_nll": -0.02688452451724231,
+        "fair_energy": 1.1130066185174805,
+        "temporal_variogram": 0.041498542865679874,
+        "spatial_variogram": 0.04427574367851068,
+        "spatiotemporal_variogram": 0.048127064483601094,
+        "horizon_nll": -0.4834154272626726
+      },
+      "per_recording": {
+        "2023-07-27-08": {
+          "squared_error": 0.049429839007694626,
+          "crps": 0.11207543853615137,
+          "joint_nll": -13.928870409273438,
+          "marginal_nll": -0.24837929022721367,
+          "fair_energy": 0.8827902098135694,
+          "temporal_variogram": 0.037609756752440354,
+          "spatial_variogram": 0.03730277681763147,
+          "spatiotemporal_variogram": 0.03988781185217131,
+          "horizon_nll": -2.097663069704035
+        },
+        "2023-09-14-01": {
+          "squared_error": 0.11952800587087686,
+          "crps": 0.15155919313200106,
+          "joint_nll": -12.94900476883815,
+          "marginal_nll": -0.06679883234049243,
+          "fair_energy": 1.2689209229659109,
+          "temporal_variogram": 0.03821417203588107,
+          "spatial_variogram": 0.05237254868718405,
+          "spatiotemporal_variogram": 0.058351602956082785,
+          "horizon_nll": -0.9426297082087532
+        },
+        "2023-09-25-01": {
+          "squared_error": 0.07983940097991556,
+          "crps": 0.1366332413968781,
+          "joint_nll": -9.687632261320848,
+          "marginal_nll": -0.0657330209530403,
+          "fair_energy": 1.0551764923953206,
+          "temporal_variogram": 0.03978397160183174,
+          "spatial_variogram": 0.03783046519477173,
+          "spatiotemporal_variogram": 0.042113525008975194,
+          "horizon_nll": -0.7765321414721901
+        },
+        "2023-10-05-01": {
+          "squared_error": 0.09058226481180322,
+          "crps": 0.13670037264537663,
+          "joint_nll": -12.709377193157357,
+          "marginal_nll": -0.10421898476841555,
+          "fair_energy": 1.1024998648160447,
+          "temporal_variogram": 0.03934437621433072,
+          "spatial_variogram": 0.040817211974030744,
+          "spatiotemporal_variogram": 0.04600050914438162,
+          "horizon_nll": -1.0697198431626298
+        },
+        "2024-05-28-02": {
+          "squared_error": 0.11975665959096983,
+          "crps": 0.17234847108144513,
+          "joint_nll": 2.6474327536954796,
+          "marginal_nll": 0.36229279819574944,
+          "fair_energy": 1.31885193728796,
+          "temporal_variogram": 0.05214797261464379,
+          "spatial_variogram": 0.05737835182041057,
+          "spatiotemporal_variogram": 0.06012586281001338,
+          "horizon_nll": 2.540777872288808
+        },
+        "2024-05-28-10": {
+          "squared_error": 0.07991675653345495,
+          "crps": 0.13751601845339007,
+          "joint_nll": -9.199897818504395,
+          "marginal_nll": -0.038469817010041395,
+          "fair_energy": 1.049800283826078,
+          "temporal_variogram": 0.04189100797495154,
+          "spatial_variogram": 0.03995310757703544,
+          "spatiotemporal_variogram": 0.04228307512998228,
+          "horizon_nll": -0.5547256733172352
+        }
+      },
+      "mean_aux_read": 15.0,
+      "fully_missing_fraction": 0.0
+    },
+    "budget_random_4": {
+      "equal_recording": {
+        "squared_error": 0.08984215446578583,
+        "crps": 0.1411387892075404,
+        "joint_nll": -9.283565101706731,
+        "marginal_nll": -0.02688452451724231,
+        "fair_energy": 1.1134077629076593,
+        "temporal_variogram": 0.04144280629045537,
+        "spatial_variogram": 0.04429130897402049,
+        "spatiotemporal_variogram": 0.04813067760946486,
+        "horizon_nll": -0.4884146764462934
+      },
+      "per_recording": {
+        "2023-07-27-08": {
+          "squared_error": 0.049429839007694626,
+          "crps": 0.11207543853615137,
+          "joint_nll": -13.995429884288084,
+          "marginal_nll": -0.24837929022721367,
+          "fair_energy": 0.883952571310335,
+          "temporal_variogram": 0.03746644731367402,
+          "spatial_variogram": 0.03734864483851021,
+          "spatiotemporal_variogram": 0.03989219252681185,
+          "horizon_nll": -2.0996460842204776
+        },
+        "2023-09-14-01": {
+          "squared_error": 0.11952800587087686,
+          "crps": 0.15155919313200106,
+          "joint_nll": -12.913676709537684,
+          "marginal_nll": -0.06679883234049243,
+          "fair_energy": 1.2687639644501916,
+          "temporal_variogram": 0.038348568323271534,
+          "spatial_variogram": 0.05230636203275431,
+          "spatiotemporal_variogram": 0.05827022971425292,
+          "horizon_nll": -0.9706914789807284
+        },
+        "2023-09-25-01": {
+          "squared_error": 0.07983940097991556,
+          "crps": 0.1366332413968781,
+          "joint_nll": -9.719323391092358,
+          "marginal_nll": -0.0657330209530403,
+          "fair_energy": 1.055455487185684,
+          "temporal_variogram": 0.03970349894735714,
+          "spatial_variogram": 0.03789325703865924,
+          "spatiotemporal_variogram": 0.04214980344734717,
+          "horizon_nll": -0.7784686609619899
+        },
+        "2023-10-05-01": {
+          "squared_error": 0.09058226481180322,
+          "crps": 0.13670037264537663,
+          "joint_nll": -12.766518295410894,
+          "marginal_nll": -0.10421898476841555,
+          "fair_energy": 1.1026502988855231,
+          "temporal_variogram": 0.03923672699890188,
+          "spatial_variogram": 0.040826976602782256,
+          "spatiotemporal_variogram": 0.04604937765169956,
+          "horizon_nll": -1.07512353781581
+        },
+        "2024-05-28-02": {
+          "squared_error": 0.11975665959096983,
+          "crps": 0.17234847108144513,
+          "joint_nll": 2.7680015390582646,
+          "marginal_nll": 0.36229279819574944,
+          "fair_energy": 1.3192182419472975,
+          "temporal_variogram": 0.05204014404652201,
+          "spatial_variogram": 0.057409580226701305,
+          "spatiotemporal_variogram": 0.0601486790125093,
+          "horizon_nll": 2.529359417091143
+        },
+        "2024-05-28-10": {
+          "squared_error": 0.07991675653345495,
+          "crps": 0.13751601845339007,
+          "joint_nll": -9.074443868969642,
+          "marginal_nll": -0.038469817010041395,
+          "fair_energy": 1.0504060136669249,
+          "temporal_variogram": 0.041861452113005584,
+          "spatial_variogram": 0.03996303310471565,
+          "spatiotemporal_variogram": 0.04227378330416834,
+          "horizon_nll": -0.5359177137898975
+        }
+      },
+      "mean_aux_read": 4.0,
+      "fully_missing_fraction": 0.0
+    },
+    "budget_random_8": {
+      "equal_recording": {
+        "squared_error": 0.08984215446578583,
+        "crps": 0.1411387892075404,
+        "joint_nll": -9.297873761019023,
+        "marginal_nll": -0.02688452451724231,
+        "fair_energy": 1.1133177021880718,
+        "temporal_variogram": 0.041492450597394946,
+        "spatial_variogram": 0.04428628635211862,
+        "spatiotemporal_variogram": 0.04813513866802486,
+        "horizon_nll": -0.4863235829172197
+      },
+      "per_recording": {
+        "2023-07-27-08": {
+          "squared_error": 0.049429839007694626,
+          "crps": 0.11207543853615137,
+          "joint_nll": -13.89945756688793,
+          "marginal_nll": -0.24837929022721367,
+          "fair_energy": 0.8830302847394563,
+          "temporal_variogram": 0.03767671768162313,
+          "spatial_variogram": 0.03727416119348099,
+          "spatiotemporal_variogram": 0.03986116354684461,
+          "horizon_nll": -2.0992464174027146
+        },
+        "2023-09-14-01": {
+          "squared_error": 0.11952800587087686,
+          "crps": 0.15155919313200106,
+          "joint_nll": -12.914562188842094,
+          "marginal_nll": -0.06679883234049243,
+          "fair_energy": 1.2699748284644046,
+          "temporal_variogram": 0.03839753123731554,
+          "spatial_variogram": 0.052365284625543115,
+          "spatiotemporal_variogram": 0.058387779585191514,
+          "horizon_nll": -0.968393144538931
+        },
+        "2023-09-25-01": {
+          "squared_error": 0.07983940097991556,
+          "crps": 0.1366332413968781,
+          "joint_nll": -9.699239895070932,
+          "marginal_nll": -0.0657330209530403,
+          "fair_energy": 1.0556599491765666,
+          "temporal_variogram": 0.039696285355750406,
+          "spatial_variogram": 0.03790095065543529,
+          "spatiotemporal_variogram": 0.04216579546942876,
+          "horizon_nll": -0.7746583501037323
+        },
+        "2023-10-05-01": {
+          "squared_error": 0.09058226481180322,
+          "crps": 0.13670037264537663,
+          "joint_nll": -12.799837162889954,
+          "marginal_nll": -0.10421898476841555,
+          "fair_energy": 1.1014800185808047,
+          "temporal_variogram": 0.03909239923775188,
+          "spatial_variogram": 0.04077989421884966,
+          "spatiotemporal_variogram": 0.04596891412183248,
+          "horizon_nll": -1.0754334622160737
+        },
+        "2024-05-28-02": {
+          "squared_error": 0.11975665959096983,
+          "crps": 0.17234847108144513,
+          "joint_nll": 2.675199977295203,
+          "marginal_nll": 0.36229279819574944,
+          "fair_energy": 1.3197455963517892,
+          "temporal_variogram": 0.052171020931978965,
+          "spatial_variogram": 0.057387886416672924,
+          "spatiotemporal_variogram": 0.0601078656671953,
+          "horizon_nll": 2.552106603111259
+        },
+        "2024-05-28-10": {
+          "squared_error": 0.07991675653345495,
+          "crps": 0.13751601845339007,
+          "joint_nll": -9.149345729718437,
+          "marginal_nll": -0.038469817010041395,
+          "fair_energy": 1.0500155358154086,
+          "temporal_variogram": 0.04192074913994974,
+          "spatial_variogram": 0.04000954100272974,
+          "spatiotemporal_variogram": 0.04231931361765648,
+          "horizon_nll": -0.5523167263531245
+        }
+      },
+      "mean_aux_read": 8.0,
+      "fully_missing_fraction": 0.0
+    },
+    "budget_random_15": {
+      "equal_recording": {
+        "squared_error": 0.08984215446578583,
+        "crps": 0.1411387892075404,
+        "joint_nll": -9.304558282899785,
+        "marginal_nll": -0.02688452451724231,
+        "fair_energy": 1.1130066185174805,
+        "temporal_variogram": 0.041498542865679874,
+        "spatial_variogram": 0.04427574367851068,
+        "spatiotemporal_variogram": 0.048127064483601094,
+        "horizon_nll": -0.4834154272626726
+      },
+      "per_recording": {
+        "2023-07-27-08": {
+          "squared_error": 0.049429839007694626,
+          "crps": 0.11207543853615137,
+          "joint_nll": -13.928870409273438,
+          "marginal_nll": -0.24837929022721367,
+          "fair_energy": 0.8827902098135694,
+          "temporal_variogram": 0.037609756752440354,
+          "spatial_variogram": 0.03730277681763147,
+          "spatiotemporal_variogram": 0.03988781185217131,
+          "horizon_nll": -2.097663069704035
+        },
+        "2023-09-14-01": {
+          "squared_error": 0.11952800587087686,
+          "crps": 0.15155919313200106,
+          "joint_nll": -12.94900476883815,
+          "marginal_nll": -0.06679883234049243,
+          "fair_energy": 1.2689209229659109,
+          "temporal_variogram": 0.03821417203588107,
+          "spatial_variogram": 0.05237254868718405,
+          "spatiotemporal_variogram": 0.058351602956082785,
+          "horizon_nll": -0.9426297082087532
+        },
+        "2023-09-25-01": {
+          "squared_error": 0.07983940097991556,
+          "crps": 0.1366332413968781,
+          "joint_nll": -9.687632261320848,
+          "marginal_nll": -0.0657330209530403,
+          "fair_energy": 1.0551764923953206,
+          "temporal_variogram": 0.03978397160183174,
+          "spatial_variogram": 0.03783046519477173,
+          "spatiotemporal_variogram": 0.042113525008975194,
+          "horizon_nll": -0.7765321414721901
+        },
+        "2023-10-05-01": {
+          "squared_error": 0.09058226481180322,
+          "crps": 0.13670037264537663,
+          "joint_nll": -12.709377193157357,
+          "marginal_nll": -0.10421898476841555,
+          "fair_energy": 1.1024998648160447,
+          "temporal_variogram": 0.03934437621433072,
+          "spatial_variogram": 0.040817211974030744,
+          "spatiotemporal_variogram": 0.04600050914438162,
+          "horizon_nll": -1.0697198431626298
+        },
+        "2024-05-28-02": {
+          "squared_error": 0.11975665959096983,
+          "crps": 0.17234847108144513,
+          "joint_nll": 2.6474327536954796,
+          "marginal_nll": 0.36229279819574944,
+          "fair_energy": 1.31885193728796,
+          "temporal_variogram": 0.05214797261464379,
+          "spatial_variogram": 0.05737835182041057,
+          "spatiotemporal_variogram": 0.06012586281001338,
+          "horizon_nll": 2.540777872288808
+        },
+        "2024-05-28-10": {
+          "squared_error": 0.07991675653345495,
+          "crps": 0.13751601845339007,
+          "joint_nll": -9.199897818504395,
+          "marginal_nll": -0.038469817010041395,
+          "fair_energy": 1.049800283826078,
+          "temporal_variogram": 0.04189100797495154,
+          "spatial_variogram": 0.03995310757703544,
+          "spatiotemporal_variogram": 0.04228307512998228,
+          "horizon_nll": -0.5547256733172352
+        }
+      },
+      "mean_aux_read": 15.0,
+      "fully_missing_fraction": 0.0
+    },
+    "budget_ranked_mcar_4": {
+      "equal_recording": {
+        "squared_error": 0.08984215446578583,
+        "crps": 0.1411387892075404,
+        "joint_nll": -9.281992227602771,
+        "marginal_nll": -0.02688452451724231,
+        "fair_energy": 1.1130248279097557,
+        "temporal_variogram": 0.041520185099070836,
+        "spatial_variogram": 0.04427363189432515,
+        "spatiotemporal_variogram": 0.0481199731373026,
+        "horizon_nll": -0.48176578876084897
+      },
+      "per_recording": {
+        "2023-07-27-08": {
+          "squared_error": 0.049429839007694626,
+          "crps": 0.11207543853615137,
+          "joint_nll": -13.93917398917905,
+          "marginal_nll": -0.24837929022721367,
+          "fair_energy": 0.8828781173238669,
+          "temporal_variogram": 0.03754441738422835,
+          "spatial_variogram": 0.0372832936745814,
+          "spatiotemporal_variogram": 0.03982936592895145,
+          "horizon_nll": -2.094692036735907
+        },
+        "2023-09-14-01": {
+          "squared_error": 0.11952800587087686,
+          "crps": 0.15155919313200106,
+          "joint_nll": -12.956550129487722,
+          "marginal_nll": -0.06679883234049243,
+          "fair_energy": 1.2692490933056781,
+          "temporal_variogram": 0.03828515609045682,
+          "spatial_variogram": 0.05234821463223798,
+          "spatiotemporal_variogram": 0.058358996293051225,
+          "horizon_nll": -0.9715143907598298
+        },
+        "2023-09-25-01": {
+          "squared_error": 0.07983940097991556,
+          "crps": 0.1366332413968781,
+          "joint_nll": -9.726318949617868,
+          "marginal_nll": -0.0657330209530403,
+          "fair_energy": 1.0540250500502766,
+          "temporal_variogram": 0.03974362285561305,
+          "spatial_variogram": 0.0378349183227677,
+          "spatiotemporal_variogram": 0.04213674251886975,
+          "horizon_nll": -0.7642243768155044
+        },
+        "2023-10-05-01": {
+          "squared_error": 0.09058226481180322,
+          "crps": 0.13670037264537663,
+          "joint_nll": -12.70916877129982,
+          "marginal_nll": -0.10421898476841555,
+          "fair_energy": 1.1018813913754333,
+          "temporal_variogram": 0.03933427213936262,
+          "spatial_variogram": 0.040771684263929485,
+          "spatiotemporal_variogram": 0.04595947925483831,
+          "horizon_nll": -1.071438065873381
+        },
+        "2024-05-28-02": {
+          "squared_error": 0.11975665959096983,
+          "crps": 0.17234847108144513,
+          "joint_nll": 2.7091644009294473,
+          "marginal_nll": 0.36229279819574944,
+          "fair_energy": 1.3197815691591424,
+          "temporal_variogram": 0.052282722667640294,
+          "spatial_variogram": 0.057430261957271286,
+          "spatiotemporal_variogram": 0.06012218164674406,
+          "horizon_nll": 2.554518799473568
+        },
+        "2024-05-28-10": {
+          "squared_error": 0.07991675653345495,
+          "crps": 0.13751601845339007,
+          "joint_nll": -9.06990592696162,
+          "marginal_nll": -0.038469817010041395,
+          "fair_energy": 1.0503337462441364,
+          "temporal_variogram": 0.04193091945712389,
+          "spatial_variogram": 0.03997341851516306,
+          "spatiotemporal_variogram": 0.04231307318136084,
+          "horizon_nll": -0.5432446618540415
+        }
+      },
+      "mean_aux_read": 1.786764705882353,
+      "fully_missing_fraction": 0.11029411764705882
+    },
+    "budget_ranked_mcar_8": {
+      "equal_recording": {
+        "squared_error": 0.08984215446578583,
+        "crps": 0.1411387892075404,
+        "joint_nll": -9.253727581823366,
+        "marginal_nll": -0.02688452451724231,
+        "fair_energy": 1.1133091869838312,
+        "temporal_variogram": 0.04150123564463165,
+        "spatial_variogram": 0.044271785254636487,
+        "spatiotemporal_variogram": 0.04811688435621127,
+        "horizon_nll": -0.47935068196567965
+      },
+      "per_recording": {
+        "2023-07-27-08": {
+          "squared_error": 0.049429839007694626,
+          "crps": 0.11207543853615137,
+          "joint_nll": -13.93662945742329,
+          "marginal_nll": -0.24837929022721367,
+          "fair_energy": 0.8837793666108588,
+          "temporal_variogram": 0.037592960689810655,
+          "spatial_variogram": 0.0373027043633174,
+          "spatiotemporal_variogram": 0.03986324010113506,
+          "horizon_nll": -2.1060214250580898
+        },
+        "2023-09-14-01": {
+          "squared_error": 0.11952800587087686,
+          "crps": 0.15155919313200106,
+          "joint_nll": -12.89300297725158,
+          "marginal_nll": -0.06679883234049243,
+          "fair_energy": 1.2691969984983018,
+          "temporal_variogram": 0.038327135080143,
+          "spatial_variogram": 0.05234478051611457,
+          "spatiotemporal_variogram": 0.058288775536948965,
+          "horizon_nll": -0.9596526779223121
+        },
+        "2023-09-25-01": {
+          "squared_error": 0.07983940097991556,
+          "crps": 0.1366332413968781,
+          "joint_nll": -9.693891648027101,
+          "marginal_nll": -0.0657330209530403,
+          "fair_energy": 1.0549132037649116,
+          "temporal_variogram": 0.0396627602724528,
+          "spatial_variogram": 0.03783076449223334,
+          "spatiotemporal_variogram": 0.042127071713287216,
+          "horizon_nll": -0.7584482590926349
+        },
+        "2023-10-05-01": {
+          "squared_error": 0.09058226481180322,
+          "crps": 0.13670037264537663,
+          "joint_nll": -12.825126561469194,
+          "marginal_nll": -0.10421898476841555,
+          "fair_energy": 1.1020988843105743,
+          "temporal_variogram": 0.03918727729130572,
+          "spatial_variogram": 0.04079178443201675,
+          "spatiotemporal_variogram": 0.04600638079177981,
+          "horizon_nll": -1.0775433978720115
+        },
+        "2024-05-28-02": {
+          "squared_error": 0.11975665959096983,
+          "crps": 0.17234847108144513,
+          "joint_nll": 2.858975523573339,
+          "marginal_nll": 0.36229279819574944,
+          "fair_energy": 1.3194397137683997,
+          "temporal_variogram": 0.05226418035285101,
+          "spatial_variogram": 0.057388882857168866,
+          "spatiotemporal_variogram": 0.06008532165868504,
+          "horizon_nll": 2.5610730137454776
+        },
+        "2024-05-28-10": {
+          "squared_error": 0.07991675653345495,
+          "crps": 0.13751601845339007,
+          "joint_nll": -9.03269037034237,
+          "marginal_nll": -0.038469817010041395,
+          "fair_energy": 1.0504269549499412,
+          "temporal_variogram": 0.04197310018122671,
+          "spatial_variogram": 0.03997179486696796,
+          "spatiotemporal_variogram": 0.0423305163354315,
+          "horizon_nll": -0.5355113455945071
+        }
+      },
+      "mean_aux_read": 3.551470588235294,
+      "fully_missing_fraction": 0.00980392156862745
+    },
+    "budget_ranked_mcar_15": {
+      "equal_recording": {
+        "squared_error": 0.08984215446578583,
+        "crps": 0.1411387892075404,
+        "joint_nll": -9.248983793389188,
+        "marginal_nll": -0.02688452451724231,
+        "fair_energy": 1.1131140889625282,
+        "temporal_variogram": 0.0415145300899903,
+        "spatial_variogram": 0.044293304522413146,
+        "spatiotemporal_variogram": 0.04813456156539159,
+        "horizon_nll": -0.4778933100452542
+      },
+      "per_recording": {
+        "2023-07-27-08": {
+          "squared_error": 0.049429839007694626,
+          "crps": 0.11207543853615137,
+          "joint_nll": -13.896423559317338,
+          "marginal_nll": -0.24837929022721367,
+          "fair_energy": 0.882780499947521,
+          "temporal_variogram": 0.03763382747147284,
+          "spatial_variogram": 0.037270491946795034,
+          "spatiotemporal_variogram": 0.03982606825990846,
+          "horizon_nll": -2.102678024375818
+        },
+        "2023-09-14-01": {
+          "squared_error": 0.11952800587087686,
+          "crps": 0.15155919313200106,
+          "joint_nll": -12.890056045676959,
+          "marginal_nll": -0.06679883234049243,
+          "fair_energy": 1.2689242975629065,
+          "temporal_variogram": 0.03829189203349679,
+          "spatial_variogram": 0.05241162351921505,
+          "spatiotemporal_variogram": 0.05836767759377517,
+          "horizon_nll": -0.9291023079951564
+        },
+        "2023-09-25-01": {
+          "squared_error": 0.07983940097991556,
+          "crps": 0.1366332413968781,
+          "joint_nll": -9.738202041290378,
+          "marginal_nll": -0.0657330209530403,
+          "fair_energy": 1.0550538854718192,
+          "temporal_variogram": 0.03978126919418049,
+          "spatial_variogram": 0.03789456376879713,
+          "spatiotemporal_variogram": 0.04217615925618917,
+          "horizon_nll": -0.7704655244612949
+        },
+        "2023-10-05-01": {
+          "squared_error": 0.09058226481180322,
+          "crps": 0.13670037264537663,
+          "joint_nll": -12.774620919754186,
+          "marginal_nll": -0.10421898476841555,
+          "fair_energy": 1.1025228917738357,
+          "temporal_variogram": 0.039247801474217844,
+          "spatial_variogram": 0.04080474855742935,
+          "spatiotemporal_variogram": 0.046003514668517285,
+          "horizon_nll": -1.077407038372927
+        },
+        "2024-05-28-02": {
+          "squared_error": 0.11975665959096983,
+          "crps": 0.17234847108144513,
+          "joint_nll": 2.867748339755125,
+          "marginal_nll": 0.36229279819574944,
+          "fair_energy": 1.3191643199395768,
+          "temporal_variogram": 0.05214454195453458,
+          "spatial_variogram": 0.05742674916552508,
+          "spatiotemporal_variogram": 0.06013432089095142,
+          "horizon_nll": 2.5669042249223657
+        },
+        "2024-05-28-10": {
+          "squared_error": 0.07991675653345495,
+          "crps": 0.13751601845339007,
+          "joint_nll": -9.062348534051392,
+          "marginal_nll": -0.038469817010041395,
+          "fair_energy": 1.05023863907951,
+          "temporal_variogram": 0.04198784841203927,
+          "spatial_variogram": 0.03995165017671723,
+          "spatiotemporal_variogram": 0.04229962872300805,
+          "horizon_nll": -0.5546111899886943
+        }
+      },
+      "mean_aux_read": 6.764705882352941,
+      "fully_missing_fraction": 0.0
+    }
+  },
+  "atlas": {
+    "M0V0D1": {
+      "support_recordings": 6,
+      "recording_order": [
+        "2023-07-27-08",
+        "2023-09-14-01",
+        "2023-09-25-01",
+        "2023-10-05-01",
+        "2024-05-28-02",
+        "2024-05-28-10"
+      ],
+      "mse_horizon_by_class": [
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "crps_horizon_by_class": [
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "joint_nll_gain": -0.0418374002948948,
+      "paired_joint_nll_95": [
+        -0.08058738233144098,
+        0.005966034290884092
+      ],
+      "projected_horizon_nll_gain": [
+        -0.011859446552174172,
+        -0.003551892619163039,
+        -0.017604409257044224,
+        0.003864105492042641
+      ],
+      "projected_horizon_max_t_p": [
+        0.15625,
+        0.96875,
+        0.1875,
+        0.9375
+      ],
+      "dependence_variogram_gains": {
+        "temporal_variogram": -1.3923533587912651e-05,
+        "spatial_variogram": 1.0384443038233215e-05,
+        "spatiotemporal_variogram": 1.115014451254955e-05
+      },
+      "negative_transfer_fraction": 0.5343137254901961,
+      "negative_transfer_recording_fraction": 0.8333333333333334,
+      "by_regime": {
+        "False": {
+          "n_windows": 183,
+          "n_recordings": 6,
+          "nll_gain": -0.08693048913598576
+        },
+        "True": {
+          "n_windows": 225,
+          "n_recordings": 6,
+          "nll_gain": -0.0051616880374741455
+        }
+      }
+    },
+    "M0V1D0": {
+      "support_recordings": 6,
+      "recording_order": [
+        "2023-07-27-08",
+        "2023-09-14-01",
+        "2023-09-25-01",
+        "2023-10-05-01",
+        "2024-05-28-02",
+        "2024-05-28-10"
+      ],
+      "mse_horizon_by_class": [
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "crps_horizon_by_class": [
+        [
+          0.0001075913127931869,
+          0.00011086204159050685,
+          -0.0001595537790664599,
+          -0.0005227277784159059,
+          0.00043332332926542027,
+          0.00018560762872138196,
+          0.001460523326584077,
+          0.00016250890569572264
+        ],
+        [
+          0.00010220791109740673,
+          5.1412199984378357e-05,
+          -2.229684545579716e-05,
+          0.0005423686032504947,
+          0.0003373338359210517,
+          5.6576176576740705e-05,
+          0.00015710620546490663,
+          0.00024392473261546825
+        ],
+        [
+          4.573959376370614e-05,
+          8.023217835946827e-05,
+          5.7848642857427236e-05,
+          0.0005989739414365818,
+          0.0003789483976098955,
+          6.24944108936965e-05,
+          -0.00017686704802883602,
+          0.0002432869495233874
+        ],
+        [
+          0.0001944027964349048,
+          4.546683933712635e-05,
+          0.000267623073927384,
+          -7.656784115333954e-05,
+          0.00021310172869658944,
+          0.00013888816773234967,
+          0.0006891205068181757,
+          0.00044379829863422187
+        ]
+      ],
+      "joint_nll_gain": 0.004576211368947696,
+      "paired_joint_nll_95": [
+        -0.24324821912506703,
+        0.22878626273995215
+      ],
+      "projected_horizon_nll_gain": [
+        0.007637268933786357,
+        -0.025730313763407387,
+        -0.0375326822168136,
+        0.007084554334545665
+      ],
+      "projected_horizon_max_t_p": [
+        1.0,
+        0.8125,
+        0.78125,
+        0.96875
+      ],
+      "dependence_variogram_gains": {
+        "temporal_variogram": 0.0005683425824591467,
+        "spatial_variogram": 0.00011080993944402748,
+        "spatiotemporal_variogram": 0.0001217680775901895
+      },
+      "negative_transfer_fraction": 0.3553921568627451,
+      "negative_transfer_recording_fraction": 0.5,
+      "by_regime": {
+        "False": {
+          "n_windows": 183,
+          "n_recordings": 6,
+          "nll_gain": -0.09980483088722261
+        },
+        "True": {
+          "n_windows": 225,
+          "n_recordings": 6,
+          "nll_gain": 0.08947279240396622
+        }
+      }
+    },
+    "M0V1D1": {
+      "support_recordings": 6,
+      "recording_order": [
+        "2023-07-27-08",
+        "2023-09-14-01",
+        "2023-09-25-01",
+        "2023-10-05-01",
+        "2024-05-28-02",
+        "2024-05-28-10"
+      ],
+      "mse_horizon_by_class": [
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "crps_horizon_by_class": [
+        [
+          0.0001075913127931869,
+          0.00011086204159050685,
+          -0.0001595537790664599,
+          -0.0005227277784159059,
+          0.00043332332926542027,
+          0.00018560762872138196,
+          0.001460523326584077,
+          0.00016250890569572264
+        ],
+        [
+          0.00010220791109740673,
+          5.1412199984378357e-05,
+          -2.229684545579716e-05,
+          0.0005423686032504947,
+          0.0003373338359210517,
+          5.6576176576740705e-05,
+          0.00015710620546490663,
+          0.00024392473261546825
+        ],
+        [
+          4.573959376370614e-05,
+          8.023217835946827e-05,
+          5.7848642857427236e-05,
+          0.0005989739414365818,
+          0.0003789483976098955,
+          6.24944108936965e-05,
+          -0.00017686704802883602,
+          0.0002432869495233874
+        ],
+        [
+          0.0001944027964349048,
+          4.546683933712635e-05,
+          0.000267623073927384,
+          -7.656784115333954e-05,
+          0.00021310172869658944,
+          0.00013888816773234967,
+          0.0006891205068181757,
+          0.00044379829863422187
+        ]
+      ],
+      "joint_nll_gain": -0.021571452123823925,
+      "paired_joint_nll_95": [
+        -0.279602694279882,
+        0.20148216570425437
+      ],
+      "projected_horizon_nll_gain": [
+        -0.007003979577107272,
+        -0.02980864494519631,
+        -0.05680055736358446,
+        0.012888295687291095
+      ],
+      "projected_horizon_max_t_p": [
+        1.0,
+        0.6875,
+        0.65625,
+        0.9375
+      ],
+      "dependence_variogram_gains": {
+        "temporal_variogram": 0.0005956314078259588,
+        "spatial_variogram": 0.00011726873068988031,
+        "spatiotemporal_variogram": 0.00013210646517890798
+      },
+      "negative_transfer_fraction": 0.35294117647058826,
+      "negative_transfer_recording_fraction": 0.3333333333333333,
+      "by_regime": {
+        "False": {
+          "n_windows": 183,
+          "n_recordings": 6,
+          "nll_gain": -0.18114253945085856
+        },
+        "True": {
+          "n_windows": 225,
+          "n_recordings": 6,
+          "nll_gain": 0.1082130322354976
+        }
+      }
+    },
+    "M1V0D0": {
+      "support_recordings": 6,
+      "recording_order": [
+        "2023-07-27-08",
+        "2023-09-14-01",
+        "2023-09-25-01",
+        "2023-10-05-01",
+        "2024-05-28-02",
+        "2024-05-28-10"
+      ],
+      "mse_horizon_by_class": [
+        [
+          0.0017560474167757241,
+          -0.00015237315483554898,
+          -0.0010578481238341841,
+          0.0018543249014232061,
+          0.0017802423840426074,
+          -0.000117794935399986,
+          -0.0004487494766217227,
+          0.000336547105350255
+        ],
+        [
+          0.006331488543957034,
+          0.0004332541547437864,
+          -0.00023643605711543003,
+          0.0029173542602433994,
+          0.004979454792079343,
+          -0.000304648389429953,
+          6.870398571376268e-05,
+          -0.0006683453120857379
+        ],
+        [
+          0.008603458284644799,
+          0.001013632138354473,
+          -0.0003141375919119477,
+          0.0023034905433779018,
+          0.008229964571077811,
+          -1.0573562707968492e-06,
+          0.00012972848007524764,
+          -0.00038100526395963547
+        ],
+        [
+          0.009356467258739502,
+          0.0008705661029823401,
+          -0.0006497418619411388,
+          0.010142476954171125,
+          0.01309491062226137,
+          2.216824713630684e-05,
+          0.00011982411135785784,
+          -0.0010889461764168312
+        ]
+      ],
+      "crps_horizon_by_class": [
+        [
+          0.0019041091581293351,
+          -0.00019430086527384913,
+          -0.0017000422828831964,
+          0.0005260122723471077,
+          0.0019451234646063248,
+          -0.0002205396589067542,
+          -0.000793857236284336,
+          0.00023125722020369478
+        ],
+        [
+          0.004162180738532695,
+          0.0010062236535087394,
+          -3.0264441123384816e-05,
+          0.0006318991000553003,
+          0.0036112736012652064,
+          -0.0009505573715666917,
+          9.50331595949595e-05,
+          -0.0011922040203684514
+        ],
+        [
+          0.004979712371419464,
+          0.0019331103977077962,
+          0.00029803504523143664,
+          -0.0005754783647511385,
+          0.004667832849738113,
+          -0.0004771166763281883,
+          0.00014635566466030098,
+          -0.0004733871453684128
+        ],
+        [
+          0.00450379530891212,
+          0.0014603668795087753,
+          4.063416991807312e-05,
+          0.0029858403317334914,
+          0.0066310668694291326,
+          -0.00019245511808159212,
+          0.0003574256914177003,
+          -0.001242754985388925
+        ]
+      ],
+      "joint_nll_gain": -0.028620092033930677,
+      "paired_joint_nll_95": [
+        -0.08424645682021914,
+        0.02750518436717471
+      ],
+      "projected_horizon_nll_gain": [
+        -0.0002367188521787781,
+        0.023051403294432688,
+        0.03138641002673633,
+        0.031912922220875245
+      ],
+      "projected_horizon_max_t_p": [
+        1.0,
+        0.6875,
+        0.4375,
+        0.65625
+      ],
+      "dependence_variogram_gains": {
+        "temporal_variogram": -0.0002960268836123023,
+        "spatial_variogram": 0.0002514722824217848,
+        "spatiotemporal_variogram": 0.00019387226189323173
+      },
+      "negative_transfer_fraction": 0.5465686274509803,
+      "negative_transfer_recording_fraction": 0.5,
+      "by_regime": {
+        "False": {
+          "n_windows": 183,
+          "n_recordings": 6,
+          "nll_gain": -0.02514367498763835
+        },
+        "True": {
+          "n_windows": 225,
+          "n_recordings": 6,
+          "nll_gain": -0.03144757789824843
+        }
+      }
+    },
+    "M1V0D1": {
+      "support_recordings": 6,
+      "recording_order": [
+        "2023-07-27-08",
+        "2023-09-14-01",
+        "2023-09-25-01",
+        "2023-10-05-01",
+        "2024-05-28-02",
+        "2024-05-28-10"
+      ],
+      "mse_horizon_by_class": [
+        [
+          0.0017560474167757241,
+          -0.00015237315483554898,
+          -0.0010578481238341841,
+          0.0018543249014232061,
+          0.0017802423840426074,
+          -0.000117794935399986,
+          -0.0004487494766217227,
+          0.000336547105350255
+        ],
+        [
+          0.006331488543957034,
+          0.0004332541547437864,
+          -0.00023643605711543003,
+          0.0029173542602433994,
+          0.004979454792079343,
+          -0.000304648389429953,
+          6.870398571376268e-05,
+          -0.0006683453120857379
+        ],
+        [
+          0.008603458284644799,
+          0.001013632138354473,
+          -0.0003141375919119477,
+          0.0023034905433779018,
+          0.008229964571077811,
+          -1.0573562707968492e-06,
+          0.00012972848007524764,
+          -0.00038100526395963547
+        ],
+        [
+          0.009356467258739502,
+          0.0008705661029823401,
+          -0.0006497418619411388,
+          0.010142476954171125,
+          0.01309491062226137,
+          2.216824713630684e-05,
+          0.00011982411135785784,
+          -0.0010889461764168312
+        ]
+      ],
+      "crps_horizon_by_class": [
+        [
+          0.0019041091581293351,
+          -0.00019430086527384913,
+          -0.0017000422828831964,
+          0.0005260122723471077,
+          0.0019451234646063248,
+          -0.0002205396589067542,
+          -0.000793857236284336,
+          0.00023125722020369478
+        ],
+        [
+          0.004162180738532695,
+          0.0010062236535087394,
+          -3.0264441123384816e-05,
+          0.0006318991000553003,
+          0.0036112736012652064,
+          -0.0009505573715666917,
+          9.50331595949595e-05,
+          -0.0011922040203684514
+        ],
+        [
+          0.004979712371419464,
+          0.0019331103977077962,
+          0.00029803504523143664,
+          -0.0005754783647511385,
+          0.004667832849738113,
+          -0.0004771166763281883,
+          0.00014635566466030098,
+          -0.0004733871453684128
+        ],
+        [
+          0.00450379530891212,
+          0.0014603668795087753,
+          4.063416991807312e-05,
+          0.0029858403317334914,
+          0.0066310668694291326,
+          -0.00019245511808159212,
+          0.0003574256914177003,
+          -0.001242754985388925
+        ]
+      ],
+      "joint_nll_gain": -0.06546144141066111,
+      "paired_joint_nll_95": [
+        -0.1486187663971464,
+        0.023841522431981583
+      ],
+      "projected_horizon_nll_gain": [
+        -0.010643179309714803,
+        0.022831563367529478,
+        0.014244178016629633,
+        0.03778705391182366
+      ],
+      "projected_horizon_max_t_p": [
+        0.9375,
+        0.75,
+        0.84375,
+        0.5625
+      ],
+      "dependence_variogram_gains": {
+        "temporal_variogram": -0.0003150032290239391,
+        "spatial_variogram": 0.0002677437211507514,
+        "spatiotemporal_variogram": 0.00021478830357446417
+      },
+      "negative_transfer_fraction": 0.5171568627450981,
+      "negative_transfer_recording_fraction": 0.8333333333333334,
+      "by_regime": {
+        "False": {
+          "n_windows": 183,
+          "n_recordings": 6,
+          "nll_gain": -0.10232909375676075
+        },
+        "True": {
+          "n_windows": 225,
+          "n_recordings": 6,
+          "nll_gain": -0.035475750835833424
+        }
+      }
+    },
+    "M1V1D0": {
+      "support_recordings": 6,
+      "recording_order": [
+        "2023-07-27-08",
+        "2023-09-14-01",
+        "2023-09-25-01",
+        "2023-10-05-01",
+        "2024-05-28-02",
+        "2024-05-28-10"
+      ],
+      "mse_horizon_by_class": [
+        [
+          0.0017560474167757241,
+          -0.00015237315483554898,
+          -0.0010578481238341841,
+          0.0018543249014232061,
+          0.0017802423840426074,
+          -0.000117794935399986,
+          -0.0004487494766217227,
+          0.000336547105350255
+        ],
+        [
+          0.006331488543957034,
+          0.0004332541547437864,
+          -0.00023643605711543003,
+          0.0029173542602433994,
+          0.004979454792079343,
+          -0.000304648389429953,
+          6.870398571376268e-05,
+          -0.0006683453120857379
+        ],
+        [
+          0.008603458284644799,
+          0.001013632138354473,
+          -0.0003141375919119477,
+          0.0023034905433779018,
+          0.008229964571077811,
+          -1.0573562707968492e-06,
+          0.00012972848007524764,
+          -0.00038100526395963547
+        ],
+        [
+          0.009356467258739502,
+          0.0008705661029823401,
+          -0.0006497418619411388,
+          0.010142476954171125,
+          0.01309491062226137,
+          2.216824713630684e-05,
+          0.00011982411135785784,
+          -0.0010889461764168312
+        ]
+      ],
+      "crps_horizon_by_class": [
+        [
+          0.002028532807659784,
+          -0.00012640955673663665,
+          -0.001963345690375902,
+          -0.00017448438811244727,
+          0.002463777060531061,
+          -4.7203285376970815e-05,
+          0.0006189442168164308,
+          0.00039117177224683874
+        ],
+        [
+          0.004227215788953528,
+          0.0010661272505857716,
+          -4.945441222688798e-05,
+          0.0011078337092714932,
+          0.004127141606424062,
+          -0.0009168668755749339,
+          0.00024264076801915565,
+          -0.0009963335123322394
+        ],
+        [
+          0.005119239809308915,
+          0.002049631028215721,
+          0.0003672477962242004,
+          -0.00016480559399780306,
+          0.005135607481731569,
+          -0.00042540788636544717,
+          -2.5317321110138227e-05,
+          -0.00024029966254817447
+        ],
+        [
+          0.0047228344534471205,
+          0.00150086216025145,
+          0.00032928418789514774,
+          0.0025200158070813115,
+          0.00719925635618359,
+          -6.208465107044953e-05,
+          0.0010622188584361977,
+          -0.0008182192566473175
+        ]
+      ],
+      "joint_nll_gain": -0.03207415535614914,
+      "paired_joint_nll_95": [
+        -0.25964069373412485,
+        0.16840303489303865
+      ],
+      "projected_horizon_nll_gain": [
+        0.003754001843399054,
+        -0.00248789630549807,
+        -0.004455206147148204,
+        0.03971831997833038
+      ],
+      "projected_horizon_max_t_p": [
+        1.0,
+        1.0,
+        1.0,
+        0.53125
+      ],
+      "dependence_variogram_gains": {
+        "temporal_variogram": 0.00027329899585216104,
+        "spatial_variogram": 0.0003496459480190057,
+        "spatiotemporal_variogram": 0.00030511130246053345
+      },
+      "negative_transfer_fraction": 0.41911764705882354,
+      "negative_transfer_recording_fraction": 0.3333333333333333,
+      "by_regime": {
+        "False": {
+          "n_windows": 183,
+          "n_recordings": 6,
+          "nll_gain": -0.12797045475579474
+        },
+        "True": {
+          "n_windows": 225,
+          "n_recordings": 6,
+          "nll_gain": 0.04592150148889592
+        }
+      }
+    },
+    "M1V1D1": {
+      "support_recordings": 6,
+      "recording_order": [
+        "2023-07-27-08",
+        "2023-09-14-01",
+        "2023-09-25-01",
+        "2023-10-05-01",
+        "2024-05-28-02",
+        "2024-05-28-10"
+      ],
+      "mse_horizon_by_class": [
+        [
+          0.0017560474167757241,
+          -0.00015237315483554898,
+          -0.0010578481238341841,
+          0.0018543249014232061,
+          0.0017802423840426074,
+          -0.000117794935399986,
+          -0.0004487494766217227,
+          0.000336547105350255
+        ],
+        [
+          0.006331488543957034,
+          0.0004332541547437864,
+          -0.00023643605711543003,
+          0.0029173542602433994,
+          0.004979454792079343,
+          -0.000304648389429953,
+          6.870398571376268e-05,
+          -0.0006683453120857379
+        ],
+        [
+          0.008603458284644799,
+          0.001013632138354473,
+          -0.0003141375919119477,
+          0.0023034905433779018,
+          0.008229964571077811,
+          -1.0573562707968492e-06,
+          0.00012972848007524764,
+          -0.00038100526395963547
+        ],
+        [
+          0.009356467258739502,
+          0.0008705661029823401,
+          -0.0006497418619411388,
+          0.010142476954171125,
+          0.01309491062226137,
+          2.216824713630684e-05,
+          0.00011982411135785784,
+          -0.0010889461764168312
+        ]
+      ],
+      "crps_horizon_by_class": [
+        [
+          0.002028532807659784,
+          -0.00012640955673663665,
+          -0.001963345690375902,
+          -0.00017448438811244727,
+          0.002463777060531061,
+          -4.7203285376970815e-05,
+          0.0006189442168164308,
+          0.00039117177224683874
+        ],
+        [
+          0.004227215788953528,
+          0.0010661272505857716,
+          -4.945441222688798e-05,
+          0.0011078337092714932,
+          0.004127141606424062,
+          -0.0009168668755749339,
+          0.00024264076801915565,
+          -0.0009963335123322394
+        ],
+        [
+          0.005119239809308915,
+          0.002049631028215721,
+          0.0003672477962242004,
+          -0.00016480559399780306,
+          0.005135607481731569,
+          -0.00042540788636544717,
+          -2.5317321110138227e-05,
+          -0.00024029966254817447
+        ],
+        [
+          0.0047228344534471205,
+          0.00150086216025145,
+          0.00032928418789514774,
+          0.0025200158070813115,
+          0.00719925635618359,
+          -6.208465107044953e-05,
+          0.0010622188584361977,
+          -0.0008182192566473175
+        ]
+      ],
+      "joint_nll_gain": -0.05226093264875734,
+      "paired_joint_nll_95": [
+        -0.2970364438914903,
+        0.16292381214778012
+      ],
+      "projected_horizon_nll_gain": [
+        -0.009168729798942656,
+        -0.0028965561022563577,
+        -0.02330854153550568,
+        0.04756129222199216
+      ],
+      "projected_horizon_max_t_p": [
+        1.0,
+        1.0,
+        0.9375,
+        0.4375
+      ],
+      "dependence_variogram_gains": {
+        "temporal_variogram": 0.00029776874952448524,
+        "spatial_variogram": 0.00036699988117839204,
+        "spatiotemporal_variogram": 0.00032381215731643606
+      },
+      "negative_transfer_fraction": 0.40441176470588236,
+      "negative_transfer_recording_fraction": 0.3333333333333333,
+      "by_regime": {
+        "False": {
+          "n_windows": 183,
+          "n_recordings": 6,
+          "nll_gain": -0.1985556309443754
+        },
+        "True": {
+          "n_windows": 225,
+          "n_recordings": 6,
+          "nll_gain": 0.066725421965012
+        }
+      }
+    },
+    "own_activity_D": {
+      "support_recordings": 6,
+      "recording_order": [
+        "2023-07-27-08",
+        "2023-09-14-01",
+        "2023-09-25-01",
+        "2023-10-05-01",
+        "2024-05-28-02",
+        "2024-05-28-10"
+      ],
+      "mse_horizon_by_class": [
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "crps_horizon_by_class": [
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "joint_nll_gain": -0.02563833504302902,
+      "paired_joint_nll_95": [
+        -0.07684350282488475,
+        0.015235610047453024
+      ],
+      "projected_horizon_nll_gain": [
+        -0.0004733850496382198,
+        -0.011846942940735223,
+        -0.015903221468478716,
+        -0.0018959625620877593
+      ],
+      "projected_horizon_max_t_p": [
+        1.0,
+        0.59375,
+        0.46875,
+        1.0
+      ],
+      "dependence_variogram_gains": {
+        "temporal_variogram": -2.485471972224624e-05,
+        "spatial_variogram": -2.977513911237957e-05,
+        "spatiotemporal_variogram": -8.882185654871595e-06
+      },
+      "negative_transfer_fraction": 0.4950980392156863,
+      "negative_transfer_recording_fraction": 0.5,
+      "by_regime": {
+        "False": {
+          "n_windows": 183,
+          "n_recordings": 6,
+          "nll_gain": -0.01583944535387248
+        },
+        "True": {
+          "n_windows": 225,
+          "n_recordings": 6,
+          "nll_gain": -0.033608098656876334
+        }
+      }
+    },
+    "irrelevant_D": {
+      "support_recordings": 6,
+      "recording_order": [
+        "2023-07-27-08",
+        "2023-09-14-01",
+        "2023-09-25-01",
+        "2023-10-05-01",
+        "2024-05-28-02",
+        "2024-05-28-10"
+      ],
+      "mse_horizon_by_class": [
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "crps_horizon_by_class": [
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "joint_nll_gain": -0.08437220259437411,
+      "paired_joint_nll_95": [
+        -0.201554710389246,
+        -0.008387695729063114
+      ],
+      "projected_horizon_nll_gain": [
+        -0.007796722409302004,
+        0.005308356029440541,
+        -0.006742718159948089,
+        0.0029283600791143983
+      ],
+      "projected_horizon_max_t_p": [
+        0.40625,
+        1.0,
+        0.5625,
+        1.0
+      ],
+      "dependence_variogram_gains": {
+        "temporal_variogram": -5.0973281499898705e-06,
+        "spatial_variogram": -1.5538883974659936e-05,
+        "spatiotemporal_variogram": -4.030214762339014e-06
+      },
+      "negative_transfer_fraction": 0.5318627450980392,
+      "negative_transfer_recording_fraction": 0.8333333333333334,
+      "by_regime": {
+        "False": {
+          "n_windows": 183,
+          "n_recordings": 6,
+          "nll_gain": -0.07609678989219916
+        },
+        "True": {
+          "n_windows": 225,
+          "n_recordings": 6,
+          "nll_gain": -0.09110287159214307
+        }
+      }
+    },
+    "misaligned_D": {
+      "support_recordings": 6,
+      "recording_order": [
+        "2023-07-27-08",
+        "2023-09-14-01",
+        "2023-09-25-01",
+        "2023-10-05-01",
+        "2024-05-28-02",
+        "2024-05-28-10"
+      ],
+      "mse_horizon_by_class": [
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "crps_horizon_by_class": [
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "joint_nll_gain": -0.0725992612437139,
+      "paired_joint_nll_95": [
+        -0.15096019735511154,
+        -0.023386877371551998
+      ],
+      "projected_horizon_nll_gain": [
+        0.0006188195670265519,
+        -0.009053265092158034,
+        -0.007107341426987566,
+        -0.0054923452714616405
+      ],
+      "projected_horizon_max_t_p": [
+        1.0,
+        0.71875,
+        0.65625,
+        0.96875
+      ],
+      "dependence_variogram_gains": {
+        "temporal_variogram": -2.3493069605638995e-05,
+        "spatial_variogram": -5.989125682888491e-06,
+        "spatiotemporal_variogram": 5.19517883941469e-06
+      },
+      "negative_transfer_fraction": 0.5441176470588235,
+      "negative_transfer_recording_fraction": 1.0,
+      "by_regime": {
+        "False": {
+          "n_windows": 183,
+          "n_recordings": 6,
+          "nll_gain": -0.09156414636628162
+        },
+        "True": {
+          "n_windows": 225,
+          "n_recordings": 6,
+          "nll_gain": -0.05717448801069216
+        }
+      }
+    },
+    "independent_D": {
+      "support_recordings": 6,
+      "recording_order": [
+        "2023-07-27-08",
+        "2023-09-14-01",
+        "2023-09-25-01",
+        "2023-10-05-01",
+        "2024-05-28-02",
+        "2024-05-28-10"
+      ],
+      "mse_horizon_by_class": [
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "crps_horizon_by_class": [
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "joint_nll_gain": -8.486090898642926,
+      "paired_joint_nll_95": [
+        -9.630315806612119,
+        -7.35210977805614
+      ],
+      "projected_horizon_nll_gain": [
+        -0.11887340936143005,
+        -0.24633868804754314,
+        -0.3365748469807229,
+        -0.4007216230455782
+      ],
+      "projected_horizon_max_t_p": [
+        0.0625,
+        0.03125,
+        0.03125,
+        0.03125
+      ],
+      "dependence_variogram_gains": {
+        "temporal_variogram": -0.022973555988363162,
+        "spatial_variogram": -0.0006223961637200616,
+        "spatiotemporal_variogram": -0.000507839774904676
+      },
+      "negative_transfer_fraction": 0.9705882352941176,
+      "negative_transfer_recording_fraction": 1.0,
+      "by_regime": {
+        "False": {
+          "n_windows": 183,
+          "n_recordings": 6,
+          "nll_gain": -8.666805786500744
+        },
+        "True": {
+          "n_windows": 225,
+          "n_recordings": 6,
+          "nll_gain": -8.339109456518566
+        }
+      }
+    },
+    "fixed_V_static_D": {
+      "support_recordings": 6,
+      "recording_order": [
+        "2023-07-27-08",
+        "2023-09-14-01",
+        "2023-09-25-01",
+        "2023-10-05-01",
+        "2024-05-28-02",
+        "2024-05-28-10"
+      ],
+      "mse_horizon_by_class": [
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "crps_horizon_by_class": [
+        [
+          -0.002772811349074689,
+          -0.0009554814114430614,
+          -0.001633769019191126,
+          -0.003548977540406423,
+          -0.0028601703041688797,
+          -0.0010242574890110467,
+          0.00024693974298470376,
+          -0.0007022533826726307
+        ],
+        [
+          -0.003859198036373971,
+          -0.001088887469488631,
+          -0.0009961967532972447,
+          -0.006629953234630042,
+          -0.0036943332865568544,
+          -0.0016418035566353848,
+          -0.00018567843000751163,
+          -0.0009654444183657681
+        ],
+        [
+          -0.002751098814448303,
+          -0.0015063354566373878,
+          -0.0018461489903733974,
+          -0.005928224614051037,
+          -0.0033090926234945594,
+          -0.0012854764673610535,
+          -0.00014086148553442348,
+          -0.0005789253853324823
+        ],
+        [
+          -0.0023206340537308347,
+          -0.0007922252499313033,
+          -0.0009526846724409048,
+          -0.00418842756617095,
+          -0.003723998710730658,
+          -0.0012578652798182234,
+          -0.00017712560963856897,
+          -0.0009214495355558032
+        ]
+      ],
+      "joint_nll_gain": -1.8390522297006386,
+      "paired_joint_nll_95": [
+        -2.293016787626866,
+        -1.4493733364149535
+      ],
+      "projected_horizon_nll_gain": [
+        -0.5513295099118256,
+        -0.4927365460123661,
+        -0.46352794141207937,
+        -0.31607494917511303
+      ],
+      "projected_horizon_max_t_p": [
+        0.03125,
+        0.03125,
+        0.03125,
+        0.03125
+      ],
+      "dependence_variogram_gains": {
+        "temporal_variogram": -0.0027238524383397353,
+        "spatial_variogram": -0.00037841747769952456,
+        "spatiotemporal_variogram": -0.0004896802245705065
+      },
+      "negative_transfer_fraction": 0.7916666666666666,
+      "negative_transfer_recording_fraction": 1.0,
+      "by_regime": {
+        "False": {
+          "n_windows": 183,
+          "n_recordings": 6,
+          "nll_gain": -2.253067113153176
+        },
+        "True": {
+          "n_windows": 225,
+          "n_recordings": 6,
+          "nll_gain": -1.5023201244925746
+        }
+      }
+    },
+    "budget_ranked_4": {
+      "support_recordings": 6,
+      "recording_order": [
+        "2023-07-27-08",
+        "2023-09-14-01",
+        "2023-09-25-01",
+        "2023-10-05-01",
+        "2024-05-28-02",
+        "2024-05-28-10"
+      ],
+      "mse_horizon_by_class": [
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "crps_horizon_by_class": [
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "joint_nll_gain": -0.1024714690421097,
+      "paired_joint_nll_95": [
+        -0.16637345895523908,
+        -0.04736187405150962
+      ],
+      "projected_horizon_nll_gain": [
+        -0.014225472924453643,
+        -0.010198105578955457,
+        -0.0048008279136458635,
+        0.001676979045254078
+      ],
+      "projected_horizon_max_t_p": [
+        0.46875,
+        0.9375,
+        1.0,
+        1.0
+      ],
+      "dependence_variogram_gains": {
+        "temporal_variogram": -6.58296416711887e-05,
+        "spatial_variogram": 1.8125091577986998e-05,
+        "spatiotemporal_variogram": 2.2824368418687068e-05
+      },
+      "negative_transfer_fraction": 0.5784313725490197,
+      "negative_transfer_recording_fraction": 1.0,
+      "by_regime": {
+        "False": {
+          "n_windows": 183,
+          "n_recordings": 6,
+          "nll_gain": -0.10146376471875002
+        },
+        "True": {
+          "n_windows": 225,
+          "n_recordings": 6,
+          "nll_gain": -0.10329106855844224
+        }
+      }
+    },
+    "budget_ranked_8": {
+      "support_recordings": 6,
+      "recording_order": [
+        "2023-07-27-08",
+        "2023-09-14-01",
+        "2023-09-25-01",
+        "2023-10-05-01",
+        "2024-05-28-02",
+        "2024-05-28-10"
+      ],
+      "mse_horizon_by_class": [
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "crps_horizon_by_class": [
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "joint_nll_gain": -0.0527765129138539,
+      "paired_joint_nll_95": [
+        -0.1405916344227799,
+        0.023626538142714214
+      ],
+      "projected_horizon_nll_gain": [
+        -0.007489549067845641,
+        -0.004794801964241757,
+        -0.01225916902411465,
+        0.004609225186504963
+      ],
+      "projected_horizon_max_t_p": [
+        0.5625,
+        0.90625,
+        0.40625,
+        0.8125
+      ],
+      "dependence_variogram_gains": {
+        "temporal_variogram": 3.38817075200405e-06,
+        "spatial_variogram": -1.1190868434276926e-06,
+        "spatiotemporal_variogram": -2.185319618327983e-07
+      },
+      "negative_transfer_fraction": 0.5147058823529411,
+      "negative_transfer_recording_fraction": 0.8333333333333334,
+      "by_regime": {
+        "False": {
+          "n_windows": 183,
+          "n_recordings": 6,
+          "nll_gain": -0.12270972147942118
+        },
+        "True": {
+          "n_windows": 225,
+          "n_recordings": 6,
+          "nll_gain": 0.0041024967194741736
+        }
+      }
+    },
+    "budget_ranked_15": {
+      "support_recordings": 6,
+      "recording_order": [
+        "2023-07-27-08",
+        "2023-09-14-01",
+        "2023-09-25-01",
+        "2023-10-05-01",
+        "2024-05-28-02",
+        "2024-05-28-10"
+      ],
+      "mse_horizon_by_class": [
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "crps_horizon_by_class": [
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "joint_nll_gain": -0.0418374002948948,
+      "paired_joint_nll_95": [
+        -0.08058738233144098,
+        0.005966034290884092
+      ],
+      "projected_horizon_nll_gain": [
+        -0.011859446552174172,
+        -0.003551892619163039,
+        -0.017604409257044224,
+        0.003864105492042641
+      ],
+      "projected_horizon_max_t_p": [
+        0.15625,
+        0.96875,
+        0.1875,
+        0.9375
+      ],
+      "dependence_variogram_gains": {
+        "temporal_variogram": -1.3923533587912651e-05,
+        "spatial_variogram": 1.0384443038233215e-05,
+        "spatiotemporal_variogram": 1.115014451254955e-05
+      },
+      "negative_transfer_fraction": 0.5343137254901961,
+      "negative_transfer_recording_fraction": 0.8333333333333334,
+      "by_regime": {
+        "False": {
+          "n_windows": 183,
+          "n_recordings": 6,
+          "nll_gain": -0.08693048913598576
+        },
+        "True": {
+          "n_windows": 225,
+          "n_recordings": 6,
+          "nll_gain": -0.0051616880374741455
+        }
+      }
+    },
+    "budget_random_4": {
+      "support_recordings": 6,
+      "recording_order": [
+        "2023-07-27-08",
+        "2023-09-14-01",
+        "2023-09-25-01",
+        "2023-10-05-01",
+        "2024-05-28-02",
+        "2024-05-28-10"
+      ],
+      "mse_horizon_by_class": [
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "crps_horizon_by_class": [
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "joint_nll_gain": -0.06283058148794742,
+      "paired_joint_nll_95": [
+        -0.12862726111661257,
+        -0.011418234165641522
+      ],
+      "projected_horizon_nll_gain": [
+        -0.013504551512967906,
+        0.0010825870764885504,
+        -0.003420745824242453,
+        0.006688064058866352
+      ],
+      "projected_horizon_max_t_p": [
+        0.09375,
+        1.0,
+        0.9375,
+        0.3125
+      ],
+      "dependence_variogram_gains": {
+        "temporal_variogram": 4.1813041636590776e-05,
+        "spatial_variogram": -5.1808524715898575e-06,
+        "spatiotemporal_variogram": 7.537018648787365e-06
+      },
+      "negative_transfer_fraction": 0.553921568627451,
+      "negative_transfer_recording_fraction": 0.8333333333333334,
+      "by_regime": {
+        "False": {
+          "n_windows": 183,
+          "n_recordings": 6,
+          "nll_gain": -0.08126945662082004
+        },
+        "True": {
+          "n_windows": 225,
+          "n_recordings": 6,
+          "nll_gain": -0.047833629713211034
+        }
+      }
+    },
+    "budget_random_8": {
+      "support_recordings": 6,
+      "recording_order": [
+        "2023-07-27-08",
+        "2023-09-14-01",
+        "2023-09-25-01",
+        "2023-10-05-01",
+        "2024-05-28-02",
+        "2024-05-28-10"
+      ],
+      "mse_horizon_by_class": [
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "crps_horizon_by_class": [
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "joint_nll_gain": -0.04852192217565703,
+      "paired_joint_nll_95": [
+        -0.0964354657290614,
+        0.005651872853360586
+      ],
+      "projected_horizon_nll_gain": [
+        -0.010422320098741736,
+        -0.0017084904626070284,
+        -0.008709894109314742,
+        0.0033216843525128333
+      ],
+      "projected_horizon_max_t_p": [
+        0.46875,
+        1.0,
+        0.875,
+        1.0
+      ],
+      "dependence_variogram_gains": {
+        "temporal_variogram": -7.831265302985869e-06,
+        "spatial_variogram": -1.5823056971944843e-07,
+        "spatiotemporal_variogram": 3.0759600887868325e-06
+      },
+      "negative_transfer_fraction": 0.5392156862745098,
+      "negative_transfer_recording_fraction": 0.6666666666666666,
+      "by_regime": {
+        "False": {
+          "n_windows": 183,
+          "n_recordings": 6,
+          "nll_gain": -0.03443510233965913
+        },
+        "True": {
+          "n_windows": 225,
+          "n_recordings": 6,
+          "nll_gain": -0.05997920230893531
+        }
+      }
+    },
+    "budget_random_15": {
+      "support_recordings": 6,
+      "recording_order": [
+        "2023-07-27-08",
+        "2023-09-14-01",
+        "2023-09-25-01",
+        "2023-10-05-01",
+        "2024-05-28-02",
+        "2024-05-28-10"
+      ],
+      "mse_horizon_by_class": [
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "crps_horizon_by_class": [
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "joint_nll_gain": -0.0418374002948948,
+      "paired_joint_nll_95": [
+        -0.08058738233144098,
+        0.005966034290884092
+      ],
+      "projected_horizon_nll_gain": [
+        -0.011859446552174172,
+        -0.003551892619163039,
+        -0.017604409257044224,
+        0.003864105492042641
+      ],
+      "projected_horizon_max_t_p": [
+        0.15625,
+        0.96875,
+        0.1875,
+        0.9375
+      ],
+      "dependence_variogram_gains": {
+        "temporal_variogram": -1.3923533587912651e-05,
+        "spatial_variogram": 1.0384443038233215e-05,
+        "spatiotemporal_variogram": 1.115014451254955e-05
+      },
+      "negative_transfer_fraction": 0.5343137254901961,
+      "negative_transfer_recording_fraction": 0.8333333333333334,
+      "by_regime": {
+        "False": {
+          "n_windows": 183,
+          "n_recordings": 6,
+          "nll_gain": -0.08693048913598576
+        },
+        "True": {
+          "n_windows": 225,
+          "n_recordings": 6,
+          "nll_gain": -0.0051616880374741455
+        }
+      }
+    },
+    "budget_ranked_mcar_4": {
+      "support_recordings": 6,
+      "recording_order": [
+        "2023-07-27-08",
+        "2023-09-14-01",
+        "2023-09-25-01",
+        "2023-10-05-01",
+        "2024-05-28-02",
+        "2024-05-28-10"
+      ],
+      "mse_horizon_by_class": [
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "crps_horizon_by_class": [
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "joint_nll_gain": -0.06440345559190816,
+      "paired_joint_nll_95": [
+        -0.10625282172853918,
+        -0.030639094030852077
+      ],
+      "projected_horizon_nll_gain": [
+        -0.016144607743913197,
+        -0.0076913857820076,
+        -0.011688983741150037,
+        -0.00022521967656157776
+      ],
+      "projected_horizon_max_t_p": [
+        0.25,
+        0.4375,
+        0.40625,
+        1.0
+      ],
+      "dependence_variogram_gains": {
+        "temporal_variogram": -3.556576697888277e-05,
+        "spatial_variogram": 1.2496227223751217e-05,
+        "spatiotemporal_variogram": 1.8241490811043138e-05
+      },
+      "negative_transfer_fraction": 0.49754901960784315,
+      "negative_transfer_recording_fraction": 1.0,
+      "by_regime": {
+        "False": {
+          "n_windows": 183,
+          "n_recordings": 6,
+          "nll_gain": -0.07402911705713403
+        },
+        "True": {
+          "n_windows": 225,
+          "n_recordings": 6,
+          "nll_gain": -0.05657458426685779
+        }
+      }
+    },
+    "budget_ranked_mcar_8": {
+      "support_recordings": 6,
+      "recording_order": [
+        "2023-07-27-08",
+        "2023-09-14-01",
+        "2023-09-25-01",
+        "2023-10-05-01",
+        "2024-05-28-02",
+        "2024-05-28-10"
+      ],
+      "mse_horizon_by_class": [
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "crps_horizon_by_class": [
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "joint_nll_gain": -0.09266810137131425,
+      "paired_joint_nll_95": [
+        -0.19233135251461042,
+        -0.0014413199342730488
+      ],
+      "projected_horizon_nll_gain": [
+        -0.008701229149189105,
+        -0.010934440861429855,
+        -0.0242126127354562,
+        -0.0015623413782351553
+      ],
+      "projected_horizon_max_t_p": [
+        0.90625,
+        0.46875,
+        0.40625,
+        1.0
+      ],
+      "dependence_variogram_gains": {
+        "temporal_variogram": -1.6616312539695863e-05,
+        "spatial_variogram": 1.4342866912421932e-05,
+        "spatiotemporal_variogram": 2.133027190237659e-05
+      },
+      "negative_transfer_fraction": 0.5073529411764706,
+      "negative_transfer_recording_fraction": 0.8333333333333334,
+      "by_regime": {
+        "False": {
+          "n_windows": 183,
+          "n_recordings": 6,
+          "nll_gain": -0.0349586728312168
+        },
+        "True": {
+          "n_windows": 225,
+          "n_recordings": 6,
+          "nll_gain": -0.13960510325059347
+        }
+      }
+    },
+    "budget_ranked_mcar_15": {
+      "support_recordings": 6,
+      "recording_order": [
+        "2023-07-27-08",
+        "2023-09-14-01",
+        "2023-09-25-01",
+        "2023-10-05-01",
+        "2024-05-28-02",
+        "2024-05-28-10"
+      ],
+      "mse_horizon_by_class": [
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "crps_horizon_by_class": [
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "joint_nll_gain": -0.09741188980549242,
+      "paired_joint_nll_95": [
+        -0.19503741650835257,
+        -0.021629707014555456
+      ],
+      "projected_horizon_nll_gain": [
+        -0.008978563141572733,
+        -0.015179002696968981,
+        -0.027881224211131442,
+        0.0007986782436610571
+      ],
+      "projected_horizon_max_t_p": [
+        0.6875,
+        0.6875,
+        0.09375,
+        1.0
+      ],
+      "dependence_variogram_gains": {
+        "temporal_variogram": -2.991075789834921e-05,
+        "spatial_variogram": -7.176400864242715e-06,
+        "spatiotemporal_variogram": 3.653062722051725e-06
+      },
+      "negative_transfer_fraction": 0.5563725490196079,
+      "negative_transfer_recording_fraction": 0.8333333333333334,
+      "by_regime": {
+        "False": {
+          "n_windows": 183,
+          "n_recordings": 6,
+          "nll_gain": -0.09685522570633065
+        },
+        "True": {
+          "n_windows": 225,
+          "n_recordings": 6,
+          "nll_gain": -0.0978646432728107
+        }
+      }
+    }
+  },
+  "runtime": {
+    "wall_seconds": 13.057460499927402,
+    "process_cpu_seconds": 12.84375
+  }
+}

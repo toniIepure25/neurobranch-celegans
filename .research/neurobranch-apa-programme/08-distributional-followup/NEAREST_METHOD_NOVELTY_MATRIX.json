@@ -1,0 +1,94 @@
+{
+  "schema": "apa-novelty-update-01",
+  "assessment": "The objective-specific comparison across forecast mean, marginals and dependence under measurement constraints remains a candidate contribution. No component is established as novel.",
+  "rows": [
+    {
+      "method": "Dynamic feature acquisition",
+      "source": "https://arxiv.org/abs/2006.07701",
+      "known": "Conditional mutual-information-based sequential measurement selection",
+      "difference": "APA contrasts mean, marginal and dependence objectives under the same mask and budget. Gaussian selection benchmark does not establish a new acquisition algorithm.",
+      "test": "Ablate conditional gain estimator against ACFlow or a matched information-policy baseline.",
+      "status": "candidate distinction, novelty not established"
+    },
+    {
+      "method": "CLOC",
+      "source": "https://doi.org/10.3390/math14173132",
+      "known": "Protected univariate path and scored local/global communication strengths",
+      "difference": "Current APA separates what to access for M/V/D and tracks feedback delay. The protected residual path overlaps.",
+      "test": "Matched communication budget and joint predictive scores with CLOC.",
+      "status": "candidate distinction, novelty not established"
+    },
+    {
+      "method": "LIFT",
+      "source": "https://github.com/SJTU-Quant/LIFT",
+      "known": "Forecast correction with context-selected leading indicators and causal lag alignment",
+      "difference": "Current estimator uses aggregate activity and a joint covariance factor; adaptive lead-lag forecasting is established.",
+      "test": "Same forecasting backbone, equal accessed channels, LIFT mean against APA mean.",
+      "status": "candidate distinction, novelty not established"
+    },
+    {
+      "method": "CCM",
+      "source": "https://proceedings.neurips.cc/paper_files/paper/2024/hash/eb9b18ccb76a1156af5779ffdca1d91f-Abstract-Conference.html",
+      "known": "Trainable associated-channel groups in time-series forecasting",
+      "difference": "Current biological assay uses a fixed class split and a rank score, not a learned clustering contribution.",
+      "test": "Matched dynamic group controls on eligible biological records.",
+      "status": "candidate distinction, novelty not established"
+    },
+    {
+      "method": "Mixture of experts",
+      "source": "https://arxiv.org/abs/1701.06538",
+      "known": "Gated mixtures and sparse conditional computation",
+      "difference": "Component-wise gating changes a single law with explicit variance and correlation factors. Selective computation and expert mixing themselves predate APA.",
+      "test": "Same-capacity and same-access Gaussian mixture baseline.",
+      "status": "candidate distinction, novelty not established"
+    },
+    {
+      "method": "Predictive state representations",
+      "source": "https://proceedings.neurips.cc/paper/2001/hash/1e4d36177d71bbb3558e43af9577d70e-Abstract.html",
+      "known": "State defined by predictions of observable tests",
+      "difference": "APA studies losses for fixed objective and horizon partitions, without minimal sufficient controlled-state characterization.",
+      "test": "Vary relevant prediction tests and compare compressions on known dynamics.",
+      "status": "candidate distinction, novelty not established"
+    },
+    {
+      "method": "Distributional forecasting and scoring",
+      "source": "https://doi.org/10.1198/016214506000001437",
+      "known": "Strictly proper joint distribution scoring and known distinctions from marginals",
+      "difference": "The decomposition, Gaussian sign example and proper-score distinctions are consequences of standard identities.",
+      "test": "Distinguish a calibrated acquisition result from known diagnostic counterexamples.",
+      "status": "candidate distinction, novelty not established"
+    },
+    {
+      "method": "Dynamic conditional correlation",
+      "source": "https://doi.org/10.1198/073500102288618487",
+      "known": "Factorizes covariance into marginal scales and dynamic correlation",
+      "difference": "No novelty in D R D or shrinkage correlations. Auxiliary-versus-local observation selection under the same distributional objective is a testable distinction.",
+      "test": "Compare same predictability horizon to static correlation and local-context DCC under observed feedback.",
+      "status": "candidate distinction, novelty not established"
+    },
+    {
+      "method": "Learn then Test",
+      "source": "https://arxiv.org/abs/2110.01052",
+      "known": "Finite-family calibration and multiple-comparison risk control",
+      "difference": "The paired reference risk and selection event are tailored to an expert, but bounded-loss certification is standard.",
+      "test": "Compare same cluster count and power under a real calibration benefit.",
+      "status": "candidate distinction, novelty not established"
+    },
+    {
+      "method": "Delayed feedback and shift",
+      "source": "https://proceedings.mlr.press/v28/joulani13.html",
+      "known": "Delay-aware regret with explicit feedback protocol",
+      "difference": "The empirical regime comparison adds proper scoring and reports early transition harm. The interleaved regret argument is standard.",
+      "test": "Use matched delayed mixture baselines and separately measure transition loss and coverage.",
+      "status": "candidate distinction, novelty not established"
+    },
+    {
+      "method": "Switching experts",
+      "source": "https://doi.org/10.1023/A:1007424614876",
+      "known": "Tracking changing best expert with switching regret",
+      "difference": "The offline three-switch benchmark does not establish a new online algorithm.",
+      "test": "Compare properly tuned delayed fixed-share and discounted alternatives before novelty claims.",
+      "status": "candidate distinction, novelty not established"
+    }
+  ]
+}

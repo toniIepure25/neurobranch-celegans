@@ -2,21 +2,137 @@
   "schema": "apa-execution-queue-1",
   "branch": "research/adaptive-predictive-abstraction",
   "tasks": [
-    {"id":"R1","state":"executed_partial","evidence":"01-literature/LITERATURE_BENCHMARK_MATRIX.json","remaining":"Broader forecasting, conditional acquisition and predictive-state nearest-method audit."},
-    {"id":"R2","state":"executed_partial","evidence":"CURRENT_PERFORMANCE_MATRIX.json","remaining":"Full historical probabilistic arrays per legacy fit and autonomous lag/spectral estimates where the historical laws support them."},
-    {"id":"R3","state":"partial_external_blocker","evidence":"01-literature/EXTERNAL_REPRODUCTION_REPORT.md","remaining":"Exact POCO and CAPT/CalM reproduction await checkpoint, data manifest, executable metric protocol and appropriate compute. Training-only exploratory transfer ran."},
-    {"id":"R4","state":"executed","evidence":"02-diagnostics/LOCAL_BASELINE_SELECTION.md","remaining":"Independent C192 memory test and stricter feature-count control."},
-    {"id":"R5","state":"executed_partial","evidence":"03-synthetic/MATHEMATICAL_FOUNDATIONS.md","remaining":"An original theoretical contribution remains unestablished."},
-    {"id":"R6","state":"executed_partial","evidence":"02-diagnostics/POPULATION_INFORMATION_DIAGNOSTICS.md","remaining":"Matched distractors, additional assays, observation availability and independently measured state."},
-    {"id":"R7","state":"executed_partial","evidence":"02-diagnostics/NEURAL_PREDICTABILITY_ATLAS.md","remaining":"Uncertainty atlas, population-size curves and missing-channel reliability."},
-    {"id":"R8","state":"executed","evidence":"02-diagnostics/LEARNABLE_ROUTING_RESULTS.md","remaining":"Biological escalation gated by prospective gain over simple mixtures."},
-    {"id":"R9","state":"gated","evidence":"06-synthesis/ARCHITECTURE_SELECTION_DECISION.md","remaining":"Biological routing promotion requires material, replicated gain."},
-    {"id":"R10","state":"executed","evidence":"04-probabilistic/MEAN_VERSUS_UNCERTAINTY_RESULTS.md","remaining":"Stronger full covariance structure investigation only under a new matched protocol."},
-    {"id":"R11","state":"executed_partial","evidence":"04-probabilistic/JOINT_PROBABILISTIC_FORECASTING.md","remaining":"Projected-law handling under real missing observations and extended horizons."},
-    {"id":"R12","state":"deferred_by_evidence","evidence":"06-synthesis/LIMITATIONS.md","remaining":"Optional autonomous recursion requires justified mean/innovation law and a distinct protocol."},
-    {"id":"R13","state":"executed_partial","evidence":"03-synthetic/SYNTHETIC_FALSIFICATION_RESULTS.md","remaining":"Expand the existing fixed cases with nonlinear dynamical generators, wider observation budgets and repeated disjoint seeds. Current linear partial-observation, switching, distractor and dropout cases executed."},
-    {"id":"R14","state":"partial_data_blocker","evidence":"05-transfer/INDEPENDENT_VALIDATION_READINESS.md","remaining":"An untouched cohort plus owner-confirmed linkage, processing and exposure metadata."},
-    {"id":"R15","state":"partial_data_blocker","evidence":"05-transfer/raw/strict_results.json","remaining":"External A/B parity and untouched biological confirmation after access and eligibility."},
-    {"id":"PAPERS","state":"internal_drafts","evidence":"07-publication/PUBLICATION_READINESS.md","remaining":"Independent empirical evidence and an identifiable methods contribution."}
+    {
+      "id": "R1",
+      "state": "executed_partial",
+      "evidence": "01-literature/LITERATURE_BENCHMARK_MATRIX.json",
+      "remaining": "Broader forecasting, conditional acquisition and predictive-state nearest-method audit."
+    },
+    {
+      "id": "R2",
+      "state": "executed_partial",
+      "evidence": "CURRENT_PERFORMANCE_MATRIX.json",
+      "remaining": "Full historical probabilistic arrays per legacy fit and autonomous lag/spectral estimates where the historical laws support them."
+    },
+    {
+      "id": "R3",
+      "state": "partial_external_blocker",
+      "evidence": "01-literature/EXTERNAL_REPRODUCTION_REPORT.md",
+      "remaining": "Exact POCO and CAPT/CalM reproduction await checkpoint, data manifest, executable metric protocol and appropriate compute. Training-only exploratory transfer ran."
+    },
+    {
+      "id": "R4",
+      "state": "executed",
+      "evidence": "02-diagnostics/LOCAL_BASELINE_SELECTION.md",
+      "remaining": "Feature count control done. An untouched animal cohort is required to compare both long-memory banks prospectively."
+    },
+    {
+      "id": "R5",
+      "state": "executed_partial",
+      "evidence": "03-synthetic/MATHEMATICAL_FOUNDATIONS.md",
+      "remaining": "An original theoretical contribution remains unestablished."
+    },
+    {
+      "id": "R6",
+      "state": "executed_partial",
+      "evidence": "02-diagnostics/POPULATION_INFORMATION_DIAGNOSTICS.md",
+      "remaining": "Matched distractors, additional assays, observation availability and independently measured state."
+    },
+    {
+      "id": "R7",
+      "state": "executed_partial",
+      "evidence": "02-diagnostics/NEURAL_PREDICTABILITY_ATLAS.md",
+      "remaining": "Distributional atlas and auxiliary budgets/missingness done on historical data. Independent behavioral labels and cross-assay evidence remain pending."
+    },
+    {
+      "id": "R8",
+      "state": "executed",
+      "evidence": "02-diagnostics/LEARNABLE_ROUTING_RESULTS.md",
+      "remaining": "Biological escalation gated by prospective gain over simple mixtures."
+    },
+    {
+      "id": "R9",
+      "state": "gated_after_negative_primary",
+      "evidence": "06-synthesis/ARCHITECTURE_SELECTION_DECISION.md",
+      "remaining": "Biological routing promotion requires material, replicated gain."
+    },
+    {
+      "id": "R10",
+      "state": "executed",
+      "evidence": "04-probabilistic/MEAN_VERSUS_UNCERTAINTY_RESULTS.md",
+      "remaining": "Stronger full covariance structure investigation only under a new matched protocol."
+    },
+    {
+      "id": "R11",
+      "state": "executed_partial",
+      "evidence": "04-probabilistic/JOINT_PROBABILISTIC_FORECASTING.md",
+      "remaining": "Projected-law handling under real missing observations and extended horizons."
+    },
+    {
+      "id": "R12",
+      "state": "deferred_by_evidence",
+      "evidence": "06-synthesis/LIMITATIONS.md",
+      "remaining": "Optional autonomous recursion requires justified mean/innovation law and a distinct protocol."
+    },
+    {
+      "id": "R13",
+      "state": "executed_partial",
+      "evidence": "03-synthetic/SYNTHETIC_FALSIFICATION_RESULTS.md",
+      "remaining": "Distributional and delay cases complete within the new protocols. Broader nonlinear generators and repeated independent biological evidence remain optional."
+    },
+    {
+      "id": "R14",
+      "state": "partial_data_blocker",
+      "evidence": "05-transfer/INDEPENDENT_VALIDATION_READINESS.md",
+      "remaining": "An untouched cohort plus owner-confirmed linkage, processing and exposure metadata."
+    },
+    {
+      "id": "R15",
+      "state": "partial_data_blocker",
+      "evidence": "05-transfer/raw/strict_results.json",
+      "remaining": "External A/B parity and untouched biological confirmation after access and eligibility."
+    },
+    {
+      "id": "PAPERS",
+      "state": "internal_drafts",
+      "evidence": "07-publication/PUBLICATION_READINESS.md",
+      "remaining": "Independent empirical evidence and an identifiable methods contribution."
+    },
+    {
+      "id": "APA2-01",
+      "state": "executed",
+      "evidence": "08-distributional-followup/C192_MATCHED_MEMORY_DIAGNOSTICS.md"
+    },
+    {
+      "id": "APA2-02",
+      "state": "executed",
+      "evidence": "08-distributional-followup/SYNTHETIC_DISTRIBUTIONAL_VALUE_RESULTS.md"
+    },
+    {
+      "id": "APA2-03",
+      "state": "executed",
+      "evidence": "08-distributional-followup/REGIME_SHIFT_AND_DELAYED_FEEDBACK_RESULTS.md"
+    },
+    {
+      "id": "APA2-04",
+      "state": "executed_negative",
+      "evidence": "08-distributional-followup/BIOLOGICAL_DEPENDENCE_RESULTS.md"
+    },
+    {
+      "id": "APA2-05",
+      "state": "executed_partial",
+      "evidence": "08-distributional-followup/INFORMATION_BUDGET_FRONTIER.md",
+      "remaining": "Measured acquisition costs and scalable real-population generalization."
+    },
+    {
+      "id": "APA2-06",
+      "state": "external_materials_required",
+      "evidence": "08-distributional-followup/UPDATED_EXTERNAL_COMPARISON_MATRIX.json"
+    },
+    {
+      "id": "APA2-07",
+      "state": "decision_recorded",
+      "evidence": "08-distributional-followup/PUBLICATION_CONTRIBUTION_DECISION.md"
+    }
   ]
 }

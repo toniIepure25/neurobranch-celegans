@@ -1,0 +1,47 @@
+{
+  "schema": "apa-claims-followup-01",
+  "claims": [
+    {
+      "id": "APA2-01",
+      "status": "exploratory_supported",
+      "finding": "C192 lowers MSE 5.67% under matched 19-column banks and alpha 10 on reused records. Spaced old lags work as well as the multiscale bank in this assay.",
+      "evidence": "raw/memory/memory_results.json"
+    },
+    {
+      "id": "APA2-02",
+      "status": "exact_theory",
+      "finding": "Joint log-score gain separates into a sum of marginal gains and a signed change of conditional total correlation.",
+      "evidence": "OBJECTIVE_DEPENDENT_PREDICTIVE_INFORMATION.md"
+    },
+    {
+      "id": "APA2-03",
+      "status": "controlled_synthetic_supported",
+      "finding": "The fitted D factor exploits sign-changing correlations. A full reference mixture exploits co-extremes with zero covariance, but the tested Gaussian cannot.",
+      "evidence": "raw/distribution/distribution_results.json"
+    },
+    {
+      "id": "APA2-04",
+      "status": "exploratory_negative",
+      "finding": "The tested auxiliary dependence state fails the frozen gain threshold and own-history comparison; fitted fixed correlation remains preferred.",
+      "evidence": "raw/biology/bio_dependence.json"
+    },
+    {
+      "id": "APA2-05",
+      "status": "controlled_empirical",
+      "finding": "Delayed discounting lowers cumulative original risk relative to fixed mixture in the tested reversal scenarios; hidden shift still increases risk over local.",
+      "evidence": "raw/online/online_results.json"
+    },
+    {
+      "id": "APA2-06",
+      "status": "controlled_empirical",
+      "finding": "Mask-aware conditional acquisition reduces requested synthetic channels at comparable MSE in the frozen linear-Gaussian experiment.",
+      "evidence": "raw/frontier/frontier.json"
+    },
+    {
+      "id": "APA2-07",
+      "status": "blocked",
+      "finding": "Untouched biological confirmation, exact external reproduction and manuscript-level novelty are unresolved.",
+      "evidence": "UPDATED_EXTERNAL_COMPARISON_MATRIX.json"
+    }
+  ]
+}

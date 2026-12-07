@@ -11,3 +11,5 @@
 | Research publication | Internal evidence summaries and draft structures | Results remain exploratory with novelty and manuscript extension open. |
 
 The central question is whether information beyond a strong local history confers enough context-specific prediction gain to cover observation cost and finite-sample error. Keep distinct objectives for conditional mean, joint predictive law and autonomous trajectories. The optional autonomous phase is gated by method evidence and is deferred. Studio integration remains queued until scientific claims and evidence contracts warrant a research-facing page.
+
+The [distributional follow-up decision](08-distributional-followup/PUBLICATION_CONTRIBUTION_DECISION.md) adds the matched memory controls, isolated synthetic laws, delay-aware risk comparisons, auxiliary-dependence factorial and distributional atlas. It keeps the biological population branch disabled and defines the concrete external and independent-cohort handoff.

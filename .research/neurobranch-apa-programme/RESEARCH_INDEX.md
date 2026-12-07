@@ -11,3 +11,4 @@
 | [05-transfer](05-transfer/INDEPENDENT_VALIDATION_READINESS.md) | Training-only transfer, eligibility and independent validation needs |
 | [06-synthesis](06-synthesis/ARCHITECTURE_SELECTION_DECISION.md) | Component decision, statistical interpretation and limitations |
 | [07-publication](07-publication/PUBLICATION_READINESS.md) | Draft papers, figure registry and unsent data-owner request |
+| [08-distributional-followup](08-distributional-followup/PUBLICATION_CONTRIBUTION_DECISION.md) | Matched C192 memory, M/V/D separation, synthetic shift, auxiliary dependence, observation budgets, updated benchmark blockers |

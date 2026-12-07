@@ -8,3 +8,11 @@
 {"activity":"Copper strict transfer","process_cpu_seconds":1.28125,"wall_seconds":1.3976114001125097,"platform":"Windows"}
 {"activity":"synthetic acquisition, missingness and cost","process_cpu_seconds":1.34375,"wall_seconds":1.4537806999869645,"platform":"Windows"}
 {"activity":"administrative budget summary","timed_experiment_process_cpu_seconds":40.356080406,"initial_ceiling_cpu_hours":4,"cumulative_ceiling_cpu_hours":12,"measurement_note":"Sum covers timed runs and local replay; small integrity checks and literature/transfer wall time are excluded."}
+{"activity": "distribution follow-up distribution_pod", "wall_seconds": 14.919953186996281, "process_cpu_seconds": 3.2018422740000005, "platform": "Linux train-01-0-0"}
+{"activity": "distribution follow-up distribution_windows_replay", "wall_seconds": 3.791822499828413, "process_cpu_seconds": 3.6875, "platform": "Windows"}
+{"activity": "distribution follow-up online_pod", "wall_seconds": 4.5970107349567115, "process_cpu_seconds": 1.089025428, "platform": "Linux train-01-0-0"}
+{"activity": "distribution follow-up online_windows_replay", "wall_seconds": 1.1967054000124335, "process_cpu_seconds": 1.1875, "platform": "Windows"}
+{"activity": "distribution follow-up matched_memory", "wall_seconds": 2.819118400104344, "process_cpu_seconds": 2.390625, "platform": "Windows"}
+{"activity": "distribution follow-up biological_dependence", "wall_seconds": 13.057460499927402, "process_cpu_seconds": 12.84375, "platform": "Windows"}
+{"activity": "distribution follow-up observation_frontier", "wall_seconds": 2.541536800097674, "process_cpu_seconds": 2.53125, "platform": "Windows"}
+{"activity": "distribution follow-up cumulative budget", "timed_experiment_process_cpu_seconds": 67.287573108, "original_initial_ceiling_cpu_hours": 4, "original_cumulative_ceiling_cpu_hours": 12, "scope": "Sum of timed APA experiments and cross-platform runs. Source inspection, tests and brief failed verification runs are untimed."}

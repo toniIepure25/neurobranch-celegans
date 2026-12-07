@@ -4,3 +4,5 @@
 {"id":"APA-D04","decision":"Maintain own-activity conditional covariance as a local candidate; exclude tested global activity variance from biological promotion.","evidence":"04-probabilistic/MEAN_VERSUS_UNCERTAINTY_RESULTS.md"}
 {"id":"APA-D05","decision":"Use train-01-0-0 for generated synthetic data only. Retain the intact original archive and tolerate small scientific replay roundoff.","evidence":"03-synthetic/raw/pod_replay_verification.json"}
 {"id":"APA-D06","decision":"Retain the six historical records as exploratory regardless of normalization or grouping; withhold published head-to-head and confirmation claims.","evidence":"05-transfer/INDEPENDENT_VALIDATION_READINESS.md"}
+{"id": "APA2-D01", "decision": "Keep the biological population branch disabled. Stop the optional architecture campaign at the evidence-based decision."}
+{"id": "APA2-D02", "decision": "Treat conditional Gaussian covariance estimation's synthetic co-extreme failure and the hidden first-origin reversal as distinct model limitations."}

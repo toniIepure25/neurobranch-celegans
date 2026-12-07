@@ -1,0 +1,10 @@
+{
+  "distribution": {
+    "max_absolute_difference": 3.552713678800501e-15,
+    "local_platform": "Windows"
+  },
+  "online": {
+    "max_absolute_difference": 7.105427357601002e-15,
+    "local_platform": "Windows"
+  }
+}

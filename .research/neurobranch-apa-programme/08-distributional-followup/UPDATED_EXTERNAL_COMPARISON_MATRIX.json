@@ -1,0 +1,134 @@
+{
+  "schema": "apa-external-update-01",
+  "protocol_sources": {
+    "CAPT": "https://github.com/TSuXinH/CAPT/tree/bd67a808edcb7e3b5efecbcdd48e6ffb97f7725c",
+    "CalM": "https://github.com/TSuXinH/CalM/tree/cf0049ac63ee34977f273be268fc35135f2b3843",
+    "POCO": "https://github.com/yuvenduan/POCO/tree/7efdb002eae5e2f3d4b0bb2211eadb50609f9794"
+  },
+  "checked_repository_releases": "Public GitHub REST releases and pinned recursive repository trees checked on 2026-12-07. CAPT, CalM and POCO returned empty release lists and no checked-in weight files were found in their trees. This observation does not rule out author-supplied assets.",
+  "rows": [
+    {
+      "method": "CAPT",
+      "kind": "published same-deposit different-protocol",
+      "level": "C",
+      "result": 0.2823,
+      "reported_sd": 0.1298,
+      "metric": "Pearson",
+      "source": "https://arxiv.org/html/2607.23258v3#A5",
+      "location": "Appendix E Table 14, Copper Boundary",
+      "minimum_blocker": [
+        "Copper held-out registry with exact per-session train/val/test trials and metrics fields",
+        "Official base best_model_rollout.pth with SHA-256, license and download details or author-provided evaluation predictions",
+        "Pinned effective Copper config including context, patch length and session embeddings"
+      ],
+      "action": "Port only after verifying the supplied registry against the Dryad recordings. Preflight one relatively small local session and its expected metric row."
+    },
+    {
+      "method": "POCO",
+      "kind": "published different data",
+      "level": "D",
+      "result": 0.213,
+      "reported_95_ci_half_width": 0.03,
+      "metric": "Prediction Score",
+      "source": "https://arxiv.org/html/2506.14957v2#S5",
+      "location": "Table 2 Flavell, multi-session population conditioning",
+      "minimum_blocker": [
+        "Exact 40-session public Atanas NeuroPAL IDs and trace/pipeline versions",
+        "Exact temporal split seed/order config, source checkpoint and digest or authorized official training"
+      ],
+      "action": "Resolve approved 40-record set under published C48/H16 and 3:1:1 temporal segment splits. Copper is a separate deposit."
+    },
+    {
+      "method": "POCO (CAPT comparison)",
+      "kind": "published same-deposit different protocol",
+      "level": "C",
+      "result": 0.2161,
+      "reported_sd": 0.107,
+      "metric": "Pearson",
+      "source": "https://arxiv.org/html/2607.23258v3#A5",
+      "location": "Appendix E Table 14, Copper Boundary",
+      "minimum_blocker": [
+        "CAPT Copper archive, exact POCO transfer configuration and weights"
+      ],
+      "action": "Use the authors' Copper manifest and reported POCO cropping rather than POCO's original Flavell protocol."
+    },
+    {
+      "method": "CalM (CAPT comparison)",
+      "kind": "published same-deposit different protocol",
+      "level": "C",
+      "result": 0.2075,
+      "reported_sd": 0.1142,
+      "metric": "Pearson",
+      "source": "https://arxiv.org/html/2607.23258v3#A5",
+      "location": "Appendix E Table 14, Copper Boundary",
+      "minimum_blocker": [
+        "Matching NQ tokenizer/codebook and dual-axis transformer pretrain weights with hashes",
+        "Copper trial, binning, preprocessing and adaptation manifests"
+      ],
+      "action": "Request the pair of mutually compatible checkpoints and one test trace plus reference metric before scaling."
+    },
+    {
+      "method": "CalM original",
+      "kind": "published different data",
+      "level": "D",
+      "metric": "Pearson",
+      "source": "https://proceedings.mlr.press/v306/xu26ci.html",
+      "minimum_blocker": [
+        "Task-specific processed arrays and released compatible weights"
+      ],
+      "action": "Keep original Atanas/source results separate from the CAPT comparison."
+    },
+    {
+      "method": "TexFilter (POCO implementation)",
+      "kind": "published different data",
+      "level": "D",
+      "result": 0.256,
+      "reported_95_ci_half_width": 0.002,
+      "metric": "Prediction Score",
+      "source": "https://arxiv.org/html/2506.14957v2#S5",
+      "location": "Table 2, MS TexFilter on Flavell",
+      "minimum_blocker": [
+        "Official 40-session NeuroPAL manifest and POCO adapter configuration"
+      ],
+      "action": "Distinguish POCO's implementation and the original FilterNet model. Verify no published Copper evaluation was used in this row.",
+      "related": "https://github.com/aikunyi/FilterNet"
+    },
+    {
+      "method": "NeuroBranch C192",
+      "kind": "newly evaluated NeuroBranch metric check",
+      "level": "C",
+      "result": 0.13643657602423184,
+      "metric": "CAPT session-macro Pearson applied to H16 archive",
+      "source": "raw/external/capt_metric_check.json",
+      "location": "23 class means and 6 prior-used recordings, 408 historical evaluation windows",
+      "minimum_blocker": [
+        "CAPT exact target construction and extended-horizon predictor trained without test fitting"
+      ],
+      "action": "This verifies the source reduction on local arrays, with different targets and transfer protocol."
+    },
+    {
+      "method": "LIFT",
+      "kind": "published different data",
+      "level": "D",
+      "result": 0.054,
+      "metric": "reported average forecasting performance improvement",
+      "source": "https://proceedings.iclr.cc/paper_files/paper/2024/hash/b52b07a239a7afa155ca25cf17a55074-Abstract-Conference.html",
+      "location": "Abstract, six forecasting datasets",
+      "minimum_blocker": [
+        "Design and freeze a Copper implementation with matched access, available class channels and matched budgets"
+      ],
+      "action": "Connect the official LIFT plugin to a local predictor on a future frozen head-to-head protocol if the design is justified.",
+      "related": "https://github.com/SJTU-Quant/LIFT"
+    },
+    {
+      "method": "Independent biological confirmation",
+      "kind": "unverified",
+      "level": "E",
+      "minimum_blocker": [
+        "Untouched animal roster, identity/exposure crosswalk, raw versus normalized fields and permitted history",
+        "Held-out outcomes managed independently until model, split and scoring rules are frozen"
+      ],
+      "action": "Request roster and one non-confirmatory schema example. No asset acquisition or communication is needed for the present blocker report."
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "status": "same deposit, different protocol",
+  "input": "05-transfer/raw/strict_predictions.npz",
+  "forecast_horizon": 16,
+  "class_targets": 23,
+  "trial_definition": "archived strict forecast windows",
+  "metric_source": "https://github.com/TSuXinH/CAPT/blob/bd67a808edcb7e3b5efecbcdd48e6ffb97f7725c/src/capt_hydra/forecasting/losses.py#L125",
+  "results": {
+    "persistence": {
+      "per_session": {
+        "2023-07-27-08": null,
+        "2023-09-14-01": null,
+        "2023-09-25-01": null,
+        "2023-10-05-01": null,
+        "2024-05-28-02": null,
+        "2024-05-28-10": null
+      },
+      "finite_trials": 0,
+      "trial_pooled_pearson": null,
+      "session_macro_pearson": null
+    },
+    "raw_C48": {
+      "per_session": {
+        "2023-07-27-08": 0.09623712524863144,
+        "2023-09-14-01": 0.14353519552993244,
+        "2023-09-25-01": 0.10848943136392164,
+        "2023-10-05-01": 0.08222074909144539,
+        "2024-05-28-02": 0.1030101567998811,
+        "2024-05-28-10": 0.12642656358884496
+      },
+      "finite_trials": 408,
+      "trial_pooled_pearson": 0.1099865369371095,
+      "session_macro_pearson": 0.10998653693710948
+    },
+    "raw_C96": {
+      "per_session": {
+        "2023-07-27-08": 0.10589134909925134,
+        "2023-09-14-01": 0.144155470823404,
+        "2023-09-25-01": 0.11225506168453159,
+        "2023-10-05-01": 0.11091920619757038,
+        "2024-05-28-02": 0.1100777597523553,
+        "2024-05-28-10": 0.13602825612309322
+      },
+      "finite_trials": 408,
+      "trial_pooled_pearson": 0.11988785061336764,
+      "session_macro_pearson": 0.11988785061336764
+    },
+    "multiscale_C192": {
+      "per_session": {
+        "2023-07-27-08": 0.11355465577609698,
+        "2023-09-14-01": 0.1723425912913682,
+        "2023-09-25-01": 0.12614349428615507,
+        "2023-10-05-01": 0.11871647513157682,
+        "2024-05-28-02": 0.12756440441149072,
+        "2024-05-28-10": 0.1602978352487032
+      },
+      "finite_trials": 408,
+      "trial_pooled_pearson": 0.13643657602423181,
+      "session_macro_pearson": 0.13643657602423184
+    }
+  }
+}

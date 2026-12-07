@@ -1,9 +1,9 @@
 # NeuroBranch APA archive manifest
 
-Branch `research/adaptive-predictive-abstraction`. Code at `52033d5`. Archive base `e2927da`.
+Branch `research/adaptive-predictive-abstraction`. Code at `a60b8c2`.
 SHA-256 uses exact binary bytes and LF-canonical UTF-8 bytes for text files. The manifest excludes itself.
 
-80 files.
+112 files.
 
 | Artifact | Bytes | SHA-256 |
 |---|---:|---|
@@ -66,24 +66,56 @@ SHA-256 uses exact binary bytes and LF-canonical UTF-8 bytes for text files. The
 | `07-publication/PAPER_A_MANUSCRIPT_DRAFT.md` | 2098 | `a2905bccfff1348087fd44f356c76cfccae88e702cf79c71714969f34a5cd01c` |
 | `07-publication/PAPER_B_MANUSCRIPT_DRAFT.md` | 1884 | `f55e23dab1c99c9884b01718337075f241ecfa79c7f0aa5466add8795ceaad6e` |
 | `07-publication/PUBLICATION_READINESS.md` | 850 | `6e0774cdcc689036e56060c58dfa2523b948c19cb623241d84076c03fcdfc348` |
+| `08-distributional-followup/BIOLOGICAL_DEPENDENCE_RESULTS.md` | 1863 | `b1ab775033c80f3e1d41bd54333d94eeaf4a3bdea3f614e7d3560f5f9a127aaa` |
+| `08-distributional-followup/C192_MATCHED_MEMORY_DIAGNOSTICS.md` | 2258 | `95a33d4542bc5c98df234c5531aeb1da96ae9fce4b6a3b5fc55217b2fe99ee69` |
+| `08-distributional-followup/DISTRIBUTIONAL_APA_ARCHITECTURE.md` | 1755 | `306f37d179fd18420e8d3f005a91c1e8d61fb8445e9a48547b8044cab672b236` |
+| `08-distributional-followup/distributional_atlas.png` | 252034 | `3fc35307133a286e00c67d2334f031f0d82de3e88f7f9f534392b2bbe51872a0` |
+| `08-distributional-followup/DISTRIBUTIONAL_PREDICTABILITY_ATLAS.md` | 1187 | `2bfd69ecd0f7baefc5d67d6951bad8ea32f41ea0cb5dec04eb58f2e0afb92ef4` |
+| `08-distributional-followup/EXTERNAL_REPRODUCTION_BLOCKERS.md` | 3539 | `7e8323267e602aad199647da1a9a8f7d6a7d5ef979585d10e68c208bb64a3a5e` |
+| `08-distributional-followup/INFORMATION_BUDGET_FRONTIER.md` | 2123 | `6d5ebc647e1087d91fc19849e17f9506db5e0f62dca629e56e31dbe8ffe75a28` |
+| `08-distributional-followup/MEAN_MARGINAL_DEPENDENCE_THEORETICAL_RESULTS.md` | 1880 | `a939af860d881e8ed750aa1dcfb0bf0783de066f979ee60bc09479eba6638d89` |
+| `08-distributional-followup/NEAREST_METHOD_NOVELTY_MATRIX.json` | 5919 | `c9ec6f901a5a8ef9a977fd1b46026161bf9f3b4475199bfb42c7e1b19d2e0528` |
+| `08-distributional-followup/OBJECTIVE_DEPENDENT_PREDICTIVE_INFORMATION.md` | 2698 | `91388e98a37958265b5c8240878904134fadd06f167074d9b367472a4dd01fd3` |
+| `08-distributional-followup/PUBLICATION_CONTRIBUTION_DECISION.md` | 3226 | `162f07bbfa4dc6a503cca7275714ec89d89e238985cfae4aa45b307669951604` |
+| `08-distributional-followup/raw/biology/bio_dependence.json` | 133101 | `1bf704d18a0de58859b4ac482a1e2212f8b700c8156e039d1a7062195bbe77a5` |
+| `08-distributional-followup/raw/biology/bio_laws.npz` | 2840462 | `00967aa0ae73d9e9dc0b47d82f75434867a51043310e59272b9a59ab5aa7e129` |
+| `08-distributional-followup/raw/distribution/distribution_arrays.npz` | 264961 | `88e9562b0abe1d0acb6c0046923fc8a5bfe0979efbb1034d8777f98fdaacb806` |
+| `08-distributional-followup/raw/distribution/distribution_results.json` | 685963 | `794dbe6b1baf1a4c4c5f45da6a44be91b5f6a46e06b7bf7ad688d6ec06fb5f2c` |
+| `08-distributional-followup/raw/external/capt_metric_check.json` | 2099 | `ee3f268da4d576a843318b03fb266789f30c070134f25015b115124709c7bc14` |
+| `08-distributional-followup/raw/frontier/frontier.json` | 26820 | `c0a1dcb678130044fdbbda8f62853bfbee5a5a498993c4fde4095642cab5aef1` |
+| `08-distributional-followup/raw/frontier/frontier_arrays.npz` | 17715293 | `6d49129e63e4de5ce34d76ca4b7a7b4bd62f58fb5adbfec823e8cc0b22ec23f4` |
+| `08-distributional-followup/raw/memory/memory_arrays.npz` | 23397093 | `47942fa8776cfc20188eb31bfba5d6f3c29720c6e91fc623860b812cc57def49` |
+| `08-distributional-followup/raw/memory/memory_results.json` | 14223 | `ee9c876a4d4340f4c7b516b9b2c3dc1884eba638af16d9949af29abf60ed8ccd` |
+| `08-distributional-followup/raw/online/online_arrays.npz` | 4897114 | `b02c1063ee3b3cce7d9b07da99719ba0f13eab949fa3a48eb3001b3bc6157b08` |
+| `08-distributional-followup/raw/online/online_results.json` | 31874 | `4e3e611a439ac84d4fc1f1404a363fbfd3e01f07c8a5ea0c6abf3856d8f27487` |
+| `08-distributional-followup/raw/platform_replay.json` | 219 | `a065b001bb4ff26f1add9a2d327dda5bbcb5753a58e25786e47b9571204e31ae` |
+| `08-distributional-followup/raw/pod_hashes.json` | 518 | `7361a9dbbf97455f208264796fc79d4b0d968ea9e0af2169e51508fef0cddf73` |
+| `08-distributional-followup/raw/verification.json` | 7436 | `93b824fd25043d39af6c21568db9e29c855eee07d4e5d35dad423f3270aae7ae` |
+| `08-distributional-followup/REGIME_SHIFT_AND_DELAYED_FEEDBACK_RESULTS.md` | 2279 | `8f6c37a407c24f18a43979f20f5d9260c0f7a5503eacc36e9a8be51ac7d4d90e` |
+| `08-distributional-followup/REPRODUCIBILITY_REGISTRY.json` | 1423 | `418f244bf2f7caa0d37f08a74f486492bf2cbda080b73b81feed5f2d5835a2c2` |
+| `08-distributional-followup/SAFE_ROUTING_IMPOSSIBILITY_AND_ASSUMPTIONS.md` | 2492 | `887bff08f1a446ced87a8288c7d9d6a7a8a653dd1203fa8974a8934728877399` |
+| `08-distributional-followup/SYNTHETIC_DISTRIBUTIONAL_VALUE_RESULTS.md` | 2121 | `41be4295ebc0d2e9ee9d0c3db328b7ef3ac9d9ae9239d1809e119f2b921c863f` |
+| `08-distributional-followup/UPDATED_EXTERNAL_COMPARISON_MATRIX.json` | 6382 | `11cc30ea28cf3819af5e5b7eed46fc59910c2f7020899a60eb3d18d769b15582` |
+| `08-distributional-followup/UPDATED_SCIENTIFIC_CLAIMS.json` | 2073 | `a1c9e1940b3bead331d8bdf846707c9a4440b0eb46ff1207c53af4c6ec9dbcf1` |
 | `CONTEXT_MAP.md` | 950 | `0c68238605cfbb1dffd0efe96bb41d8a5ca01929a6a76b05a7a85a58933dedbc` |
 | `CURRENT_PERFORMANCE_MATRIX.json` | 920427 | `b23a1cdf1e9ebd4d5f460a459b4c0fd7c0e520b1d75aa1878fdc695c32f14b86` |
-| `DECISION_LEDGER.jsonl` | 1293 | `d0d4c9cd7abc61c5ff4a47747775fdbb7c9c3e4670f28e062e5197624d2d485c` |
-| `EVIDENCE_LEDGER.jsonl` | 2639 | `bff13570f3ed1bbccd5d1d625f9a19fb7f9785c94b66f09876accd5458d5eb25` |
-| `EXECUTION_QUEUE.json` | 3473 | `29966da6ff9f6afd18706c09823ebbc53ea7e4d65a1512920299beb2846e75b5` |
+| `DECISION_LEDGER.jsonl` | 1629 | `b81c0732eaef868ced4321e32c61562fb77c290367a2a2acdd4973482e150420` |
+| `EVIDENCE_LEDGER.jsonl` | 4573 | `0d00202a2c784110f683e759eab36a082dd5987c3a320610fd7f03f89b9167a5` |
+| `EXECUTION_QUEUE.json` | 5334 | `ffe145e3b3707a1a0862dfdd95ef3cf30486cba34406e9f1e81e31bef888a575` |
 | `EXPERIMENT_PROTOCOLS/APA_COPPER_01.md` | 3613 | `5dca6d00dbe380c650cab062e93fcea0751d6e4c2b97385f55f50c419a7c0a0c` |
 | `EXPERIMENT_PROTOCOLS/APA_COPPER_LAWS_01.md` | 2718 | `660d7ccd66c1c53f56db4d937a8da424be1ff2e17d8d1ddb5e3fdde612207d28` |
 | `EXPERIMENT_PROTOCOLS/APA_COPPER_LAWS_02.md` | 1078 | `404bfea01fce92c5602ea9a3756b43d8198c8b5e1242bdacd40d6a6807a43e4d` |
 | `EXPERIMENT_PROTOCOLS/APA_COPPER_STRICT_01.md` | 1422 | `5c76796b1c765d5851f6974ced9ad7425ccc4115b91323808d3b8e4a45f59c2b` |
+| `EXPERIMENT_PROTOCOLS/APA_DISTRIBUTIONAL_FOLLOWUP_01.md` | 4772 | `e28af88843e1a6a3d66dcd4ab6b9e74948307eb3c5a919f6b9516027101ff5a3` |
 | `EXPERIMENT_PROTOCOLS/APA_SYNTHETIC_01.json` | 1422 | `07cc94388f85c304694c3aeb218bf4a5f66aabd0de1cbda8c001423c824b2a0a` |
 | `EXPERIMENT_PROTOCOLS/APA_SYNTHETIC_ACQUISITION_01.json` | 1507 | `f6b43c3d92e8b4f876731bac4dd400467870b2e12c7550f831c6ccb6ca412eb0` |
-| `HANDOFF_CURRENT.md` | 1832 | `96007fce7164e5ed16212af0da4ad0dd2a49bbb6d5b39496a94efbae435bf148` |
-| `MASTER_RESEARCH_PLAN.md` | 1950 | `45f55b5ae9f7275d5c9acb66b07d6657e4f4d15e33acbffd4403d31cf620f899` |
+| `HANDOFF_CURRENT.md` | 2230 | `95c3c912018c1708fa24bb1a05bc927a3fc689c5aa26464b9b15ea06446e1b03` |
+| `MASTER_RESEARCH_PLAN.md` | 2319 | `733a330a4b3c6edaf1786747b841bc532adb84c3b469bf19395da597ac137d27` |
 | `MODEL_PERFORMANCE_MATRIX.json` | 68506 | `d1d56664e4feb6a2d7807e5a0b18fe06ba3a4179c4b8a8c1bfca4c21cc739217` |
 | `REPRODUCIBILITY_REGISTRY.json` | 6133 | `aff9df5ea3f6aa1edf04f63a91436ad1294181a15d05157422d6286c79ef97b8` |
-| `RESEARCH_INDEX.md` | 1285 | `18ba3a6e4a1cb97e03de36f2a5d9e45e759a19b33032d726e7c49614747ea90d` |
+| `RESEARCH_INDEX.md` | 1511 | `a2ecca367f76de64b5ee27883edaf55693601b766b9f5982543053409d567184` |
 | `RESEARCH_QUESTIONS_AND_HYPOTHESES.md` | 1654 | `6d9ef61ed61448fb9505cde4dab9a1c39df754d608a0298749f49135778d3511` |
 | `RESEARCH_STATE.md` | 1112 | `391ae763e1ed8bd4f2e81c339441ad88e93b1a6677c73d56f5bf2807913dae92` |
-| `RESOURCE_LEDGER.jsonl` | 1532 | `c356b23a4fc816b4d9d470f6ebf9a57bfa560e00865d522320c0aa2a78d445ba` |
-| `SCIENTIFIC_CLAIMS.json` | 1840 | `feec7464057d55ee64d6f872f04f230fc99a8ce23874fa8cfbd5774a23ae49b8` |
-| `SUPERSESSION_LEDGER.jsonl` | 2245 | `bf03bdf6173800c0692825e6d3b956f9e4b0688ef4d34f39b47e4d507401612b` |
+| `RESOURCE_LEDGER.jsonl` | 2948 | `9f992490a5e5eed203b8359609a6928e4317aec5c85a1de2957806d053458302` |
+| `SCIENTIFIC_CLAIMS.json` | 2211 | `213d46a59098e9cd631bade629e7cf968f71da6da60d175d6c8b2241527e932d` |
+| `SUPERSESSION_LEDGER.jsonl` | 3238 | `0a7f7fa89dac983401d0770704bfa78eb091d45716a59fe7acb56af08ab604d5` |
