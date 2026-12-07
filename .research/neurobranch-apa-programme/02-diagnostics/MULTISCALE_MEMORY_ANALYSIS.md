@@ -1,0 +1,5 @@
+# Multiscale memory analysis
+
+The raw lag bank contains the entire context relative to the final observation. The multiscale C192 bank uses dyadic lags, trailing means and differences between adjacent means. It uses 19 lag features per channel, compared with 192 in the raw C192 model, and increases the ridge penalty from 1 to 10. C192 corresponds to approximately 115 seconds at the panel's median frame timing. Model fits and rankings are in [local baseline selection](LOCAL_BASELINE_SELECTION.md).
+
+At matched training origins, raw validation MSE improves by 7.32% from C12 to C96 and worsens by 0.27% from C96 to C192. This points to useful temporal information and reduced benefit at the longest raw context. The compressed lag bank's lower validation MSE could reflect memory retrieval under regularization or variance reduction. Isolating those mechanisms requires a matched feature count and shrinkage sweep with a new protocol. V15's recursive AR24 fit used a different number of training transitions; its favorable score does not isolate a direct-versus-recursive effect.

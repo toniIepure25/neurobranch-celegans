@@ -1,0 +1,752 @@
+{
+  "schema": "apa-synthetic-acquisition-1",
+  "metric_version": "v14-eval-1",
+  "settings": {
+    "schema": "apa-synthetic-acquisition-1",
+    "seed": {
+      "development": 67201,
+      "calibration": 67202,
+      "evaluation": 67203
+    },
+    "recordings": {
+      "development": 192,
+      "calibration": 256,
+      "evaluation": 1024
+    },
+    "origins": 16,
+    "horizon": 4,
+    "state_switch_probability": 0.15,
+    "noise_sd": 0.5,
+    "ridge_penalty": 20.0,
+    "state_loadings": [
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.3,
+        0.6,
+        1.0,
+        1.4
+      ]
+    ],
+    "observation_noise_sd": 1.0,
+    "presence_probability": {
+      "complete": 1.0,
+      "missing": 0.45
+    },
+    "per_channel_costs": [
+      0.0,
+      0.05,
+      0.2
+    ],
+    "candidate_channel_counts": [
+      0,
+      1,
+      4,
+      16
+    ],
+    "hypotheses": [
+      "With h-step mean = phi^h times the last local value plus the loading times a latent Gaussian, k available informative measurements give posterior latent variance 1/(1+k), while distractors add no Bayes value.",
+      "Features known before acquisition are switching state and channel availability mask. The rule must pay per requested channel, even if it is missing, and cannot use its measurement values before selection.",
+      "The method learns conditional benefit per observable state and count of available informative channels in each fixed candidate. Learned selection is evaluated against static candidates and the conditional expected-risk oracle on the same recordings. As cost rises, the oracle's access falls while the mean-risk frontier may shift."
+    ],
+    "stopping_rule": "Fit once and score both fixed availability scenarios at the frozen seed. Report all candidates and prices, including adverse comparisons."
+  },
+  "scenarios": {
+    "complete": {
+      "cost_0": {
+        "static_0": {
+          "mse": 0.6623673552470773,
+          "rmse": 0.8138595427019808,
+          "mae": 0.5890743301751379,
+          "relative_mse": 0.6667748862498725,
+          "prediction_score": 0.33322511375012753,
+          "cost_adjusted_risk": 0.6623673552470773,
+          "mean_channels_requested": 0.0,
+          "mean_bayes_cost_for_same_choices": 0.6680809020996094,
+          "route_frequencies": {
+            "0": 1.0,
+            "1": 0.0,
+            "4": 0.0,
+            "16": 0.0
+          }
+        },
+        "static_1": {
+          "mse": 0.4585684086426965,
+          "rmse": 0.677176792752599,
+          "mae": 0.5137480447114771,
+          "relative_mse": 0.46161981880351455,
+          "prediction_score": 0.5383801811964855,
+          "cost_adjusted_risk": 0.4585684086426965,
+          "mean_channels_requested": 1.0,
+          "mean_bayes_cost_for_same_choices": 0.4590404510498046,
+          "route_frequencies": {
+            "0": 0.0,
+            "1": 1.0,
+            "4": 0.0,
+            "16": 0.0
+          }
+        },
+        "static_4": {
+          "mse": 0.3377597855157668,
+          "rmse": 0.581171046694316,
+          "mae": 0.4560764804198522,
+          "relative_mse": 0.34000730981533445,
+          "prediction_score": 0.6599926901846656,
+          "cost_adjusted_risk": 0.3377597855157668,
+          "mean_channels_requested": 4.0,
+          "mean_bayes_cost_for_same_choices": 0.3336161804199218,
+          "route_frequencies": {
+            "0": 0.0,
+            "1": 0.0,
+            "4": 1.0,
+            "16": 0.0
+          }
+        },
+        "static_16": {
+          "mse": 0.3400975106024443,
+          "rmse": 0.583178798142083,
+          "mae": 0.4579428376636432,
+          "relative_mse": 0.34236059061398044,
+          "prediction_score": 0.6576394093860196,
+          "cost_adjusted_risk": 0.3400975106024443,
+          "mean_channels_requested": 16.0,
+          "mean_bayes_cost_for_same_choices": 0.3336161804199218,
+          "route_frequencies": {
+            "0": 0.0,
+            "1": 0.0,
+            "4": 0.0,
+            "16": 1.0
+          }
+        },
+        "validation_static": {
+          "mse": 0.3377597855157668,
+          "rmse": 0.581171046694316,
+          "mae": 0.4560764804198522,
+          "relative_mse": 0.34000730981533445,
+          "prediction_score": 0.6599926901846656,
+          "cost_adjusted_risk": 0.3377597855157668,
+          "mean_channels_requested": 4.0,
+          "mean_bayes_cost_for_same_choices": 0.3336161804199218,
+          "route_frequencies": {
+            "0": 0.0,
+            "1": 0.0,
+            "4": 1.0,
+            "16": 0.0
+          }
+        },
+        "learned": {
+          "mse": 0.33740279116421346,
+          "rmse": 0.5808638318609737,
+          "mae": 0.4557644895750784,
+          "relative_mse": 0.3396479399486537,
+          "prediction_score": 0.6603520600513463,
+          "cost_adjusted_risk": 0.33740279116421346,
+          "mean_channels_requested": 1.961669921875,
+          "mean_bayes_cost_for_same_choices": 0.3336161804199218,
+          "route_frequencies": {
+            "0": 0.50958251953125,
+            "1": 0.0,
+            "4": 0.49041748046875,
+            "16": 0.0
+          }
+        },
+        "oracle": {
+          "mse": 0.3374351126466595,
+          "rmse": 0.5808916531046555,
+          "mae": 0.45578637036403635,
+          "relative_mse": 0.3396804765050082,
+          "prediction_score": 0.6603195234949918,
+          "cost_adjusted_risk": 0.3374351126466595,
+          "mean_channels_requested": 1.961669921875,
+          "mean_bayes_cost_for_same_choices": 0.3336161804199218,
+          "route_frequencies": {
+            "0": 0.50958251953125,
+            "1": 0.0,
+            "4": 0.49041748046875,
+            "16": 0.0
+          }
+        }
+      },
+      "cost_0.05": {
+        "static_0": {
+          "mse": 0.6623673552470773,
+          "rmse": 0.8138595427019808,
+          "mae": 0.5890743301751379,
+          "relative_mse": 0.6667748862498725,
+          "prediction_score": 0.33322511375012753,
+          "cost_adjusted_risk": 0.6623673552470773,
+          "mean_channels_requested": 0.0,
+          "mean_bayes_cost_for_same_choices": 0.6680809020996094,
+          "route_frequencies": {
+            "0": 1.0,
+            "1": 0.0,
+            "4": 0.0,
+            "16": 0.0
+          }
+        },
+        "static_1": {
+          "mse": 0.4585684086426965,
+          "rmse": 0.677176792752599,
+          "mae": 0.5137480447114771,
+          "relative_mse": 0.46161981880351455,
+          "prediction_score": 0.5383801811964855,
+          "cost_adjusted_risk": 0.5085684086426965,
+          "mean_channels_requested": 1.0,
+          "mean_bayes_cost_for_same_choices": 0.5090404510498048,
+          "route_frequencies": {
+            "0": 0.0,
+            "1": 1.0,
+            "4": 0.0,
+            "16": 0.0
+          }
+        },
+        "static_4": {
+          "mse": 0.3377597855157668,
+          "rmse": 0.581171046694316,
+          "mae": 0.4560764804198522,
+          "relative_mse": 0.34000730981533445,
+          "prediction_score": 0.6599926901846656,
+          "cost_adjusted_risk": 0.5377597855157668,
+          "mean_channels_requested": 4.0,
+          "mean_bayes_cost_for_same_choices": 0.5336161804199219,
+          "route_frequencies": {
+            "0": 0.0,
+            "1": 0.0,
+            "4": 1.0,
+            "16": 0.0
+          }
+        },
+        "static_16": {
+          "mse": 0.3400975106024443,
+          "rmse": 0.583178798142083,
+          "mae": 0.4579428376636432,
+          "relative_mse": 0.34236059061398044,
+          "prediction_score": 0.6576394093860196,
+          "cost_adjusted_risk": 1.1400975106024442,
+          "mean_channels_requested": 16.0,
+          "mean_bayes_cost_for_same_choices": 1.133616180419922,
+          "route_frequencies": {
+            "0": 0.0,
+            "1": 0.0,
+            "4": 0.0,
+            "16": 1.0
+          }
+        },
+        "validation_static": {
+          "mse": 0.4585684086426965,
+          "rmse": 0.677176792752599,
+          "mae": 0.5137480447114771,
+          "relative_mse": 0.46161981880351455,
+          "prediction_score": 0.5383801811964855,
+          "cost_adjusted_risk": 0.5085684086426965,
+          "mean_channels_requested": 1.0,
+          "mean_bayes_cost_for_same_choices": 0.5090404510498048,
+          "route_frequencies": {
+            "0": 0.0,
+            "1": 1.0,
+            "4": 0.0,
+            "16": 0.0
+          }
+        },
+        "learned": {
+          "mse": 0.33740279116421346,
+          "rmse": 0.5808638318609737,
+          "mae": 0.4557644895750784,
+          "relative_mse": 0.3396479399486537,
+          "prediction_score": 0.6603520600513463,
+          "cost_adjusted_risk": 0.43548628725796346,
+          "mean_channels_requested": 1.961669921875,
+          "mean_bayes_cost_for_same_choices": 0.43169967651367186,
+          "route_frequencies": {
+            "0": 0.50958251953125,
+            "1": 0.0,
+            "4": 0.49041748046875,
+            "16": 0.0
+          }
+        },
+        "oracle": {
+          "mse": 0.3374351126466595,
+          "rmse": 0.5808916531046555,
+          "mae": 0.45578637036403635,
+          "relative_mse": 0.3396804765050082,
+          "prediction_score": 0.6603195234949918,
+          "cost_adjusted_risk": 0.4355186087404095,
+          "mean_channels_requested": 1.961669921875,
+          "mean_bayes_cost_for_same_choices": 0.43169967651367186,
+          "route_frequencies": {
+            "0": 0.50958251953125,
+            "1": 0.0,
+            "4": 0.49041748046875,
+            "16": 0.0
+          }
+        }
+      },
+      "cost_0.2": {
+        "static_0": {
+          "mse": 0.6623673552470773,
+          "rmse": 0.8138595427019808,
+          "mae": 0.5890743301751379,
+          "relative_mse": 0.6667748862498725,
+          "prediction_score": 0.33322511375012753,
+          "cost_adjusted_risk": 0.6623673552470773,
+          "mean_channels_requested": 0.0,
+          "mean_bayes_cost_for_same_choices": 0.6680809020996094,
+          "route_frequencies": {
+            "0": 1.0,
+            "1": 0.0,
+            "4": 0.0,
+            "16": 0.0
+          }
+        },
+        "static_1": {
+          "mse": 0.4585684086426965,
+          "rmse": 0.677176792752599,
+          "mae": 0.5137480447114771,
+          "relative_mse": 0.46161981880351455,
+          "prediction_score": 0.5383801811964855,
+          "cost_adjusted_risk": 0.6585684086426965,
+          "mean_channels_requested": 1.0,
+          "mean_bayes_cost_for_same_choices": 0.6590404510498047,
+          "route_frequencies": {
+            "0": 0.0,
+            "1": 1.0,
+            "4": 0.0,
+            "16": 0.0
+          }
+        },
+        "static_4": {
+          "mse": 0.3377597855157668,
+          "rmse": 0.581171046694316,
+          "mae": 0.4560764804198522,
+          "relative_mse": 0.34000730981533445,
+          "prediction_score": 0.6599926901846656,
+          "cost_adjusted_risk": 1.1377597855157668,
+          "mean_channels_requested": 4.0,
+          "mean_bayes_cost_for_same_choices": 1.133616180419922,
+          "route_frequencies": {
+            "0": 0.0,
+            "1": 0.0,
+            "4": 1.0,
+            "16": 0.0
+          }
+        },
+        "static_16": {
+          "mse": 0.3400975106024443,
+          "rmse": 0.583178798142083,
+          "mae": 0.4579428376636432,
+          "relative_mse": 0.34236059061398044,
+          "prediction_score": 0.6576394093860196,
+          "cost_adjusted_risk": 3.5400975106024446,
+          "mean_channels_requested": 16.0,
+          "mean_bayes_cost_for_same_choices": 3.5336161804199224,
+          "route_frequencies": {
+            "0": 0.0,
+            "1": 0.0,
+            "4": 0.0,
+            "16": 1.0
+          }
+        },
+        "validation_static": {
+          "mse": 0.4585684086426965,
+          "rmse": 0.677176792752599,
+          "mae": 0.5137480447114771,
+          "relative_mse": 0.46161981880351455,
+          "prediction_score": 0.5383801811964855,
+          "cost_adjusted_risk": 0.6585684086426965,
+          "mean_channels_requested": 1.0,
+          "mean_bayes_cost_for_same_choices": 0.6590404510498047,
+          "route_frequencies": {
+            "0": 0.0,
+            "1": 1.0,
+            "4": 0.0,
+            "16": 0.0
+          }
+        },
+        "learned": {
+          "mse": 0.4584567140202528,
+          "rmse": 0.6770943169309965,
+          "mae": 0.5136491231133586,
+          "relative_mse": 0.46150738094167754,
+          "prediction_score": 0.5384926190583225,
+          "cost_adjusted_risk": 0.5565402101140028,
+          "mean_channels_requested": 0.49041748046875,
+          "mean_bayes_cost_for_same_choices": 0.5571239471435547,
+          "route_frequencies": {
+            "0": 0.50958251953125,
+            "1": 0.49041748046875,
+            "4": 0.0,
+            "16": 0.0
+          }
+        },
+        "oracle": {
+          "mse": 0.4584447440321273,
+          "rmse": 0.6770854776408421,
+          "mae": 0.5136414559603082,
+          "relative_mse": 0.461495331302746,
+          "prediction_score": 0.538504668697254,
+          "cost_adjusted_risk": 0.5565282401258773,
+          "mean_channels_requested": 0.49041748046875,
+          "mean_bayes_cost_for_same_choices": 0.5571239471435547,
+          "route_frequencies": {
+            "0": 0.50958251953125,
+            "1": 0.49041748046875,
+            "4": 0.0,
+            "16": 0.0
+          }
+        }
+      }
+    },
+    "missing": {
+      "cost_0": {
+        "static_0": {
+          "mse": 0.6623673552470773,
+          "rmse": 0.8138595427019808,
+          "mae": 0.5890743301751379,
+          "relative_mse": 0.6667748862498725,
+          "prediction_score": 0.33322511375012753,
+          "cost_adjusted_risk": 0.6623673552470773,
+          "mean_channels_requested": 0.0,
+          "mean_bayes_cost_for_same_choices": 0.6680809020996094,
+          "route_frequencies": {
+            "0": 1.0,
+            "1": 0.0,
+            "4": 0.0,
+            "16": 0.0
+          }
+        },
+        "static_1": {
+          "mse": 0.5714595563511281,
+          "rmse": 0.7559494403405086,
+          "mae": 0.5558571447221936,
+          "relative_mse": 0.5752621678347838,
+          "prediction_score": 0.4247378321652162,
+          "cost_adjusted_risk": 0.5714595563511281,
+          "mean_channels_requested": 1.0,
+          "mean_bayes_cost_for_same_choices": 0.5731476593017577,
+          "route_frequencies": {
+            "0": 0.0,
+            "1": 1.0,
+            "4": 0.0,
+            "16": 0.0
+          }
+        },
+        "static_4": {
+          "mse": 0.450296162381707,
+          "rmse": 0.6710411033474082,
+          "mae": 0.507891664468823,
+          "relative_mse": 0.4532925272846795,
+          "prediction_score": 0.5467074727153205,
+          "cost_adjusted_risk": 0.450296162381707,
+          "mean_channels_requested": 4.0,
+          "mean_bayes_cost_for_same_choices": 0.42717142995198565,
+          "route_frequencies": {
+            "0": 0.0,
+            "1": 0.0,
+            "4": 1.0,
+            "16": 0.0
+          }
+        },
+        "static_16": {
+          "mse": 0.4535831933996842,
+          "rmse": 0.6734858524124202,
+          "mae": 0.5100680012102159,
+          "relative_mse": 0.45660143089496386,
+          "prediction_score": 0.5433985691050361,
+          "cost_adjusted_risk": 0.4535831933996842,
+          "mean_channels_requested": 16.0,
+          "mean_bayes_cost_for_same_choices": 0.42717142995198565,
+          "route_frequencies": {
+            "0": 0.0,
+            "1": 0.0,
+            "4": 0.0,
+            "16": 1.0
+          }
+        },
+        "validation_static": {
+          "mse": 0.450296162381707,
+          "rmse": 0.6710411033474082,
+          "mae": 0.507891664468823,
+          "relative_mse": 0.4532925272846795,
+          "prediction_score": 0.5467074727153205,
+          "cost_adjusted_risk": 0.450296162381707,
+          "mean_channels_requested": 4.0,
+          "mean_bayes_cost_for_same_choices": 0.42717142995198565,
+          "route_frequencies": {
+            "0": 0.0,
+            "1": 0.0,
+            "4": 1.0,
+            "16": 0.0
+          }
+        },
+        "learned": {
+          "mse": 0.4476742244166018,
+          "rmse": 0.6690846167837083,
+          "mae": 0.5067443904111242,
+          "relative_mse": 0.45065314239563237,
+          "prediction_score": 0.5493468576043676,
+          "cost_adjusted_risk": 0.4476742244166018,
+          "mean_channels_requested": 2.42132568359375,
+          "mean_bayes_cost_for_same_choices": 0.4322133763631185,
+          "route_frequencies": {
+            "0": 0.48919677734375,
+            "1": 0.05706787109375,
+            "4": 0.407958984375,
+            "16": 0.0457763671875
+          }
+        },
+        "oracle": {
+          "mse": 0.4327051695206824,
+          "rmse": 0.6578032909013776,
+          "mae": 0.5000516866945867,
+          "relative_mse": 0.43558448027569496,
+          "prediction_score": 0.564415519724305,
+          "cost_adjusted_risk": 0.4327051695206824,
+          "mean_channels_requested": 1.66650390625,
+          "mean_bayes_cost_for_same_choices": 0.42717142995198565,
+          "route_frequencies": {
+            "0": 0.55535888671875,
+            "1": 0.037353515625,
+            "4": 0.40728759765625,
+            "16": 0.0
+          }
+        }
+      },
+      "cost_0.05": {
+        "static_0": {
+          "mse": 0.6623673552470773,
+          "rmse": 0.8138595427019808,
+          "mae": 0.5890743301751379,
+          "relative_mse": 0.6667748862498725,
+          "prediction_score": 0.33322511375012753,
+          "cost_adjusted_risk": 0.6623673552470773,
+          "mean_channels_requested": 0.0,
+          "mean_bayes_cost_for_same_choices": 0.6680809020996094,
+          "route_frequencies": {
+            "0": 1.0,
+            "1": 0.0,
+            "4": 0.0,
+            "16": 0.0
+          }
+        },
+        "static_1": {
+          "mse": 0.5714595563511281,
+          "rmse": 0.7559494403405086,
+          "mae": 0.5558571447221936,
+          "relative_mse": 0.5752621678347838,
+          "prediction_score": 0.4247378321652162,
+          "cost_adjusted_risk": 0.6214595563511282,
+          "mean_channels_requested": 1.0,
+          "mean_bayes_cost_for_same_choices": 0.6231476593017579,
+          "route_frequencies": {
+            "0": 0.0,
+            "1": 1.0,
+            "4": 0.0,
+            "16": 0.0
+          }
+        },
+        "static_4": {
+          "mse": 0.450296162381707,
+          "rmse": 0.6710411033474082,
+          "mae": 0.507891664468823,
+          "relative_mse": 0.4532925272846795,
+          "prediction_score": 0.5467074727153205,
+          "cost_adjusted_risk": 0.650296162381707,
+          "mean_channels_requested": 4.0,
+          "mean_bayes_cost_for_same_choices": 0.6271714299519857,
+          "route_frequencies": {
+            "0": 0.0,
+            "1": 0.0,
+            "4": 1.0,
+            "16": 0.0
+          }
+        },
+        "static_16": {
+          "mse": 0.4535831933996842,
+          "rmse": 0.6734858524124202,
+          "mae": 0.5100680012102159,
+          "relative_mse": 0.45660143089496386,
+          "prediction_score": 0.5433985691050361,
+          "cost_adjusted_risk": 1.2535831933996842,
+          "mean_channels_requested": 16.0,
+          "mean_bayes_cost_for_same_choices": 1.2271714299519858,
+          "route_frequencies": {
+            "0": 0.0,
+            "1": 0.0,
+            "4": 0.0,
+            "16": 1.0
+          }
+        },
+        "validation_static": {
+          "mse": 0.5714595563511281,
+          "rmse": 0.7559494403405086,
+          "mae": 0.5558571447221936,
+          "relative_mse": 0.5752621678347838,
+          "prediction_score": 0.4247378321652162,
+          "cost_adjusted_risk": 0.6214595563511282,
+          "mean_channels_requested": 1.0,
+          "mean_bayes_cost_for_same_choices": 0.6231476593017579,
+          "route_frequencies": {
+            "0": 0.0,
+            "1": 1.0,
+            "4": 0.0,
+            "16": 0.0
+          }
+        },
+        "learned": {
+          "mse": 0.46170167554573893,
+          "rmse": 0.6794863321257749,
+          "mae": 0.5127926266142642,
+          "relative_mse": 0.46477393512026344,
+          "prediction_score": 0.5352260648797366,
+          "cost_adjusted_risk": 0.5285382233973014,
+          "mean_channels_requested": 1.33673095703125,
+          "mean_bayes_cost_for_same_choices": 0.5118672561645508,
+          "route_frequencies": {
+            "0": 0.55535888671875,
+            "1": 0.14727783203125,
+            "4": 0.29736328125,
+            "16": 0.0
+          }
+        },
+        "oracle": {
+          "mse": 0.4475049180240963,
+          "rmse": 0.6689580839066797,
+          "mae": 0.5065122886563094,
+          "relative_mse": 0.4504827094029585,
+          "prediction_score": 0.5495172905970416,
+          "cost_adjusted_risk": 0.5172986191959713,
+          "mean_channels_requested": 1.3958740234375,
+          "mean_bayes_cost_for_same_choices": 0.5097824630737304,
+          "route_frequencies": {
+            "0": 0.55535888671875,
+            "1": 0.1275634765625,
+            "4": 0.31707763671875,
+            "16": 0.0
+          }
+        }
+      },
+      "cost_0.2": {
+        "static_0": {
+          "mse": 0.6623673552470773,
+          "rmse": 0.8138595427019808,
+          "mae": 0.5890743301751379,
+          "relative_mse": 0.6667748862498725,
+          "prediction_score": 0.33322511375012753,
+          "cost_adjusted_risk": 0.6623673552470773,
+          "mean_channels_requested": 0.0,
+          "mean_bayes_cost_for_same_choices": 0.6680809020996094,
+          "route_frequencies": {
+            "0": 1.0,
+            "1": 0.0,
+            "4": 0.0,
+            "16": 0.0
+          }
+        },
+        "static_1": {
+          "mse": 0.5714595563511281,
+          "rmse": 0.7559494403405086,
+          "mae": 0.5558571447221936,
+          "relative_mse": 0.5752621678347838,
+          "prediction_score": 0.4247378321652162,
+          "cost_adjusted_risk": 0.7714595563511282,
+          "mean_channels_requested": 1.0,
+          "mean_bayes_cost_for_same_choices": 0.7731476593017578,
+          "route_frequencies": {
+            "0": 0.0,
+            "1": 1.0,
+            "4": 0.0,
+            "16": 0.0
+          }
+        },
+        "static_4": {
+          "mse": 0.450296162381707,
+          "rmse": 0.6710411033474082,
+          "mae": 0.507891664468823,
+          "relative_mse": 0.4532925272846795,
+          "prediction_score": 0.5467074727153205,
+          "cost_adjusted_risk": 1.250296162381707,
+          "mean_channels_requested": 4.0,
+          "mean_bayes_cost_for_same_choices": 1.2271714299519858,
+          "route_frequencies": {
+            "0": 0.0,
+            "1": 0.0,
+            "4": 1.0,
+            "16": 0.0
+          }
+        },
+        "static_16": {
+          "mse": 0.4535831933996842,
+          "rmse": 0.6734858524124202,
+          "mae": 0.5100680012102159,
+          "relative_mse": 0.45660143089496386,
+          "prediction_score": 0.5433985691050361,
+          "cost_adjusted_risk": 3.6535831933996845,
+          "mean_channels_requested": 16.0,
+          "mean_bayes_cost_for_same_choices": 3.6271714299519866,
+          "route_frequencies": {
+            "0": 0.0,
+            "1": 0.0,
+            "4": 0.0,
+            "16": 1.0
+          }
+        },
+        "validation_static": {
+          "mse": 0.6623673552470773,
+          "rmse": 0.8138595427019808,
+          "mae": 0.5890743301751379,
+          "relative_mse": 0.6667748862498725,
+          "prediction_score": 0.33322511375012753,
+          "cost_adjusted_risk": 0.6623673552470773,
+          "mean_channels_requested": 0.0,
+          "mean_bayes_cost_for_same_choices": 0.6680809020996094,
+          "route_frequencies": {
+            "0": 1.0,
+            "1": 0.0,
+            "4": 0.0,
+            "16": 0.0
+          }
+        },
+        "learned": {
+          "mse": 0.5713031211449547,
+          "rmse": 0.7558459639006844,
+          "mae": 0.55572215067716,
+          "relative_mse": 0.5751046916760095,
+          "prediction_score": 0.4248953083239905,
+          "cost_adjusted_risk": 0.6158465781762047,
+          "mean_channels_requested": 0.22271728515625,
+          "mean_bayes_cost_for_same_choices": 0.6176911163330078,
+          "route_frequencies": {
+            "0": 0.77728271484375,
+            "1": 0.22271728515625,
+            "4": 0.0,
+            "16": 0.0
+          }
+        },
+        "oracle": {
+          "mse": 0.571143475981004,
+          "rmse": 0.7557403495784806,
+          "mae": 0.5555947006690991,
+          "relative_mse": 0.5749439841997271,
+          "prediction_score": 0.42505601580027286,
+          "cost_adjusted_risk": 0.615686933012254,
+          "mean_channels_requested": 0.22271728515625,
+          "mean_bayes_cost_for_same_choices": 0.6176911163330078,
+          "route_frequencies": {
+            "0": 0.77728271484375,
+            "1": 0.22271728515625,
+            "4": 0.0,
+            "16": 0.0
+          }
+        }
+      }
+    }
+  },
+  "runtime": {
+    "wall_seconds": 1.4537806999869645,
+    "process_cpu_seconds": 1.34375
+  }
+}

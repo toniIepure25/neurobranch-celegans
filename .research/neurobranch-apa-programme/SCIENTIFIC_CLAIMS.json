@@ -1,0 +1,13 @@
+{
+  "schema": "apa-scientific-claims-1",
+  "claims": [
+    {"id":"APA-01","state":"exploratory_supported","statement":"Common-origin Copper validation favors longer local memory and the tested multiscale C192 bank.","evidence":"02-diagnostics/raw/copper_results.json"},
+    {"id":"APA-02","state":"exploratory_negative","statement":"Aligned neighbor and global mean residuals fail the 2% materiality threshold in this experiment.","evidence":"02-diagnostics/raw/copper_results.json"},
+    {"id":"APA-03","state":"exploratory_negative","statement":"The learned gate gives a slight local improvement but does not outperform the fixed mixture.","evidence":"02-diagnostics/raw/ATLAS_RAW_RESULTS.json"},
+    {"id":"APA-04","state":"exploratory_negative","statement":"The tested population activity variance state fails the frozen Energy threshold and the own-activity control comparison.","evidence":"04-probabilistic/refit/copper_laws.json"},
+    {"id":"APA-05","state":"synthetic_verified","statement":"The population bit may improve joint law prediction with zero conditional mean gain or identical coordinate marginals.","evidence":"03-synthetic/raw/synthetic_results.json"},
+    {"id":"APA-06","state":"conditional_theory_and_shift_failure","statement":"The independent-recording bounded risk argument excludes transport under arbitrary distribution shift.","evidence":"03-synthetic/THEORETICAL_RESULTS.md"},
+    {"id":"APA-07","state":"exploratory_supported","statement":"C192 outperforms C48 on previous Copper animals under training-only normalization.","evidence":"05-transfer/raw/strict_results.json"},
+    {"id":"APA-08","state":"unestablished","statement":"Independent biological confirmation, exact published-protocol rank, method novelty and biological causal insights remain open.","evidence":"06-synthesis/LIMITATIONS.md"}
+  ]
+}

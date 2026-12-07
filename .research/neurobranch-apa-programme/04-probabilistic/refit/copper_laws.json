@@ -1,0 +1,706 @@
+{
+  "schema": "apa-copper-laws-02",
+  "covariance_fitted_by_mean": true,
+  "metric_version": "v14-eval-1",
+  "seed": 31203,
+  "n_windows": 408,
+  "scores": {
+    "local_mean_fixed_law": {
+      "equal_recording": {
+        "joint_nll": 90.50689548670904,
+        "marginal_crps": 0.37474521351244555,
+        "marginal_90": 0.9101875532821825,
+        "simultaneous_90_sidak": 0.4901960784313726,
+        "joint_90_ellipsoid": 0.7058823529411763,
+        "marginal_width_90": 2.3993955196089876,
+        "fair_energy_64": 5.470428441585189,
+        "variogram_temporal": 0.11848345840242262,
+        "variogram_spatial": 0.127665829772894,
+        "variogram_spatiotemporal": 0.12908584236832607
+      },
+      "per_recording": {
+        "2023-07-27-08": {
+          "joint_nll": 116.1830471669557,
+          "marginal_crps": 0.40885403755299105,
+          "marginal_90": 0.878772378516624,
+          "simultaneous_90_sidak": 0.20588235294117646,
+          "joint_90_ellipsoid": 0.3382352941176471,
+          "marginal_width_90": 2.3993955196089876,
+          "fair_energy_64": 5.785871910743949,
+          "variogram_temporal": 0.12381904261697596,
+          "variogram_spatial": 0.14060662544512653,
+          "variogram_spatiotemporal": 0.13977552599066212
+        },
+        "2023-09-14-01": {
+          "joint_nll": 87.71866718174608,
+          "marginal_crps": 0.3924955526228544,
+          "marginal_90": 0.9029411764705884,
+          "simultaneous_90_sidak": 0.5441176470588235,
+          "joint_90_ellipsoid": 0.6911764705882353,
+          "marginal_width_90": 2.3993955196089876,
+          "fair_energy_64": 5.756785509981715,
+          "variogram_temporal": 0.11980799758709508,
+          "variogram_spatial": 0.13503204206339808,
+          "variogram_spatiotemporal": 0.13510548944095302
+        },
+        "2023-09-25-01": {
+          "joint_nll": 80.67577745363333,
+          "marginal_crps": 0.3444111647552783,
+          "marginal_90": 0.9281329923273658,
+          "simultaneous_90_sidak": 0.5882352941176471,
+          "joint_90_ellipsoid": 0.9117647058823529,
+          "marginal_width_90": 2.3993955196089876,
+          "fair_energy_64": 5.005517114654744,
+          "variogram_temporal": 0.11241872737762527,
+          "variogram_spatial": 0.1109835717395149,
+          "variogram_spatiotemporal": 0.11223633346094508
+        },
+        "2023-10-05-01": {
+          "joint_nll": 66.11205086176199,
+          "marginal_crps": 0.31658660149324336,
+          "marginal_90": 0.948849104859335,
+          "simultaneous_90_sidak": 0.7794117647058824,
+          "joint_90_ellipsoid": 0.9411764705882353,
+          "marginal_width_90": 2.3993955196089876,
+          "fair_energy_64": 4.70021943503202,
+          "variogram_temporal": 0.11556907121635891,
+          "variogram_spatial": 0.10720762537851145,
+          "variogram_spatiotemporal": 0.10385093184229408
+        },
+        "2024-05-28-02": {
+          "joint_nll": 84.89329129836791,
+          "marginal_crps": 0.38472364883872756,
+          "marginal_90": 0.9040920716112533,
+          "simultaneous_90_sidak": 0.45588235294117646,
+          "joint_90_ellipsoid": 0.7941176470588235,
+          "marginal_width_90": 2.3993955196089876,
+          "fair_energy_64": 5.774393556621355,
+          "variogram_temporal": 0.12318671183157145,
+          "variogram_spatial": 0.1323716737702922,
+          "variogram_spatiotemporal": 0.13750787074862503
+        },
+        "2024-05-28-10": {
+          "joint_nll": 107.45853895778927,
+          "marginal_crps": 0.40140027581157856,
+          "marginal_90": 0.8983375959079284,
+          "simultaneous_90_sidak": 0.36764705882352944,
+          "joint_90_ellipsoid": 0.5588235294117647,
+          "marginal_width_90": 2.3993955196089876,
+          "fair_energy_64": 5.799783122477348,
+          "variogram_temporal": 0.11609919978490896,
+          "variogram_spatial": 0.13979344024052087,
+          "variogram_spatiotemporal": 0.14603890272647702
+        }
+      },
+      "pit": {
+        "n": 46920,
+        "mean": 0.48827926556537854,
+        "median": 0.4751144022199959,
+        "fraction_below_0.05": 0.03851236146632566,
+        "fraction_above_0.95": 0.0513000852514919,
+        "ks_statistic": 0.08273550064038815,
+        "ks_p_value_descriptive_only": 7.644253794650274e-280,
+        "null_cdf": "uniform(0,1)",
+        "note": "Dependent overlapping windows invalidate the IID KS p-value; use the statistic as an effect size."
+      }
+    },
+    "neighbor_mean_fixed_law": {
+      "equal_recording": {
+        "joint_nll": 90.68472803952625,
+        "marginal_crps": 0.3745397450721528,
+        "marginal_90": 0.9117220801364024,
+        "simultaneous_90_sidak": 0.49754901960784315,
+        "joint_90_ellipsoid": 0.7132352941176471,
+        "marginal_width_90": 2.402041672923055,
+        "fair_energy_64": 5.470549436997037,
+        "variogram_temporal": 0.11892046426106932,
+        "variogram_spatial": 0.12781064812475493,
+        "variogram_spatiotemporal": 0.12913473636820758
+      },
+      "per_recording": {
+        "2023-07-27-08": {
+          "joint_nll": 116.46812211253784,
+          "marginal_crps": 0.40896019669992045,
+          "marginal_90": 0.879923273657289,
+          "simultaneous_90_sidak": 0.22058823529411764,
+          "joint_90_ellipsoid": 0.3382352941176471,
+          "marginal_width_90": 2.4020416729230556,
+          "fair_energy_64": 5.7796433464905155,
+          "variogram_temporal": 0.12448958173773995,
+          "variogram_spatial": 0.14037049340380447,
+          "variogram_spatiotemporal": 0.1394709215270955
+        },
+        "2023-09-14-01": {
+          "joint_nll": 87.71127295432558,
+          "marginal_crps": 0.3885267104065729,
+          "marginal_90": 0.9052429667519181,
+          "simultaneous_90_sidak": 0.5441176470588235,
+          "joint_90_ellipsoid": 0.75,
+          "marginal_width_90": 2.4020416729230556,
+          "fair_energy_64": 5.703602455761829,
+          "variogram_temporal": 0.12026697400239389,
+          "variogram_spatial": 0.13352486206721756,
+          "variogram_spatiotemporal": 0.13390290606529684
+        },
+        "2023-09-25-01": {
+          "joint_nll": 80.85990865633708,
+          "marginal_crps": 0.34396824602774756,
+          "marginal_90": 0.9300511508951407,
+          "simultaneous_90_sidak": 0.5882352941176471,
+          "joint_90_ellipsoid": 0.9117647058823529,
+          "marginal_width_90": 2.4020416729230556,
+          "fair_energy_64": 5.0026092414451,
+          "variogram_temporal": 0.11288465153674895,
+          "variogram_spatial": 0.11144346537302356,
+          "variogram_spatiotemporal": 0.1126087574869063
+        },
+        "2023-10-05-01": {
+          "joint_nll": 66.5339710617144,
+          "marginal_crps": 0.31717575870793746,
+          "marginal_90": 0.9521739130434783,
+          "simultaneous_90_sidak": 0.7794117647058824,
+          "joint_90_ellipsoid": 0.9264705882352942,
+          "marginal_width_90": 2.4020416729230556,
+          "fair_energy_64": 4.72285260705639,
+          "variogram_temporal": 0.11603624921126449,
+          "variogram_spatial": 0.10820833050973215,
+          "variogram_spatiotemporal": 0.10431525352175071
+        },
+        "2024-05-28-02": {
+          "joint_nll": 85.24895917838793,
+          "marginal_crps": 0.387039895515402,
+          "marginal_90": 0.9028132992327366,
+          "simultaneous_90_sidak": 0.45588235294117646,
+          "joint_90_ellipsoid": 0.7941176470588235,
+          "marginal_width_90": 2.4020416729230556,
+          "fair_energy_64": 5.806426275482716,
+          "variogram_temporal": 0.12374907705486743,
+          "variogram_spatial": 0.13358644468284214,
+          "variogram_spatiotemporal": 0.13855070014495446
+        },
+        "2024-05-28-10": {
+          "joint_nll": 107.28613427385463,
+          "marginal_crps": 0.40156766307533653,
+          "marginal_90": 0.9001278772378516,
+          "simultaneous_90_sidak": 0.39705882352941174,
+          "joint_90_ellipsoid": 0.5588235294117647,
+          "marginal_width_90": 2.4020416729230556,
+          "fair_energy_64": 5.808162695745671,
+          "variogram_temporal": 0.11609625202340129,
+          "variogram_spatial": 0.1397302927119095,
+          "variogram_spatiotemporal": 0.14595987946324163
+        }
+      },
+      "pit": {
+        "n": 46920,
+        "mean": 0.48903811750974824,
+        "median": 0.47581049166315703,
+        "fraction_below_0.05": 0.03793691389599318,
+        "fraction_above_0.95": 0.050341005967604435,
+        "ks_statistic": 0.08047299665069008,
+        "ks_p_value_descriptive_only": 9.497261602622095e-265,
+        "null_cdf": "uniform(0,1)",
+        "note": "Dependent overlapping windows invalidate the IID KS p-value; use the statistic as an effect size."
+      }
+    },
+    "local_mean_population_law": {
+      "equal_recording": {
+        "joint_nll": 90.3218518651737,
+        "marginal_crps": 0.37462048795206315,
+        "marginal_90": 0.9091219096334187,
+        "simultaneous_90_sidak": 0.4656862745098039,
+        "joint_90_ellipsoid": 0.7328431372549019,
+        "marginal_width_90": 2.4029028255569362,
+        "fair_energy_64": 5.467194250242714,
+        "variogram_temporal": 0.11850816358338455,
+        "variogram_spatial": 0.12779446767288594,
+        "variogram_spatiotemporal": 0.12919412370263567
+      },
+      "per_recording": {
+        "2023-07-27-08": {
+          "joint_nll": 115.27952205561284,
+          "marginal_crps": 0.4112922549668938,
+          "marginal_90": 0.8883631713554987,
+          "simultaneous_90_sidak": 0.25,
+          "joint_90_ellipsoid": 0.5,
+          "marginal_width_90": 2.5265159992730877,
+          "fair_energy_64": 5.806556283587822,
+          "variogram_temporal": 0.1284402545790939,
+          "variogram_spatial": 0.1427231722463202,
+          "variogram_spatiotemporal": 0.14205995259823648
+        },
+        "2023-09-14-01": {
+          "joint_nll": 88.233516620952,
+          "marginal_crps": 0.39173754011929174,
+          "marginal_90": 0.9026854219948849,
+          "simultaneous_90_sidak": 0.5,
+          "joint_90_ellipsoid": 0.75,
+          "marginal_width_90": 2.4078473525055824,
+          "fair_energy_64": 5.749458980642638,
+          "variogram_temporal": 0.12008994361648773,
+          "variogram_spatial": 0.13495125712057987,
+          "variogram_spatiotemporal": 0.1349661834532646
+        },
+        "2023-09-25-01": {
+          "joint_nll": 80.38447351291127,
+          "marginal_crps": 0.34319357141002454,
+          "marginal_90": 0.9253196930946291,
+          "simultaneous_90_sidak": 0.5294117647058824,
+          "joint_90_ellipsoid": 0.9117647058823529,
+          "marginal_width_90": 2.363346609967768,
+          "fair_energy_64": 4.9965356403129295,
+          "variogram_temporal": 0.11084030254249493,
+          "variogram_spatial": 0.11029607193245915,
+          "variogram_spatiotemporal": 0.11141613737251439
+        },
+        "2023-10-05-01": {
+          "joint_nll": 64.35839581483742,
+          "marginal_crps": 0.31376970795968084,
+          "marginal_90": 0.9387468030690539,
+          "simultaneous_90_sidak": 0.7352941176470589,
+          "joint_90_ellipsoid": 0.9117647058823529,
+          "marginal_width_90": 2.2792896518407844,
+          "fair_energy_64": 4.6665465933477295,
+          "variogram_temporal": 0.10993774197345942,
+          "variogram_spatial": 0.10544071306574442,
+          "variogram_spatiotemporal": 0.10191186979014566
+        },
+        "2024-05-28-02": {
+          "joint_nll": 85.96622082360278,
+          "marginal_crps": 0.3851822774419489,
+          "marginal_90": 0.8959079283887467,
+          "simultaneous_90_sidak": 0.38235294117647056,
+          "joint_90_ellipsoid": 0.75,
+          "marginal_width_90": 2.363346609967768,
+          "fair_energy_64": 5.786723518429761,
+          "variogram_temporal": 0.12293583845784978,
+          "variogram_spatial": 0.13227201187571358,
+          "variogram_spatiotemporal": 0.13763706946127166
+        },
+        "2024-05-28-10": {
+          "joint_nll": 107.70898236312586,
+          "marginal_crps": 0.402547575814539,
+          "marginal_90": 0.9037084398976983,
+          "simultaneous_90_sidak": 0.39705882352941174,
+          "joint_90_ellipsoid": 0.5735294117647058,
+          "marginal_width_90": 2.477070729786627,
+          "fair_energy_64": 5.797344485135408,
+          "variogram_temporal": 0.11880490033092164,
+          "variogram_spatial": 0.14108357979649847,
+          "variogram_spatiotemporal": 0.1471735295403812
+        }
+      },
+      "pit": {
+        "n": 46920,
+        "mean": 0.4883604097373277,
+        "median": 0.4747022031632708,
+        "fraction_below_0.05": 0.03878942881500426,
+        "fraction_above_0.95": 0.05208866155157715,
+        "ks_statistic": 0.08159719956218092,
+        "ks_p_value_descriptive_only": 3.389330860174859e-272,
+        "null_cdf": "uniform(0,1)",
+        "note": "Dependent overlapping windows invalidate the IID KS p-value; use the statistic as an effect size."
+      }
+    },
+    "neighbor_mean_population_law": {
+      "equal_recording": {
+        "joint_nll": 90.47365913413749,
+        "marginal_crps": 0.37445641938896806,
+        "marginal_90": 0.9105498721227621,
+        "simultaneous_90_sidak": 0.4803921568627451,
+        "joint_90_ellipsoid": 0.7401960784313725,
+        "marginal_width_90": 2.4057686620012393,
+        "fair_energy_64": 5.467952201903965,
+        "variogram_temporal": 0.1189157456721049,
+        "variogram_spatial": 0.12795793320816115,
+        "variogram_spatiotemporal": 0.12925288109157382
+      },
+      "per_recording": {
+        "2023-07-27-08": {
+          "joint_nll": 115.43215415411979,
+          "marginal_crps": 0.4112478071552231,
+          "marginal_90": 0.8898976982097186,
+          "simultaneous_90_sidak": 0.27941176470588236,
+          "joint_90_ellipsoid": 0.4852941176470588,
+          "marginal_width_90": 2.529437978394393,
+          "fair_energy_64": 5.800301483002397,
+          "variogram_temporal": 0.12903276460335905,
+          "variogram_spatial": 0.14243506994707691,
+          "variogram_spatiotemporal": 0.14167496802831575
+        },
+        "2023-09-14-01": {
+          "joint_nll": 88.23347314283201,
+          "marginal_crps": 0.38785547674101134,
+          "marginal_90": 0.9046035805626599,
+          "simultaneous_90_sidak": 0.5147058823529411,
+          "joint_90_ellipsoid": 0.7647058823529411,
+          "marginal_width_90": 2.4107154346569653,
+          "fair_energy_64": 5.697601169190692,
+          "variogram_temporal": 0.12053555181398308,
+          "variogram_spatial": 0.13342945435839138,
+          "variogram_spatiotemporal": 0.133799625751151
+        },
+        "2023-09-25-01": {
+          "joint_nll": 80.59490228102113,
+          "marginal_crps": 0.342886957867579,
+          "marginal_90": 0.9267263427109975,
+          "simultaneous_90_sidak": 0.5588235294117647,
+          "joint_90_ellipsoid": 0.8970588235294118,
+          "marginal_width_90": 2.36619448075543,
+          "fair_energy_64": 4.995186245285146,
+          "variogram_temporal": 0.1113057579544041,
+          "variogram_spatial": 0.1108314187235699,
+          "variogram_spatiotemporal": 0.11184943732178004
+        },
+        "2023-10-05-01": {
+          "joint_nll": 64.66458747843461,
+          "marginal_crps": 0.3143496447773221,
+          "marginal_90": 0.9415601023017902,
+          "simultaneous_90_sidak": 0.7205882352941176,
+          "joint_90_ellipsoid": 0.9117647058823529,
+          "marginal_width_90": 2.2820993456080854,
+          "fair_energy_64": 4.68985038337837,
+          "variogram_temporal": 0.11032915140589958,
+          "variogram_spatial": 0.10645470181864798,
+          "variogram_spatiotemporal": 0.1023854883405233
+        },
+        "2024-05-28-02": {
+          "joint_nll": 86.31986866153093,
+          "marginal_crps": 0.387631573745848,
+          "marginal_90": 0.89539641943734,
+          "simultaneous_90_sidak": 0.4117647058823529,
+          "joint_90_ellipsoid": 0.7794117647058824,
+          "marginal_width_90": 2.36619448075543,
+          "fair_energy_64": 5.818245234735751,
+          "variogram_temporal": 0.12352576528079018,
+          "variogram_spatial": 0.13352143735038788,
+          "variogram_spatiotemporal": 0.13868890446947585
+        },
+        "2024-05-28-10": {
+          "joint_nll": 107.59696908688647,
+          "marginal_crps": 0.40276705604682483,
+          "marginal_90": 0.9051150895140665,
+          "simultaneous_90_sidak": 0.39705882352941174,
+          "joint_90_ellipsoid": 0.6029411764705882,
+          "marginal_width_90": 2.4799702518371314,
+          "fair_energy_64": 5.806528695831428,
+          "variogram_temporal": 0.11876548297419347,
+          "variogram_spatial": 0.14107551705089288,
+          "variogram_spatiotemporal": 0.14711886263819696
+        }
+      },
+      "pit": {
+        "n": 46920,
+        "mean": 0.48904653375201873,
+        "median": 0.4757649166092,
+        "fraction_below_0.05": 0.038427109974424556,
+        "fraction_above_0.95": 0.0510230179028133,
+        "ks_statistic": 0.07971010204638096,
+        "ks_p_value_descriptive_only": 9.383105328307673e-260,
+        "null_cdf": "uniform(0,1)",
+        "note": "Dependent overlapping windows invalidate the IID KS p-value; use the statistic as an effect size."
+      }
+    },
+    "local_mean_local_law": {
+      "equal_recording": {
+        "joint_nll": 81.81881400094154,
+        "marginal_crps": 0.36726907175579676,
+        "marginal_90": 0.9144501278772378,
+        "simultaneous_90_sidak": 0.5784313725490197,
+        "joint_90_ellipsoid": 0.7573529411764707,
+        "marginal_width_90": 2.330641828345832,
+        "fair_energy_64": 5.456970674514612,
+        "variogram_temporal": 0.10716598427416918,
+        "variogram_spatial": 0.12503621736872095,
+        "variogram_spatiotemporal": 0.12628379080419966
+      },
+      "per_recording": {
+        "2023-07-27-08": {
+          "joint_nll": 105.30607650868623,
+          "marginal_crps": 0.40059128952363726,
+          "marginal_90": 0.8937340153452684,
+          "simultaneous_90_sidak": 0.3235294117647059,
+          "joint_90_ellipsoid": 0.45588235294117646,
+          "marginal_width_90": 2.3629936142406955,
+          "fair_energy_64": 5.781900765466611,
+          "variogram_temporal": 0.11370859104442618,
+          "variogram_spatial": 0.13853621134384891,
+          "variogram_spatiotemporal": 0.1377550655647524
+        },
+        "2023-09-14-01": {
+          "joint_nll": 78.92090258338924,
+          "marginal_crps": 0.38462388810356984,
+          "marginal_90": 0.9046035805626598,
+          "simultaneous_90_sidak": 0.5882352941176471,
+          "joint_90_ellipsoid": 0.7794117647058824,
+          "marginal_width_90": 2.3374130496723486,
+          "fair_energy_64": 5.751271673879617,
+          "variogram_temporal": 0.10722225551029092,
+          "variogram_spatial": 0.13185994201923587,
+          "variogram_spatiotemporal": 0.13170064735467718
+        },
+        "2023-09-25-01": {
+          "joint_nll": 72.612606027543,
+          "marginal_crps": 0.33814902380352624,
+          "marginal_90": 0.9310741687979539,
+          "simultaneous_90_sidak": 0.7352941176470589,
+          "joint_90_ellipsoid": 0.9264705882352942,
+          "marginal_width_90": 2.357294582011382,
+          "fair_energy_64": 5.001740973299669,
+          "variogram_temporal": 0.10294522230636996,
+          "variogram_spatial": 0.10847830197469828,
+          "variogram_spatiotemporal": 0.1095432817693833
+        },
+        "2023-10-05-01": {
+          "joint_nll": 56.702439148021185,
+          "marginal_crps": 0.30714661635135826,
+          "marginal_90": 0.9466751918158569,
+          "simultaneous_90_sidak": 0.8235294117647058,
+          "joint_90_ellipsoid": 0.9411764705882353,
+          "marginal_width_90": 2.2357007615332307,
+          "fair_energy_64": 4.663263101308694,
+          "variogram_temporal": 0.09921174680128664,
+          "variogram_spatial": 0.10253336186596718,
+          "variogram_spatiotemporal": 0.09883027075725602
+        },
+        "2024-05-28-02": {
+          "joint_nll": 76.93279793977113,
+          "marginal_crps": 0.37595481179671986,
+          "marginal_90": 0.9058823529411765,
+          "simultaneous_90_sidak": 0.4852941176470588,
+          "joint_90_ellipsoid": 0.8235294117647058,
+          "marginal_width_90": 2.297279314684711,
+          "fair_energy_64": 5.75530091326015,
+          "variogram_temporal": 0.11092679447115175,
+          "variogram_spatial": 0.1289494675913584,
+          "variogram_spatiotemporal": 0.13380454165754788
+        },
+        "2024-05-28-10": {
+          "joint_nll": 100.4380617982385,
+          "marginal_crps": 0.3971488009559692,
+          "marginal_90": 0.9047314578005116,
+          "simultaneous_90_sidak": 0.5147058823529411,
+          "joint_90_ellipsoid": 0.6176470588235294,
+          "marginal_width_90": 2.393169647932622,
+          "fair_energy_64": 5.788346619872932,
+          "variogram_temporal": 0.10898129551148962,
+          "variogram_spatial": 0.1398600194172171,
+          "variogram_spatiotemporal": 0.1460689377215811
+        }
+      },
+      "pit": {
+        "n": 46920,
+        "mean": 0.488394191864172,
+        "median": 0.4723704204995224,
+        "fraction_below_0.05": 0.034633418584825236,
+        "fraction_above_0.95": 0.05091645353793691,
+        "ks_statistic": 0.07337395522613932,
+        "ks_p_value_descriptive_only": 4.051919390322437e-220,
+        "null_cdf": "uniform(0,1)",
+        "note": "Dependent overlapping windows invalidate the IID KS p-value; use the statistic as an effect size."
+      }
+    },
+    "local_mean_diagonal_law": {
+      "equal_recording": {
+        "joint_nll": 120.06278876779898,
+        "marginal_crps": 0.37474521351244555,
+        "marginal_90": 0.9101875532821825,
+        "simultaneous_90_sidak": 0.4901960784313726,
+        "joint_90_ellipsoid": 0.7107843137254902,
+        "marginal_width_90": 2.3993955196089876,
+        "fair_energy_64": 5.4866650635628815,
+        "variogram_temporal": 0.1696627746966528,
+        "variogram_spatial": 0.12835640456904515,
+        "variogram_spatiotemporal": 0.12956686038509993
+      },
+      "per_recording": {
+        "2023-07-27-08": {
+          "joint_nll": 140.68871422916177,
+          "marginal_crps": 0.40885403755299105,
+          "marginal_90": 0.878772378516624,
+          "simultaneous_90_sidak": 0.20588235294117646,
+          "joint_90_ellipsoid": 0.5147058823529411,
+          "marginal_width_90": 2.3993955196089876,
+          "fair_energy_64": 5.7981871291981255,
+          "variogram_temporal": 0.16507193019004768,
+          "variogram_spatial": 0.14062938389416052,
+          "variogram_spatiotemporal": 0.1401430581629622
+        },
+        "2023-09-14-01": {
+          "joint_nll": 122.73057276784118,
+          "marginal_crps": 0.3924955526228544,
+          "marginal_90": 0.9029411764705884,
+          "simultaneous_90_sidak": 0.5441176470588235,
+          "joint_90_ellipsoid": 0.6617647058823529,
+          "marginal_width_90": 2.3993955196089876,
+          "fair_energy_64": 5.787540578054731,
+          "variogram_temporal": 0.17117043784675584,
+          "variogram_spatial": 0.1364076844336288,
+          "variogram_spatiotemporal": 0.13639093325252477
+        },
+        "2023-09-25-01": {
+          "joint_nll": 108.72226625678336,
+          "marginal_crps": 0.3444111647552783,
+          "marginal_90": 0.9281329923273658,
+          "simultaneous_90_sidak": 0.5882352941176471,
+          "joint_90_ellipsoid": 0.8382352941176471,
+          "marginal_width_90": 2.3993955196089876,
+          "fair_energy_64": 5.026776574980525,
+          "variogram_temporal": 0.16877356842980823,
+          "variogram_spatial": 0.11153271899053921,
+          "variogram_spatiotemporal": 0.11257190185601149
+        },
+        "2023-10-05-01": {
+          "joint_nll": 97.59807823483128,
+          "marginal_crps": 0.31658660149324336,
+          "marginal_90": 0.948849104859335,
+          "simultaneous_90_sidak": 0.7794117647058824,
+          "joint_90_ellipsoid": 0.8970588235294118,
+          "marginal_width_90": 2.3993955196089876,
+          "fair_energy_64": 4.7141280781030455,
+          "variogram_temporal": 0.18001042867958705,
+          "variogram_spatial": 0.10796266483647964,
+          "variogram_spatiotemporal": 0.10429882916414956
+        },
+        "2024-05-28-02": {
+          "joint_nll": 119.35128255691576,
+          "marginal_crps": 0.38472364883872756,
+          "marginal_90": 0.9040920716112533,
+          "simultaneous_90_sidak": 0.45588235294117646,
+          "joint_90_ellipsoid": 0.75,
+          "marginal_width_90": 2.3993955196089876,
+          "fair_energy_64": 5.79214248954509,
+          "variogram_temporal": 0.17716418116302635,
+          "variogram_spatial": 0.13325590930774006,
+          "variogram_spatiotemporal": 0.13753270298840878
+        },
+        "2024-05-28-10": {
+          "joint_nll": 131.28581856126056,
+          "marginal_crps": 0.40140027581157856,
+          "marginal_90": 0.8983375959079284,
+          "simultaneous_90_sidak": 0.36764705882352944,
+          "joint_90_ellipsoid": 0.6029411764705882,
+          "marginal_width_90": 2.3993955196089876,
+          "fair_energy_64": 5.801215531495774,
+          "variogram_temporal": 0.15578610187069153,
+          "variogram_spatial": 0.1403500659517228,
+          "variogram_spatiotemporal": 0.14646373688654285
+        }
+      },
+      "pit": {
+        "n": 46920,
+        "mean": 0.48827926556537854,
+        "median": 0.4751144022199959,
+        "fraction_below_0.05": 0.03851236146632566,
+        "fraction_above_0.95": 0.0513000852514919,
+        "ks_statistic": 0.08273550064038815,
+        "ks_p_value_descriptive_only": 7.644253794650274e-280,
+        "null_cdf": "uniform(0,1)",
+        "note": "Dependent overlapping windows invalidate the IID KS p-value; use the statistic as an effect size."
+      }
+    },
+    "local_mean_horizon_block_law": {
+      "equal_recording": {
+        "joint_nll": 116.99838792442294,
+        "marginal_crps": 0.37474521351244555,
+        "marginal_90": 0.9101875532821825,
+        "simultaneous_90_sidak": 0.4901960784313726,
+        "joint_90_ellipsoid": 0.6838235294117646,
+        "marginal_width_90": 2.3993955196089876,
+        "fair_energy_64": 5.4857583256508375,
+        "variogram_temporal": 0.16969219580986297,
+        "variogram_spatial": 0.12774740177202962,
+        "variogram_spatiotemporal": 0.12946891090581622
+      },
+      "per_recording": {
+        "2023-07-27-08": {
+          "joint_nll": 140.4934061381787,
+          "marginal_crps": 0.40885403755299105,
+          "marginal_90": 0.878772378516624,
+          "simultaneous_90_sidak": 0.20588235294117646,
+          "joint_90_ellipsoid": 0.4117647058823529,
+          "marginal_width_90": 2.3993955196089876,
+          "fair_energy_64": 5.791453288669017,
+          "variogram_temporal": 0.16495435745173034,
+          "variogram_spatial": 0.1401968411168899,
+          "variogram_spatiotemporal": 0.139901551915268
+        },
+        "2023-09-14-01": {
+          "joint_nll": 118.82819314482252,
+          "marginal_crps": 0.3924955526228544,
+          "marginal_90": 0.9029411764705884,
+          "simultaneous_90_sidak": 0.5441176470588235,
+          "joint_90_ellipsoid": 0.6323529411764706,
+          "marginal_width_90": 2.3993955196089876,
+          "fair_energy_64": 5.783664252294578,
+          "variogram_temporal": 0.1713648718400267,
+          "variogram_spatial": 0.13554236948054957,
+          "variogram_spatiotemporal": 0.13613488155670767
+        },
+        "2023-09-25-01": {
+          "joint_nll": 107.10951452173454,
+          "marginal_crps": 0.3444111647552783,
+          "marginal_90": 0.9281329923273658,
+          "simultaneous_90_sidak": 0.5882352941176471,
+          "joint_90_ellipsoid": 0.8382352941176471,
+          "marginal_width_90": 2.3993955196089876,
+          "fair_energy_64": 5.0282144580473185,
+          "variogram_temporal": 0.16893519606459376,
+          "variogram_spatial": 0.11129102646035377,
+          "variogram_spatiotemporal": 0.11272132390693937
+        },
+        "2023-10-05-01": {
+          "joint_nll": 93.1109079932304,
+          "marginal_crps": 0.31658660149324336,
+          "marginal_90": 0.948849104859335,
+          "simultaneous_90_sidak": 0.7794117647058824,
+          "joint_90_ellipsoid": 0.9117647058823529,
+          "marginal_width_90": 2.3993955196089876,
+          "fair_energy_64": 4.7134114614171905,
+          "variogram_temporal": 0.1796268419508926,
+          "variogram_spatial": 0.10708582955617217,
+          "variogram_spatiotemporal": 0.1041840756945971
+        },
+        "2024-05-28-02": {
+          "joint_nll": 113.88262308916956,
+          "marginal_crps": 0.38472364883872756,
+          "marginal_90": 0.9040920716112533,
+          "simultaneous_90_sidak": 0.45588235294117646,
+          "joint_90_ellipsoid": 0.7352941176470589,
+          "marginal_width_90": 2.3993955196089876,
+          "fair_energy_64": 5.794646671120292,
+          "variogram_temporal": 0.1774218894548251,
+          "variogram_spatial": 0.13270945600568174,
+          "variogram_spatiotemporal": 0.13758583366184624
+        },
+        "2024-05-28-10": {
+          "joint_nll": 128.565682659402,
+          "marginal_crps": 0.40140027581157856,
+          "marginal_90": 0.8983375959079284,
+          "simultaneous_90_sidak": 0.36764705882352944,
+          "joint_90_ellipsoid": 0.5735294117647058,
+          "marginal_width_90": 2.3993955196089876,
+          "fair_energy_64": 5.803159822356629,
+          "variogram_temporal": 0.15585001809710938,
+          "variogram_spatial": 0.13965888801253054,
+          "variogram_spatiotemporal": 0.14628579869953895
+        }
+      },
+      "pit": {
+        "n": 46920,
+        "mean": 0.48827926556537854,
+        "median": 0.4751144022199959,
+        "fraction_below_0.05": 0.03851236146632566,
+        "fraction_above_0.95": 0.0513000852514919,
+        "ks_statistic": 0.08273550064038815,
+        "ks_p_value_descriptive_only": 7.644253794650274e-280,
+        "null_cdf": "uniform(0,1)",
+        "note": "Dependent overlapping windows invalidate the IID KS p-value; use the statistic as an effect size."
+      }
+    }
+  },
+  "runtime": {
+    "wall_seconds": 13.736746300011873,
+    "process_cpu_seconds": 12.78125
+  }
+}

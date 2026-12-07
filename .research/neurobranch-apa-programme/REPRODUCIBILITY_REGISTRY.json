@@ -1,0 +1,104 @@
+{
+  "schema": "apa-reproducibility-1",
+  "branch": "research/adaptive-predictive-abstraction",
+  "archive_base": "e2927da",
+  "implementation_base": "2c7b9dd",
+  "cwd": "neurobranch-hsd",
+  "powershell_environment": {
+    "PYTHONPATH": "$PWD/src",
+    "OPENBLAS_NUM_THREADS": "1",
+    "OMP_NUM_THREADS": "1"
+  },
+  "command_variables": {
+    "<archive>": "../.research/neurobranch-apa-programme",
+    "<out>": "new scratch directory with output subdirectories created first where needed"
+  },
+  "test_command": "python -m pytest -q -p no:cacheprovider tests/test_apa_metrics.py tests/test_v13b_final_metrics.py tests/test_v13b_dataflow.py tests/test_metric_audit_reference.py tests/test_metric_integrity.py tests/test_v14_adapters.py tests/test_v15_adapters.py",
+  "independent_metric_check": "python scripts/apa_verify.py --archive <archive> --out <out>/apa_numeric_verification.json",
+  "historical_metric_verifier": "python scripts/verify_metric_integrity.py --out <out>/metric_integrity.json",
+  "plot_command": "python scripts/apa_plot_atlas.py --atlas <archive>/02-diagnostics/raw/ATLAS_RAW_RESULTS.json --out <out>/copper_atlas.png",
+  "phases": {
+    "archive_score_recovery": {
+      "protocol": "00-recovery/raw/copper_input_hashes.json",
+      "result": "CURRENT_PERFORMANCE_MATRIX.json",
+      "implementation_commit": "52033d5823d5addbbcd11fa0723ad37cebeaef7e",
+      "command": "python scripts/apa_recover.py --research-root ../.research --out <out>/CURRENT_PERFORMANCE_MATRIX.json"
+    },
+    "copper_point": {
+      "protocol": "EXPERIMENT_PROTOCOLS/APA_COPPER_01.md",
+      "result": "02-diagnostics/raw/copper_results.json",
+      "implementation_commit": "c7725d27fc58ebe50c816709302fd4d30c1f1137",
+      "command": "python scripts/apa_copper.py --parameters ../.research/neurobranch-v14/raw/fitted_models.npz --out <out>/02-diagnostics/raw"
+    },
+    "synthetic_gates": {
+      "protocol": "EXPERIMENT_PROTOCOLS/APA_SYNTHETIC_01.json",
+      "result": "03-synthetic/raw/synthetic_results.json",
+      "implementation_commit": "c7725d27fc58ebe50c816709302fd4d30c1f1137",
+      "command": "python scripts/apa_synthetic.py --protocol <archive>/EXPERIMENT_PROTOCOLS/APA_SYNTHETIC_01.json --out <out>/03-synthetic/raw"
+    },
+    "copper_factorial": {
+      "protocol": "EXPERIMENT_PROTOCOLS/APA_COPPER_LAWS_01.md",
+      "result": "04-probabilistic/raw/copper_laws.json",
+      "implementation_commit": "761a175448ef169d2485f4c3601d8e9653292e31",
+      "command": "python scripts/apa_copper_laws.py --point-array <archive>/02-diagnostics/raw/copper_predictions.npz --out <out>/04-probabilistic/raw"
+    },
+    "copper_factorial_refit": {
+      "protocol": "EXPERIMENT_PROTOCOLS/APA_COPPER_LAWS_02.md",
+      "result": "04-probabilistic/refit/copper_laws.json",
+      "implementation_commit": "8a7b333b301b4147b89bb86fd216c6a30c213b1b",
+      "command": "python scripts/apa_copper_laws.py --point-array <archive>/02-diagnostics/raw/copper_predictions.npz --out <out>/04-probabilistic/refit --fit-by-mean"
+    },
+    "strict_transfer": {
+      "protocol": "EXPERIMENT_PROTOCOLS/APA_COPPER_STRICT_01.md",
+      "result": "05-transfer/raw/strict_results.json",
+      "implementation_commit": "761a175448ef169d2485f4c3601d8e9653292e31",
+      "command": "python scripts/apa_strict_copper.py --registry <archive>/CURRENT_PERFORMANCE_MATRIX.json --out <out>/05-transfer/raw"
+    },
+    "synthetic_acquisition": {
+      "protocol": "EXPERIMENT_PROTOCOLS/APA_SYNTHETIC_ACQUISITION_01.json",
+      "result": "03-synthetic/acquisition/acquisition_results.json",
+      "implementation_commit": "4950318927dd9ac7f609fea448914df6c5566980",
+      "command": "python scripts/apa_acquisition.py --protocol <archive>/EXPERIMENT_PROTOCOLS/APA_SYNTHETIC_ACQUISITION_01.json --out <out>/03-synthetic/acquisition"
+    }
+  },
+  "synthetic_primary_platform": "Linux Kubernetes train-01-0-0; original pod arrays hash verified",
+  "array_artifacts": {
+    "02-diagnostics/raw/copper_predictions.npz": {
+      "path": ".research/neurobranch-apa-programme/02-diagnostics/raw/copper_predictions.npz",
+      "bytes": 34696214,
+      "sha256": "100a4aa8323df32fa7e7fe6f82e055c860b0de0fbe64b96e35ada5396cbc675b"
+    },
+    "03-synthetic/acquisition/acquisition_arrays.npz": {
+      "path": ".research/neurobranch-apa-programme/03-synthetic/acquisition/acquisition_arrays.npz",
+      "bytes": 14747308,
+      "sha256": "4729e2fcecbc97daef4ad0eb3e318d671770bb1d3df6b60c2854a7ef319d3aa4"
+    },
+    "03-synthetic/raw/synthetic_arrays.npz": {
+      "path": ".research/neurobranch-apa-programme/03-synthetic/raw/synthetic_arrays.npz",
+      "bytes": 72654012,
+      "sha256": "25e7ed5e1d840df1bc13a4de8b6d88f3b9e20c5b034bde765dc1edeaf16c7a06"
+    },
+    "04-probabilistic/raw/copper_laws.npz": {
+      "path": ".research/neurobranch-apa-programme/04-probabilistic/raw/copper_laws.npz",
+      "bytes": 1294100,
+      "sha256": "b795ed46e78c70363c8a95040df140aeee2660ad92a70808c4aa5ba884fd8b64"
+    },
+    "04-probabilistic/refit/copper_laws.npz": {
+      "path": ".research/neurobranch-apa-programme/04-probabilistic/refit/copper_laws.npz",
+      "bytes": 1870707,
+      "sha256": "22e79e8dc8fa6a9c774021ffd08e2e22c20c58d60381f68450bc448645ad6f86"
+    },
+    "05-transfer/raw/strict_predictions.npz": {
+      "path": ".research/neurobranch-apa-programme/05-transfer/raw/strict_predictions.npz",
+      "bytes": 8624426,
+      "sha256": "1ecfe21c37ae87bf2f939ff71f80d79469d4c39554fbeb925866c1853e6751ef"
+    }
+  },
+  "limits": "Local Git and same-agent numerical checks provide procedural evidence. Experimental scientific replication is pending.",
+  "verification_commit": "76d4d48c52b7c7ba81bbea319c552b6ffda6d3e9",
+  "phase_file_notes": {
+    "copper_point": "Original committed script writes atlas.json. The final implementation writes identical content at ATLAS_RAW_RESULTS.json.",
+    "copper_factorial": "Source commit records the version for the original shared covariance study. The later script defaults to that same fit.",
+    "synthetic_gates": "Original synthetic arrays were transferred from the pod and validated against its SHA-256."
+  }
+}

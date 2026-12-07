@@ -1,0 +1,7 @@
+# Statistical evidence and confirmation planning
+
+Copper windows are grouped by verified recording/animal and the primary MSE weights the six evaluation animals equally. Each contributes the same 68 origins. The atlas intervals resample paired animals and give sensitivity to deleting one recording. They are descriptive given small group count, reused observations and the many correlated comparisons. Forecast horizons, classes, and origin pairs are not independent experimental replicates. The literature matrix preserves uncertainty types and avoids comparing four-seed CIs with session SDs.
+
+For an independent two-sided paired mean-difference design with power 0.8 at alpha 0.05, a Normal approximation gives `n = ceil((1.96 + .842)^2 * (sigma/delta)^2)`, where both `sigma` and `delta` are in paired relative-risk units. A 2% mean target with paired SDs of 2%, 5% and 10% gives roughly 8, 50 and 197 animals. A 1-percentage-point half-width gives about 16, 97 and 385. These are planning scenarios, with small-n t quantiles, prospective variance estimation, clustering, multiplicity and losses to follow-up needed for the eventual protocol. The reused six-animal evidence does not establish a universal sample size.
+
+Freeze one primary point endpoint and one proper-score endpoint, with distinct advancement decisions. Prespecify the population claim's ordered testing family and method. The synthetic guarantee uses a separate calibration group and a known bounded estimand.

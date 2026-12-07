@@ -1,0 +1,13 @@
+# Research index
+
+| Location | Scope |
+|---|---|
+| [00-recovery](00-recovery/CURRENT_STATE_AND_HISTORY.md) | Historical evidence, exact coefficient reconstruction, final evaluator verification |
+| [Current performance matrix](CURRENT_PERFORMANCE_MATRIX.json) | Point rescoring and locators for frozen probabilistic records |
+| [01-literature](01-literature/DATASET_AND_PROTOCOL_ALIGNMENT.md) | External model rows, metric comparability, acquisition and novelty audit |
+| [02-diagnostics](02-diagnostics/NEURAL_PREDICTABILITY_ATLAS.md) | Local context, population control experiments, operating points and atlas |
+| [03-synthetic](03-synthetic/SYNTHETIC_FALSIFICATION_RESULTS.md) | Population mean and law identities, clipped risk bound, controlled outcomes |
+| [04-probabilistic](04-probabilistic/MEAN_VERSUS_UNCERTAINTY_RESULTS.md) | Matched Gaussian factorials and coverage diagnostics |
+| [05-transfer](05-transfer/INDEPENDENT_VALIDATION_READINESS.md) | Training-only transfer, eligibility and independent validation needs |
+| [06-synthesis](06-synthesis/ARCHITECTURE_SELECTION_DECISION.md) | Component decision, statistical interpretation and limitations |
+| [07-publication](07-publication/PUBLICATION_READINESS.md) | Draft papers, figure registry and unsent data-owner request |

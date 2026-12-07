@@ -1,0 +1,5 @@
+# Conditions for interpreting the bound
+
+Calibration recordings are independent of development and are IID from the target recording law. Candidate policies, clipping, information cost, family cardinality and tolerance are frozen before calibration. The population-bit acquisition policy uses a pre-origin regime in the synthetic tests. A policy that needs population data to choose whether to acquire it must count those features in its own acquisition cost.
+
+The biological study has five validation recordings, six prior-used evaluation animals, and selection coupled to previous programme evidence. Its learned gate has no certificate. Even if the synthetic bound were applied illustratively with five calibration recordings, its slack would exceed 5.4 cost-adjusted loss units at the specified scale and family size, above the largest possible improvement of 4. Larger independent groups or sharper assumptions and bounds would be required. The shift example empirically demonstrates failure of the IID transport condition.

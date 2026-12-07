@@ -1,0 +1,10 @@
+{"activity":"host audit","platform":"Windows 10 Pro","logical_cpus":12,"memory_gib":13.9,"workspace_free_gib_at_audit":7.7,"gpu_used":false}
+{"activity":"pod audit","pod":"train-01-0-0","platform":"Linux x86_64","cpu_request":16,"cpu_limit":32,"memory_request_gib":64,"memory_limit_gib":128,"gpu_configured":false,"scratch_free_gib_at_audit":235,"python":"3.13.16"}
+{"activity":"Copper point diagnostic","process_cpu_seconds":4.390625,"wall_seconds":4.612018399871886,"platform":"Windows"}
+{"activity":"synthetic primary","process_cpu_seconds":6.621705406,"wall_seconds":27.904389057774097,"platform":"train-01-0-0"}
+{"activity":"synthetic same-seed replay","process_cpu_seconds":4.53125,"platform":"Windows"}
+{"activity":"Copper joint factorial","process_cpu_seconds":9.40625,"wall_seconds":10.124164700042456,"platform":"Windows"}
+{"activity":"Copper mean-specific covariance refit","process_cpu_seconds":12.78125,"wall_seconds":13.736746300011873,"platform":"Windows"}
+{"activity":"Copper strict transfer","process_cpu_seconds":1.28125,"wall_seconds":1.3976114001125097,"platform":"Windows"}
+{"activity":"synthetic acquisition, missingness and cost","process_cpu_seconds":1.34375,"wall_seconds":1.4537806999869645,"platform":"Windows"}
+{"activity":"administrative budget summary","timed_experiment_process_cpu_seconds":40.356080406,"initial_ceiling_cpu_hours":4,"cumulative_ceiling_cpu_hours":12,"measurement_note":"Sum covers timed runs and local replay; small integrity checks and literature/transfer wall time are excluded."}

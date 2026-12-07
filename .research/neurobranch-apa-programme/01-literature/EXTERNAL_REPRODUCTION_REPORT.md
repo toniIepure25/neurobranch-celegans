@@ -1,0 +1,11 @@
+# External benchmark execution and dependencies
+
+| Benchmark | Execution status | Minimum next acquisition |
+|---|---|---|
+| A, POCO original | Blocked for official results. The historical review inspected pinned MIT source and configs. Current source check verified Table 2. | Acquire the exact Atanas 40-session allowlist, source data licence/version and checkpoint with checksum or approved CUDA training budget. Validate one official input/target slice and a persistence/MLP/NLinear run before attempting a full four-seed replication. |
+| B, CAPT/CalM Copper | Blocked for published-protocol head-to-head. Existing Copper deposit is 320.03 MB and available locally. | Obtain exact per-session trial indices, processing/aggregation code, official checkpoint source, licence, size and hashes. Use a single authorized session to check raw array, split reset, normalization, target trim, embedding adaptation and metric trace before scaling to 27. |
+| C, strict transfer | Training-only, animal-disjoint exploratory run completed. Independent confirmation is pending a separately verified untouched animal cohort. | Confirm identities, prior exposure, class coverage and raw signal semantics before any confirmatory data access. |
+
+CAPT v3 reports an eight-A100 40 GB node and 200 epochs, while the available pod requests 16 CPUs / 64 GiB and limits 32 CPUs / 128 GiB with no GPU configured. CalM's repository describes training and checkpoint outputs. Public exact Copper checkpoints, their sizes and target-session manifests remain unverified. POCO's original repository is MIT. Its paper reports A100/H100 usage and narrative compute estimates for other datasets. Worm-specific reproduction cost remains unverified. No external model code or checkpoint was executed. [POCO source](https://github.com/yuvenduan/POCO) · [CAPT v3 Appendix F](https://arxiv.org/html/2607.23258v3#A6) · [CalM source](https://github.com/TSuXinH/CalM)
+
+The locally implemented ridge and small MLP are independent reduced adapters. The preserved historical diagnosis is in the [V14 Track A report](../../neurobranch-v14/OFFICIAL_REPRODUCTION_RESULTS.md). Source and data budgets are owner decisions once model/checkpoint assumptions are resolved.

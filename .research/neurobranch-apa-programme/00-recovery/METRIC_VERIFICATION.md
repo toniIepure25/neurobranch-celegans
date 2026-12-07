@@ -1,0 +1,9 @@
+# Metric verification
+
+The 71-test focused run exercised V13-B definitions and dataflow, independent V13-A reference calculations, covariance/variance integrity, V14 and V15 adapters and the new hierarchical Pearson edge cases. The shipped integrity verifier reran and passed. It writes [metric_integrity.json](raw/metric_integrity.json). The APA [numerical verification](raw/apa_numeric_verification.json) records formula comparisons and exact local fallback tests.
+
+`apa-point-1` adds pooled mean-centered R² and a descriptive average of correlations over the H frames of each origin and class. Spearman uses average ranks for ties. Constant or one-frame traces yield undefined correlation, with denominators recorded explicitly. Persistence has undefined within-origin correlation because its prediction is constant over the horizon. Per-horizon R², MSE and related scalars remain defined when targets support them.
+
+The independently implemented `trial_hierarchical_pearson` follows CAPT Appendix A's published nesting. It correlates over future frames per neuron and trial, then averages neurons, trials within a session, and sessions. Tests check unequal trial lengths, masking, constants and equal session weights against SciPy. It omits undefined correlations at every level and counts exclusions. CAPT's implementation policy for undefined values and masking remains unverified. The Copper archive's descriptive Pearson is specific to its own origins and target data.
+
+The programme recovered archived probabilistic panels with exact evidence locations. Legacy H5 laws require version-specific means, covariance representations and sample definitions. H20 full joint laws and original autonomous draws remain incomplete. Lagged covariance and spectral fidelity of an autonomous forecast remain pending because the current forecasting protocol supplies conditional windows and no validated autonomous trajectory series.

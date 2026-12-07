@@ -1,0 +1,848 @@
+{
+  "schema": "apa-synthetic-1",
+  "risk_settings": {
+    "clip_squared_error": 4.0,
+    "alpha": 0.05,
+    "tolerance": 0.0,
+    "population_cost": 0.015
+  },
+  "systems": {
+    "S0_independent": {
+      "population_joint_nll": 6.579485087570222,
+      "local_mixture_joint_nll": 6.579485087570222,
+      "joint_nll_gain": 0.0,
+      "marginal_nll_gain_per_coordinate": 7.055784450628322e-18,
+      "exact_bayes_mean_value_per_horizon": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gate_selected": "local",
+      "calibration_upper_bounds": {
+        "always": 0.7753213175619472,
+        "high_state": 0.7673440486276399,
+        "low_state": 0.7681134215606792,
+        "half_mixture": 0.7751936230821203,
+        "learned": 0.7601361526263719
+      },
+      "calibration_slack": 0.7601361526263719,
+      "scores": {
+        "local": {
+          "mse": 0.3033071326158215,
+          "rmse": 0.5507332681215303,
+          "mae": 0.43911929626576507,
+          "relative_mse": 0.4728882039506258,
+          "prediction_score": 0.5271117960493742,
+          "clipped_mse_plus_cost": 0.30313516403839125,
+          "population_fraction": 0.0
+        },
+        "always": {
+          "mse": 0.3034649459346986,
+          "rmse": 0.5508765251258203,
+          "mae": 0.43921875414888617,
+          "relative_mse": 0.47313425176453533,
+          "prediction_score": 0.5268657482354646,
+          "clipped_mse_plus_cost": 0.31829071288167343,
+          "population_fraction": 1.0
+        },
+        "high_state": {
+          "mse": 0.3033876064094129,
+          "rmse": 0.5508063238647618,
+          "mae": 0.43915480341248336,
+          "relative_mse": 0.47301367118704835,
+          "prediction_score": 0.5269863288129517,
+          "clipped_mse_plus_cost": 0.31063295862753226,
+          "population_fraction": 0.4945068359375
+        },
+        "low_state": {
+          "mse": 0.30338447214110714,
+          "rmse": 0.5508034786937235,
+          "mae": 0.43918324700216793,
+          "relative_mse": 0.4730087845281128,
+          "prediction_score": 0.5269912154718872,
+          "clipped_mse_plus_cost": 0.3107929182925324,
+          "population_fraction": 0.5054931640625
+        },
+        "half_mixture": {
+          "mse": 0.3033505605490175,
+          "rmse": 0.5507726940844268,
+          "mae": 0.43914453618979005,
+          "relative_mse": 0.47295591273529314,
+          "prediction_score": 0.5270440872647069,
+          "clipped_mse_plus_cost": 0.3181778778333273,
+          "population_fraction": 1.0
+        },
+        "random": {
+          "mse": 0.3033958920050635,
+          "rmse": 0.5508138451464919,
+          "mae": 0.43919478633706877,
+          "relative_mse": 0.4730265893153234,
+          "prediction_score": 0.5269734106846766,
+          "clipped_mse_plus_cost": 0.3108098928640388,
+          "population_fraction": 0.505859375
+        },
+        "learned": {
+          "mse": 0.3033071326158215,
+          "rmse": 0.5507332681215303,
+          "mae": 0.43911929626576507,
+          "relative_mse": 0.4728882039506258,
+          "prediction_score": 0.5271117960493742,
+          "clipped_mse_plus_cost": 0.30313516403839125,
+          "population_fraction": 0.0
+        },
+        "certified": {
+          "mse": 0.3033071326158215,
+          "rmse": 0.5507332681215303,
+          "mae": 0.43911929626576507,
+          "relative_mse": 0.4728882039506258,
+          "prediction_score": 0.5271117960493742,
+          "clipped_mse_plus_cost": 0.30313516403839125,
+          "population_fraction": 0.0
+        }
+      },
+      "scoring_contract": {
+        "model_id": "synthetic gate",
+        "dataset_id": "S0_independent",
+        "recording_id": "synthetic recordings",
+        "statistical_unit": "recording",
+        "prediction_mode": "conditional",
+        "information_contract": "last local observation and regime; optional contemporaneous population bit",
+        "forecast_origin": 1,
+        "context_length": 1,
+        "horizon": 4,
+        "target_population": "two synthetic channels",
+        "predictive_law": "deterministic",
+        "units": "synthetic units",
+        "axis_semantics": "time-major",
+        "missing_data_mask": "none",
+        "score_estimator": "fair",
+        "aggregation": "equal recording/pooled complete windows",
+        "seed": 8602,
+        "metric_version": "v14-eval-1"
+      },
+      "hindsight_mse": 0.3015461447837445,
+      "population_bayes_mse": 0.3025000000000001,
+      "local_bayes_mse": 0.3025000000000001,
+      "certified_evaluation_excess_risk": 0.0
+    },
+    "S1_static": {
+      "population_joint_nll": 6.579485087570222,
+      "local_mixture_joint_nll": 7.272632268130168,
+      "joint_nll_gain": 0.6931471805599454,
+      "marginal_nll_gain_per_coordinate": 0.6931097377166282,
+      "exact_bayes_mean_value_per_horizon": [
+        5.759999999998862,
+        5.759999999998862,
+        5.759999999998862,
+        5.759999999998862
+      ],
+      "gate_selected": "always",
+      "calibration_upper_bounds": {
+        "always": -2.6706519033762683,
+        "high_state": -0.8659983786617229,
+        "low_state": -1.044517372088174,
+        "half_mixture": -1.3024410527638717,
+        "learned": -2.6706519033762683
+      },
+      "calibration_slack": 0.7601361526263719,
+      "scores": {
+        "local": {
+          "mse": 6.071883514429619,
+          "rmse": 2.4641192167648094,
+          "mae": 2.4017894899560686,
+          "relative_mse": 0.9480957495774445,
+          "prediction_score": 0.05190425042255553,
+          "clipped_mse_plus_cost": 3.7407133229017235,
+          "population_fraction": 0.0
+        },
+        "always": {
+          "mse": 0.3034649459346986,
+          "rmse": 0.5508765251258203,
+          "mae": 0.43921875414888617,
+          "relative_mse": 0.04738460886192808,
+          "prediction_score": 0.9526153911380719,
+          "clipped_mse_plus_cost": 0.31829071288167343,
+          "population_fraction": 1.0
+        },
+        "high_state": {
+          "mse": 3.2157135905164367,
+          "rmse": 1.7932410854417866,
+          "mae": 1.4309119384361866,
+          "relative_mse": 0.5021183920576999,
+          "prediction_score": 0.4978816079423001,
+          "clipped_mse_plus_cost": 2.0487839301436805,
+          "population_fraction": 0.4945068359375
+        },
+        "low_state": {
+          "mse": 3.159634869847881,
+          "rmse": 1.7775361796171354,
+          "mae": 1.410096305668768,
+          "relative_mse": 0.4933619663816726,
+          "prediction_score": 0.5066380336183274,
+          "clipped_mse_plus_cost": 2.010220105639716,
+          "population_fraction": 0.5054931640625
+        },
+        "half_mixture": {
+          "mse": 1.7448136110178134,
+          "rmse": 1.3209139302081017,
+          "mae": 1.2064311607680875,
+          "relative_mse": 0.2724443518192655,
+          "prediction_score": 0.7275556481807345,
+          "clipped_mse_plus_cost": 1.6800832030966368,
+          "population_fraction": 1.0
+        },
+        "random": {
+          "mse": 3.1524762283585654,
+          "rmse": 1.7755213961984704,
+          "mae": 1.4086012394108605,
+          "relative_mse": 0.4922441785399528,
+          "prediction_score": 0.5077558214600473,
+          "clipped_mse_plus_cost": 2.010032616661605,
+          "population_fraction": 0.505859375
+        },
+        "learned": {
+          "mse": 0.3034649459346986,
+          "rmse": 0.5508765251258203,
+          "mae": 0.43921875414888617,
+          "relative_mse": 0.04738460886192808,
+          "prediction_score": 0.9526153911380719,
+          "clipped_mse_plus_cost": 0.31829071288167343,
+          "population_fraction": 1.0
+        },
+        "certified": {
+          "mse": 0.3034649459346986,
+          "rmse": 0.5508765251258203,
+          "mae": 0.43921875414888617,
+          "relative_mse": 0.04738460886192808,
+          "prediction_score": 0.9526153911380719,
+          "clipped_mse_plus_cost": 0.31829071288167343,
+          "population_fraction": 1.0
+        }
+      },
+      "scoring_contract": {
+        "model_id": "synthetic gate",
+        "dataset_id": "S1_static",
+        "recording_id": "synthetic recordings",
+        "statistical_unit": "recording",
+        "prediction_mode": "conditional",
+        "information_contract": "last local observation and regime; optional contemporaneous population bit",
+        "forecast_origin": 1,
+        "context_length": 1,
+        "horizon": 4,
+        "target_population": "two synthetic channels",
+        "predictive_law": "deterministic",
+        "units": "synthetic units",
+        "axis_semantics": "time-major",
+        "missing_data_mask": "none",
+        "score_estimator": "fair",
+        "aggregation": "equal recording/pooled complete windows",
+        "seed": 8602,
+        "metric_version": "v14-eval-1"
+      },
+      "hindsight_mse": 0.3034649459346986,
+      "population_bayes_mse": 0.3025000000000001,
+      "local_bayes_mse": 6.0625,
+      "certified_evaluation_excess_risk": -3.42242261002005
+    },
+    "S3_regime": {
+      "population_joint_nll": 6.579485087570222,
+      "local_mixture_joint_nll": 6.92225110666792,
+      "joint_nll_gain": 0.34276601909769766,
+      "marginal_nll_gain_per_coordinate": 0.3427445324707217,
+      "exact_bayes_mean_value_per_horizon": [
+        2.8483593750000553,
+        2.8483593750000553,
+        2.8483593750000553,
+        2.8483593750000553
+      ],
+      "gate_selected": "high_state",
+      "calibration_upper_bounds": {
+        "always": -0.8580211097274157,
+        "high_state": -0.8659983786617229,
+        "low_state": 0.7681134215606792,
+        "half_mixture": -0.21353385360928334,
+        "learned": -0.8659983786617229
+      },
+      "calibration_slack": 0.7601361526263719,
+      "scores": {
+        "local": {
+          "mse": 3.159557530322595,
+          "rmse": 1.7775144247860817,
+          "mae": 1.4100323549323652,
+          "relative_mse": 0.9018164148856705,
+          "prediction_score": 0.09818358511432945,
+          "clipped_mse_plus_cost": 2.002562351385575,
+          "population_fraction": 0.0
+        },
+        "always": {
+          "mse": 0.3034649459346986,
+          "rmse": 0.5508765251258203,
+          "mae": 0.43921875414888617,
+          "relative_mse": 0.0866164540318915,
+          "prediction_score": 0.9133835459681086,
+          "clipped_mse_plus_cost": 0.31829071288167343,
+          "population_fraction": 1.0
+        },
+        "high_state": {
+          "mse": 0.3033876064094129,
+          "rmse": 0.5508063238647618,
+          "mae": 0.43915480341248336,
+          "relative_mse": 0.08659437940506395,
+          "prediction_score": 0.913405620594936,
+          "clipped_mse_plus_cost": 0.31063295862753226,
+          "population_fraction": 0.4945068359375
+        },
+        "low_state": {
+          "mse": 3.159634869847881,
+          "rmse": 1.7775361796171354,
+          "mae": 1.4100963056687679,
+          "relative_mse": 0.9018384895124981,
+          "prediction_score": 0.09816151048750188,
+          "clipped_mse_plus_cost": 2.010220105639716,
+          "population_fraction": 0.5054931640625
+        },
+        "half_mixture": {
+          "mse": 1.0158713634118435,
+          "rmse": 1.0079044416073597,
+          "mae": 0.8181019235529918,
+          "relative_mse": 0.28995498962905375,
+          "prediction_score": 0.7100450103709463,
+          "clipped_mse_plus_cost": 0.9909227861501786,
+          "population_fraction": 1.0
+        },
+        "random": {
+          "mse": 1.726608143396678,
+          "rmse": 1.314004620766867,
+          "mae": 0.923040962678134,
+          "relative_mse": 0.49281696909991557,
+          "prediction_score": 0.5071830309000844,
+          "clipped_mse_plus_cost": 1.1581931987780987,
+          "population_fraction": 0.505859375
+        },
+        "learned": {
+          "mse": 0.3033876064094129,
+          "rmse": 0.5508063238647618,
+          "mae": 0.43915480341248336,
+          "relative_mse": 0.08659437940506395,
+          "prediction_score": 0.913405620594936,
+          "clipped_mse_plus_cost": 0.31063295862753226,
+          "population_fraction": 0.4945068359375
+        },
+        "certified": {
+          "mse": 0.3033876064094129,
+          "rmse": 0.5508063238647618,
+          "mae": 0.43915480341248336,
+          "relative_mse": 0.08659437940506395,
+          "prediction_score": 0.913405620594936,
+          "clipped_mse_plus_cost": 0.31063295862753226,
+          "population_fraction": 0.4945068359375
+        }
+      },
+      "scoring_contract": {
+        "model_id": "synthetic gate",
+        "dataset_id": "S3_regime",
+        "recording_id": "synthetic recordings",
+        "statistical_unit": "recording",
+        "prediction_mode": "conditional",
+        "information_contract": "last local observation and regime; optional contemporaneous population bit",
+        "forecast_origin": 1,
+        "context_length": 1,
+        "horizon": 4,
+        "target_population": "two synthetic channels",
+        "predictive_law": "deterministic",
+        "units": "synthetic units",
+        "axis_semantics": "time-major",
+        "missing_data_mask": "none",
+        "score_estimator": "fair",
+        "aggregation": "equal recording/pooled complete windows",
+        "seed": 8602,
+        "metric_version": "v14-eval-1"
+      },
+      "hindsight_mse": 0.30261097285001026,
+      "population_bayes_mse": 0.3025000000000001,
+      "local_bayes_mse": 3.1508593750000005,
+      "certified_evaluation_excess_risk": -1.6919293927580428
+    },
+    "S4_horizon": {
+      "population_joint_nll": 6.579485087570222,
+      "local_mixture_joint_nll": 7.272632268130167,
+      "joint_nll_gain": 0.6931471805599454,
+      "marginal_nll_gain_per_coordinate": 0.34654113843536116,
+      "exact_bayes_mean_value_per_horizon": [
+        0.0,
+        0.0,
+        5.759999999998862,
+        5.759999999998862
+      ],
+      "gate_selected": "always",
+      "calibration_upper_bounds": {
+        "always": -0.9460248852561459,
+        "high_state": -0.05061894808261358,
+        "low_state": -0.13526978454716043,
+        "half_mixture": -0.26157183158680275,
+        "learned": -0.9460248852561459
+      },
+      "calibration_slack": 0.7601361526263719,
+      "scores": {
+        "local": {
+          "mse": 3.1881532048651238,
+          "rmse": 1.78554003171733,
+          "mae": 1.4209003770321733,
+          "relative_mse": 0.9050497150049502,
+          "prediction_score": 0.09495028499504976,
+          "clipped_mse_plus_cost": 2.022786524976455,
+          "population_fraction": 0.0
+        },
+        "always": {
+          "mse": 0.3034649459346986,
+          "rmse": 0.5508765251258203,
+          "mae": 0.4392187541488861,
+          "relative_mse": 0.08614732266099202,
+          "prediction_score": 0.913852677339008,
+          "clipped_mse_plus_cost": 0.31829071288167343,
+          "population_fraction": 1.0
+        },
+        "high_state": {
+          "mse": 1.7623273597622466,
+          "rmse": 1.3275267830677642,
+          "mae": 0.9358099379511855,
+          "relative_mse": 0.500287712731084,
+          "prediction_score": 0.49971228726891603,
+          "clipped_mse_plus_cost": 1.1806132629441015,
+          "population_fraction": 0.4945068359375
+        },
+        "low_state": {
+          "mse": 1.7292907910375759,
+          "rmse": 1.3150250153657062,
+          "mae": 0.9243091932298738,
+          "relative_mse": 0.49090932493485834,
+          "prediction_score": 0.5090906750651416,
+          "clipped_mse_plus_cost": 1.1604639749140273,
+          "population_fraction": 0.5054931640625
+        },
+        "half_mixture": {
+          "mse": 1.0255553966126283,
+          "rmse": 1.0126970902558319,
+          "mae": 0.8236992589411738,
+          "relative_mse": 0.29113363122250424,
+          "prediction_score": 0.7088663687774958,
+          "clipped_mse_plus_cost": 1.000775910918452,
+          "population_fraction": 1.0
+        },
+        "random": {
+          "mse": 1.7277290006267774,
+          "rmse": 1.3144310558666732,
+          "mae": 0.9240859771276803,
+          "relative_mse": 0.49046596544886073,
+          "prediction_score": 0.5095340345511392,
+          "clipped_mse_plus_cost": 1.1607347269723638,
+          "population_fraction": 0.505859375
+        },
+        "learned": {
+          "mse": 0.3034649459346986,
+          "rmse": 0.5508765251258203,
+          "mae": 0.4392187541488861,
+          "relative_mse": 0.08614732266099202,
+          "prediction_score": 0.913852677339008,
+          "clipped_mse_plus_cost": 0.31829071288167343,
+          "population_fraction": 1.0
+        },
+        "certified": {
+          "mse": 0.3034649459346986,
+          "rmse": 0.5508765251258203,
+          "mae": 0.4392187541488861,
+          "relative_mse": 0.08614732266099202,
+          "prediction_score": 0.913852677339008,
+          "clipped_mse_plus_cost": 0.31829071288167343,
+          "population_fraction": 1.0
+        }
+      },
+      "scoring_contract": {
+        "model_id": "synthetic gate",
+        "dataset_id": "S4_horizon",
+        "recording_id": "synthetic recordings",
+        "statistical_unit": "recording",
+        "prediction_mode": "conditional",
+        "information_contract": "last local observation and regime; optional contemporaneous population bit",
+        "forecast_origin": 1,
+        "context_length": 1,
+        "horizon": 4,
+        "target_population": "two synthetic channels",
+        "predictive_law": "deterministic",
+        "units": "synthetic units",
+        "axis_semantics": "time-major",
+        "missing_data_mask": "none",
+        "score_estimator": "fair",
+        "aggregation": "equal recording/pooled complete windows",
+        "seed": 8602,
+        "metric_version": "v14-eval-1"
+      },
+      "hindsight_mse": 0.3034649459346986,
+      "population_bayes_mse": 0.3025000000000001,
+      "local_bayes_mse": 3.1825,
+      "certified_evaluation_excess_risk": -1.7044958120947817
+    },
+    "S5_variance": {
+      "population_joint_nll": 9.305469911277644,
+      "local_mixture_joint_nll": 9.99182879606427,
+      "joint_nll_gain": 0.6863588847866284,
+      "marginal_nll_gain_per_coordinate": 0.2945044323783074,
+      "exact_bayes_mean_value_per_horizon": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gate_selected": "local",
+      "calibration_upper_bounds": {
+        "always": 0.7756046407565457,
+        "high_state": 0.7674505684185307,
+        "low_state": 0.768290224964387,
+        "half_mixture": 0.7752746123412012,
+        "learned": 0.7601361526263719
+      },
+      "calibration_slack": 0.7601361526263719,
+      "scores": {
+        "local": {
+          "mse": 1.5144864799790745,
+          "rmse": 1.2306447415802313,
+          "mae": 0.8196807834586426,
+          "relative_mse": 0.8191047209755727,
+          "prediction_score": 0.18089527902442726,
+          "clipped_mse_plus_cost": 0.9618545519001964,
+          "population_fraction": 0.0
+        },
+        "always": {
+          "mse": 1.5152850879986337,
+          "rmse": 1.23096916614456,
+          "mae": 0.8201128968224504,
+          "relative_mse": 0.8195366453325593,
+          "prediction_score": 0.18046335466744068,
+          "clipped_mse_plus_cost": 0.9773539904471578,
+          "population_fraction": 1.0
+        },
+        "high_state": {
+          "mse": 1.5148863173150895,
+          "rmse": 1.2308071812087746,
+          "mae": 0.8198436281396974,
+          "relative_mse": 0.8193209716016969,
+          "prediction_score": 0.18067902839830308,
+          "clipped_mse_plus_cost": 0.9695194849888901,
+          "population_fraction": 0.4945068359375
+        },
+        "low_state": {
+          "mse": 1.5148852506626187,
+          "rmse": 1.2308067478944933,
+          "mae": 0.8199500521413957,
+          "relative_mse": 0.819320394706435,
+          "prediction_score": 0.18067960529356497,
+          "clipped_mse_plus_cost": 0.9696890573584642,
+          "population_fraction": 0.5054931640625
+        },
+        "half_mixture": {
+          "mse": 1.5147312540493554,
+          "rmse": 1.2307441870873717,
+          "mae": 0.819795655518535,
+          "relative_mse": 0.8192371061762265,
+          "prediction_score": 0.18076289382377353,
+          "clipped_mse_plus_cost": 0.9770036997141227,
+          "population_fraction": 1.0
+        },
+        "random": {
+          "mse": 1.5149677039328537,
+          "rmse": 1.230840243058722,
+          "mae": 0.8199607564289341,
+          "relative_mse": 0.8193649892695443,
+          "prediction_score": 0.18063501073045574,
+          "clipped_mse_plus_cost": 0.9697319610291573,
+          "population_fraction": 0.505859375
+        },
+        "learned": {
+          "mse": 1.5144864799790745,
+          "rmse": 1.2306447415802313,
+          "mae": 0.8196807834586426,
+          "relative_mse": 0.8191047209755727,
+          "prediction_score": 0.18089527902442726,
+          "clipped_mse_plus_cost": 0.9618545519001964,
+          "population_fraction": 0.0
+        },
+        "certified": {
+          "mse": 1.5144864799790745,
+          "rmse": 1.2306447415802313,
+          "mae": 0.8196807834586426,
+          "relative_mse": 0.8191047209755727,
+          "prediction_score": 0.18089527902442726,
+          "clipped_mse_plus_cost": 0.9618545519001964,
+          "population_fraction": 0.0
+        }
+      },
+      "scoring_contract": {
+        "model_id": "synthetic gate",
+        "dataset_id": "S5_variance",
+        "recording_id": "synthetic recordings",
+        "statistical_unit": "recording",
+        "prediction_mode": "conditional",
+        "information_contract": "last local observation and regime; optional contemporaneous population bit",
+        "forecast_origin": 1,
+        "context_length": 1,
+        "horizon": 4,
+        "target_population": "two synthetic channels",
+        "predictive_law": "deterministic",
+        "units": "synthetic units",
+        "axis_semantics": "time-major",
+        "missing_data_mask": "none",
+        "score_estimator": "fair",
+        "aggregation": "equal recording/pooled complete windows",
+        "seed": 8602,
+        "metric_version": "v14-eval-1"
+      },
+      "hindsight_mse": 1.5076231026040456,
+      "population_bayes_mse": 1.5106417846679687,
+      "local_bayes_mse": 1.5106417846679687,
+      "certified_evaluation_excess_risk": 0.0
+    },
+    "S6_covariance": {
+      "population_joint_nll": 4.015616395978926,
+      "local_mixture_joint_nll": 4.66852705173882,
+      "joint_nll_gain": 0.6529106557598943,
+      "marginal_nll_gain_per_coordinate": 6.977857419480926e-18,
+      "exact_bayes_mean_value_per_horizon": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gate_selected": "local",
+      "calibration_upper_bounds": {
+        "always": 0.7753753947618157,
+        "high_state": 0.7673997958314964,
+        "low_state": 0.7681117515566912,
+        "half_mixture": 0.7752136445820859,
+        "learned": 0.7601361526263719
+      },
+      "calibration_slack": 0.7601361526263719,
+      "scores": {
+        "local": {
+          "mse": 0.3032216215181087,
+          "rmse": 0.5506556287899986,
+          "mae": 0.43945033303589537,
+          "relative_mse": 0.4726261297173501,
+          "prediction_score": 0.5273738702826499,
+          "clipped_mse_plus_cost": 0.30306489642520495,
+          "population_fraction": 0.0
+        },
+        "always": {
+          "mse": 0.3034348511679352,
+          "rmse": 0.5508492091016699,
+          "mae": 0.43958640800728965,
+          "relative_mse": 0.47295848696692194,
+          "prediction_score": 0.5270415130330781,
+          "clipped_mse_plus_cost": 0.31827839895047727,
+          "population_fraction": 1.0
+        },
+        "high_state": {
+          "mse": 0.30336508378804783,
+          "rmse": 0.5507858783484266,
+          "mae": 0.43952987084448913,
+          "relative_mse": 0.4728497417970636,
+          "prediction_score": 0.5271502582029364,
+          "clipped_mse_plus_cost": 0.3106266648938419,
+          "population_fraction": 0.4945068359375
+        },
+        "low_state": {
+          "mse": 0.3032913888979961,
+          "rmse": 0.5507189745214851,
+          "mae": 0.43950687019869594,
+          "relative_mse": 0.4727348748872084,
+          "prediction_score": 0.5272651251127916,
+          "clipped_mse_plus_cost": 0.3107166304818403,
+          "population_fraction": 0.5054931640625
+        },
+        "half_mixture": {
+          "mse": 0.30328535343400886,
+          "rmse": 0.5507134948718879,
+          "mae": 0.4394880971849998,
+          "relative_mse": 0.4727254675172093,
+          "prediction_score": 0.5272745324827908,
+          "clipped_mse_plus_cost": 0.31812897970893605,
+          "population_fraction": 1.0
+        },
+        "random": {
+          "mse": 0.3033295205249057,
+          "rmse": 0.5507535932927771,
+          "mae": 0.43952668192552513,
+          "relative_mse": 0.47279430997351873,
+          "prediction_score": 0.5272056900264812,
+          "clipped_mse_plus_cost": 0.3107611996487243,
+          "population_fraction": 0.505859375
+        },
+        "learned": {
+          "mse": 0.3032216215181087,
+          "rmse": 0.5506556287899986,
+          "mae": 0.43945033303589537,
+          "relative_mse": 0.4726261297173501,
+          "prediction_score": 0.5273738702826499,
+          "clipped_mse_plus_cost": 0.30306489642520495,
+          "population_fraction": 0.0
+        },
+        "certified": {
+          "mse": 0.3032216215181087,
+          "rmse": 0.5506556287899986,
+          "mae": 0.43945033303589537,
+          "relative_mse": 0.4726261297173501,
+          "prediction_score": 0.5273738702826499,
+          "clipped_mse_plus_cost": 0.30306489642520495,
+          "population_fraction": 0.0
+        }
+      },
+      "scoring_contract": {
+        "model_id": "synthetic gate",
+        "dataset_id": "S6_covariance",
+        "recording_id": "synthetic recordings",
+        "statistical_unit": "recording",
+        "prediction_mode": "conditional",
+        "information_contract": "last local observation and regime; optional contemporaneous population bit",
+        "forecast_origin": 1,
+        "context_length": 1,
+        "horizon": 4,
+        "target_population": "two synthetic channels",
+        "predictive_law": "deterministic",
+        "units": "synthetic units",
+        "axis_semantics": "time-major",
+        "missing_data_mask": "none",
+        "score_estimator": "fair",
+        "aggregation": "equal recording/pooled complete windows",
+        "seed": 8602,
+        "metric_version": "v14-eval-1"
+      },
+      "hindsight_mse": 0.3013413010986078,
+      "population_bayes_mse": 0.3025000000000001,
+      "local_bayes_mse": 0.3025000000000001,
+      "certified_evaluation_excess_risk": 0.0
+    },
+    "S13_shift": {
+      "population_joint_nll": 6.579485087570222,
+      "local_mixture_joint_nll": 6.92225110666792,
+      "joint_nll_gain": 0.34276601909769766,
+      "marginal_nll_gain_per_coordinate": 0.34276523903859557,
+      "exact_bayes_mean_value_per_horizon": [
+        2.8483593750000553,
+        2.8483593750000553,
+        2.8483593750000553,
+        2.8483593750000553
+      ],
+      "gate_selected": "high_state",
+      "calibration_upper_bounds": {
+        "always": -0.8580211097274157,
+        "high_state": -0.8659983786617229,
+        "low_state": 0.7681134215606792,
+        "half_mixture": -0.21353385360928334,
+        "learned": -0.8659983786617229
+      },
+      "calibration_slack": 0.7601361526263719,
+      "scores": {
+        "local": {
+          "mse": 3.143775484909047,
+          "rmse": 1.7730695093281164,
+          "mae": 1.406742805187322,
+          "relative_mse": 0.9044347618895342,
+          "prediction_score": 0.0955652381104658,
+          "clipped_mse_plus_cost": 2.000983226612349,
+          "population_fraction": 0.0
+        },
+        "always": {
+          "mse": 11.709236818445639,
+          "rmse": 3.4218762131973213,
+          "mae": 2.596551955707526,
+          "relative_mse": 3.3686377620269017,
+          "prediction_score": -2.3686377620269017,
+          "clipped_mse_plus_cost": 2.1458415485153326,
+          "population_fraction": 1.0
+        },
+        "high_state": {
+          "mse": 11.709159478920352,
+          "rmse": 3.421864912430114,
+          "mae": 2.5964880049711225,
+          "relative_mse": 3.368615512169851,
+          "prediction_score": -2.368615512169851,
+          "clipped_mse_plus_cost": 2.1381837942611917,
+          "population_fraction": 0.4945068359375
+        },
+        "low_state": {
+          "mse": 3.143852824434333,
+          "rmse": 1.773091318695778,
+          "mae": 1.4068067559237247,
+          "relative_mse": 0.9044570117465843,
+          "prediction_score": 0.09554298825341567,
+          "clipped_mse_plus_cost": 2.0086409808664905,
+          "population_fraction": 0.5054931640625
+        },
+        "half_mixture": {
+          "mse": 6.710866276960539,
+          "rmse": 2.590533975256943,
+          "mae": 2.001637703538899,
+          "relative_mse": 1.9306533728030866,
+          "prediction_score": -0.9306533728030866,
+          "clipped_mse_plus_cost": 2.145319470184436,
+          "population_fraction": 1.0
+        },
+        "random": {
+          "mse": 7.434290539697944,
+          "rmse": 2.726589543678686,
+          "mae": 2.0029881991080067,
+          "relative_mse": 2.138775757481885,
+          "prediction_score": -1.138775757481885,
+          "clipped_mse_plus_cost": 2.073868498647643,
+          "population_fraction": 0.505859375
+        },
+        "learned": {
+          "mse": 11.709159478920352,
+          "rmse": 3.421864912430114,
+          "mae": 2.5964880049711225,
+          "relative_mse": 3.368615512169851,
+          "prediction_score": -2.368615512169851,
+          "clipped_mse_plus_cost": 2.1381837942611917,
+          "population_fraction": 0.4945068359375
+        },
+        "certified": {
+          "mse": 11.709159478920352,
+          "rmse": 3.421864912430114,
+          "mae": 2.5964880049711225,
+          "relative_mse": 3.368615512169851,
+          "prediction_score": -2.368615512169851,
+          "clipped_mse_plus_cost": 2.1381837942611917,
+          "population_fraction": 0.4945068359375
+        }
+      },
+      "scoring_contract": {
+        "model_id": "synthetic gate",
+        "dataset_id": "S13_shift",
+        "recording_id": "synthetic recordings",
+        "statistical_unit": "recording",
+        "prediction_mode": "conditional",
+        "information_contract": "last local observation and regime; optional contemporaneous population bit",
+        "forecast_origin": 1,
+        "context_length": 1,
+        "horizon": 4,
+        "target_population": "two synthetic channels",
+        "predictive_law": "deterministic",
+        "units": "synthetic units",
+        "axis_semantics": "time-major",
+        "missing_data_mask": "none",
+        "score_estimator": "fair",
+        "aggregation": "equal recording/pooled complete windows",
+        "seed": 8602,
+        "metric_version": "v14-eval-1"
+      },
+      "hindsight_mse": 3.1429988513496445,
+      "population_bayes_mse": 0.3025000000000001,
+      "local_bayes_mse": 3.1508593750000005,
+      "certified_evaluation_excess_risk": 0.1372005676488426
+    }
+  },
+  "runtime": {
+    "wall_seconds": 27.904389057774097,
+    "process_cpu_seconds": 6.621705406
+  }
+}

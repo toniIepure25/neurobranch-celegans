@@ -1,0 +1,13 @@
+{
+  "selected_test_run": {
+    "passed": 71,
+    "failed": 0,
+    "wall_seconds": 5.17
+  },
+  "v14_metric_integrity": true,
+  "independent_formula_comparisons": 59,
+  "maximum_abs_difference": 2.842170943040401e-14,
+  "program_version": "52033d5823d5addbbcd11fa0723ad37cebeaef7e",
+  "json_and_csv_audit": "41 concordant external rows",
+  "note": "Focused evaluator and adapter checks only. The historic repository-wide run included four missing-data failures."
+}

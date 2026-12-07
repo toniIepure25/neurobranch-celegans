@@ -1,0 +1,8 @@
+# Independent checks and threats to validity
+
+1. **Selection exposure.** Cohort reuse spans multiple historical versions. The initial local target, group definition and activity assay were fixed against programme knowledge. Interpret agreement across splits as robustness within this development resource.
+2. **Experimental controls.** Random group membership and causal misalignment approximate alternatives with similar dimensions. Global features use more observed channels than modular features. The variance control evaluates same feature dimensionality with own activity. Future missing-channel and irrelevant noise tests remain required.
+3. **Scoring.** Verify every target array and origin against the loader before scoring. The independent computation repeats MSE, Energy and NLL and checks exact disabled gates. The comparison states compatible target, masks, conditional modes and units.
+4. **Scientific extrapolation.** Averaging classes may suppress cell-specific predictive structure. Pearson and MSE can differ in ranking. The observed improvement with longer memory could be assay-specific, and class-wise heterogeneity is descriptive.
+5. **Risk.** Calibration conditions are observable in the synthetic simulation construction. Biological IID and calibration sample sizes require independent validation. The negative shift case remains part of the evidence.
+6. **Software provenance.** Pod arrays were transferred by chunks after a broken whole-file stream and verified against the pod archive SHA-256. A Windows replay produced the same scientific outputs within 2.3e-16, with platform-level floating-point byte differences in some arrays. The transferred original is archived.

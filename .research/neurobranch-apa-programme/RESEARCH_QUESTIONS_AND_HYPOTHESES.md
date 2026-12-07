@@ -1,0 +1,8 @@
+# Research questions and hypotheses
+
+1. **Memory.** Does extending local context at common origins improve prediction when model family and sample count are fixed? The raw ridge sweep supports improvement up to C96 in validation, with diminishing returns at C192. A causal multiscale feature bank shows an additional exploratory advantage with different regularization.
+2. **Incremental population mean.** Can aligned cross-channel residuals lower matched MSE materially beyond frozen local prediction and capacity-matched controls? Neither aligned mean residual reached the 2% inclusion bar on Copper Boundary.
+3. **Prospective routing.** Can context estimates recover the gap between a static model and a realized-loss oracle? The learned activity gate underperformed a fixed mixture. The hindsight bound is large and infeasible as a deployable forecast.
+4. **Distribution information.** Can a population state improve a joint predictive law without changing the mean? Synthetic variance and covariance examples show exact separations. The matched Copper probe failed its fair-Energy threshold and own-activity control comparison.
+5. **Risk.** Can a calibrated finite family control excess loss against a protected local predictor? A bound applies to clipped risk plus cost under IID calibration units. The gate's empirical reversal after shift exposes the transport limitation.
+6. **Biological transfer.** Do local memory and uncertainty effects hold on a truly independent cohort and additional assay? The data requirement remains open. The training-only split check informs protocol design, with performance demonstrated on previously used animals.

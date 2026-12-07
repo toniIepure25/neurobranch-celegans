@@ -1,0 +1,155 @@
+{
+  "schema_version": "1.0",
+  "generated_at_utc": "2026-12-07T15:09:21Z",
+  "purpose": "independent synthetic verification of covariance, coverage and variance metrics",
+  "not_a_biological_benchmark": true,
+  "environment": {
+    "python": "3.13.5",
+    "platform": "Windows-10-10.0.19045-SP0",
+    "numpy": "2.3.1",
+    "scipy": "1.16.0"
+  },
+  "monte_carlo": {
+    "default_n": 20000,
+    "nominal": 0.9,
+    "seed": 20261206
+  },
+  "analytic_cases": [
+    {
+      "case": "scalar_ar1_closed_form",
+      "max_abs_error": 1.1102230246251565e-16,
+      "passed": true
+    },
+    {
+      "case": "random_walk_h_q",
+      "max_abs_error": 4.440892098500626e-16,
+      "passed": true
+    },
+    {
+      "case": "stable_var_companion",
+      "max_abs_error": 1.1102230246251565e-16,
+      "cross_horizon_max_abs_error": 1.1102230246251565e-16,
+      "passed": true
+    },
+    {
+      "case": "nonnormal_recursion",
+      "max_abs_error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "time_varying_cross_horizon",
+      "max_abs_error": 2.7755575615628914e-17,
+      "passed": true
+    }
+  ],
+  "defect_detection": {
+    "fixed_one_step_q_at_h10": {
+      "coverage": 0.39615,
+      "correct_coverage": 0.90355,
+      "detected": true
+    },
+    "missing_cross_horizon_covariance": {
+      "coverage": 0.81495,
+      "correct_coverage": 0.90355,
+      "detected": true
+    },
+    "observation_noise_omitted": {
+      "coverage": 0.3835,
+      "correct_coverage": 0.89815,
+      "detected": true
+    }
+  },
+  "singular_covariance": {
+    "dimension": 8,
+    "rank": 4,
+    "region_summary": {
+      "kind": "joint_trajectory",
+      "dimension": 8,
+      "rank": 4,
+      "level": 0.9,
+      "threshold": 7.779440339734858,
+      "singular": true,
+      "min_eigenvalue": 0.09393316763433412,
+      "max_eigenvalue": 1.9291346320004352,
+      "condition_number": 20.53731052177681
+    },
+    "on_support_covered": true,
+    "off_support_covered": false,
+    "passed": true
+  },
+  "variance_contract": {
+    "ensemble_estimand": "ensemble_predictive_variance_common_history",
+    "within_estimand": "within_trajectory_temporal_variance",
+    "comparable": false,
+    "ratio": null,
+    "reason": "estimand contract mismatch; no ratio is defined",
+    "passed": true
+  },
+  "numerical_failures": {
+    "non_psd_rejected": true,
+    "message": "covariance is not PSD (min eigenvalue -1.000e+00); refusing to build a probability region",
+    "negative_q_rejected": true,
+    "negative_q_message": "Q[0]: covariance is not PSD (min eigenvalue -1.000e+00)",
+    "passed": true
+  },
+  "coverage": {
+    "simultaneous_single_horizon_bivariate": {
+      "nominal": 0.9,
+      "region_summary": {
+        "kind": "simultaneous_single_horizon",
+        "dimension": 2,
+        "rank": 2,
+        "level": 0.9,
+        "threshold": 4.605170185988092,
+        "singular": false,
+        "min_eigenvalue": 1.0,
+        "max_eigenvalue": 1.0,
+        "condition_number": 1.0
+      },
+      "successes": 17978,
+      "n": 20000,
+      "coverage": 0.8989,
+      "standard_error": 0.002131651824290261,
+      "ci_low": 0.8946451349222722,
+      "ci_high": 0.9030016587121676,
+      "ci_level": 0.95,
+      "absolute_deviation": 0.0010999999999999899,
+      "within_tolerance": true,
+      "nominal_in_ci": true,
+      "passes": true
+    },
+    "all_marginal_event_bivariate": {
+      "event": 0.80595,
+      "nominal_joint_would_be": 0.9,
+      "expected_if_independent": 0.81,
+      "is_joint_region": false
+    },
+    "joint_trajectory_h10_scalar": {
+      "nominal": 0.9,
+      "region_summary": {
+        "kind": "joint_trajectory",
+        "dimension": 10,
+        "rank": 10,
+        "level": 0.9,
+        "threshold": 15.987179172105265,
+        "singular": false,
+        "min_eigenvalue": 0.052230288367566234,
+        "max_eigenvalue": 8.397491206600494,
+        "condition_number": 160.7781896110521
+      },
+      "successes": 18071,
+      "n": 20000,
+      "coverage": 0.90355,
+      "standard_error": 0.0020874314060586522,
+      "ci_low": 0.8993808723694503,
+      "ci_high": 0.9075641353296675,
+      "ci_level": 0.95,
+      "absolute_deviation": 0.003549999999999942,
+      "within_tolerance": true,
+      "nominal_in_ci": true,
+      "passes": true
+    }
+  },
+  "all_checks_passed": true,
+  "runtime_seconds": 3.652
+}
