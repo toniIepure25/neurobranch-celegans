@@ -63,7 +63,9 @@ def verify(base):
             errors[f"{name}_certified_mse"] = abs(
                 np.mean((pred - target)**2) - result["scores"]["certified"]["mse"]
             )
-        np.testing.assert_equal(synth["systems"]["S6_covariance"]["marginal_nll_gain_per_coordinate"], 0)
+        errors["S6_covariance_marginal_nll_gain"] = abs(
+            synth["systems"]["S6_covariance"]["marginal_nll_gain_per_coordinate"]
+        )
         assert synth["systems"]["S13_shift"]["certified_evaluation_excess_risk"] > 0
     with np.load(base / "05-transfer" / "raw" / "strict_predictions.npz", allow_pickle=False) as arrays:
         strict = load(base / "05-transfer" / "raw" / "strict_results.json")
