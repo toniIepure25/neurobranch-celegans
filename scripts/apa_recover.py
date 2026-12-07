@@ -17,7 +17,8 @@ SOURCES = {
     "v15_common_h16": ("v15", "v15_deterministic", "pred_A0_persistence", 192, 192, "9e3ba87", "722c6b9"),
     "v15_population_h16": ("v15", "v15_population", None, 96, 192, "9e3ba87", "722c6b9"),
 }
-CONTEXT = {"A1_frozen_ar3": 3, "A2_recursive": 24, "A3_per_neuron": 48,
+CONTEXT = {"A0_persistence": 1, "E0_persistence": 1,
+           "A1_frozen_ar3": 3, "A2_recursive": 24, "A3_per_neuron": 48,
            "A4_frozen_nlinear": 48, "A6_mlp": 48, "N1_ar3": 3, "N3_var1": 1,
            "N6_m4": 2, "N7_m5": 2}
 
@@ -83,6 +84,7 @@ def recover(root):
             if reference_key:
                 np.testing.assert_array_equal(reference, arrays[reference_key])
             protocol = {"source": source(path, root), "model_code_commit": code,
+                        "reported_results": source(directory / f"{stem}_results.json", root),
                         "archive_commit": archive, "n_origins": len(target),
                         "models": {}, "status": "rescored frozen prediction arrays"}
             for key in arrays.files:
