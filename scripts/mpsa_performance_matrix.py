@@ -140,6 +140,15 @@ def add_probabilistic(path: Path, rows: list[dict]) -> None:
             rows.append(row("D1 distributional", name, metric, v["mean"], v["ci95"], metrics["n_subjects"], "h = 0.5 s"))
 
 
+def add_alignment(path: Path, rows: list[dict]) -> None:
+    d = json.loads(path.read_text(encoding="utf-8"))
+    for key, label in (("frozen", "frozen_tangent"), ("aligned", "euclidean_alignment")):
+        v = d[key]
+        rows.append(row("D1 alignment", label, "balanced_accuracy", v["subject_mean"], v["ci95"], v["n_subjects"], "cross-subject"))
+    v = d["paired_difference"]
+    rows.append(row("D1 alignment", "ea_minus_frozen", "balanced_accuracy_difference", v["mean"], v["ci95"], v["n_subjects"], "cross-subject"))
+
+
 def add_synthetic(path: Path, rows: list[dict]) -> None:
     d = json.loads(path.read_text(encoding="utf-8"))
     for kind in ("linear", "switching", "markov"):
@@ -179,6 +188,7 @@ def main() -> None:
         ("eeg_locked_adaptive_check.json", add_locked),
         ("eeg_v3_effect_estimate.json", add_v3),
         ("eeg_probabilistic_metrics.json", add_probabilistic),
+        ("eeg_alignment.json", add_alignment),
         ("synthetic_context_results.json", add_synthetic),
     ):
         path = raw / name
