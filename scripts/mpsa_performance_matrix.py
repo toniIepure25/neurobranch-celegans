@@ -40,6 +40,23 @@ def add_decoding(path: Path, rows: list[dict]) -> None:
         rows.append(row("D1 decoding", name, "balanced_accuracy", v["mean_balanced_accuracy"], v["ci95"], v["n_subjects"], "cross-run within subject"))
 
 
+def add_controls(path: Path, rows: list[dict]) -> None:
+    d = json.loads(path.read_text(encoding="utf-8"))
+    for h, block in d["horizons"].items():
+        for name, v in block.items():
+            rows.append(row("D1 sufficiency controls", name, "normalized_mse", v["mean_nmse"], v["ci95"], v["n_subjects"], h))
+
+
+def add_csp(path: Path, rows: list[dict]) -> None:
+    d = json.loads(path.read_text(encoding="utf-8"))
+    for name, v in d["cross_subject"].items():
+        rows.append(row("D1 decoding", f"csp_{name}", "balanced_accuracy",
+                        v["subject_mean_balanced_accuracy"], v["subject_ci95"], None, "cross-subject, 5-fold, subject-level"))
+    for name, v in d["cross_run"].items():
+        rows.append(row("D1 decoding", f"csp_{name}", "balanced_accuracy",
+                        v["mean_balanced_accuracy"], v["ci95"], v["n_subjects"], "cross-run within subject"))
+
+
 def add_synthetic(path: Path, rows: list[dict]) -> None:
     d = json.loads(path.read_text(encoding="utf-8"))
     for kind in ("linear", "switching", "markov"):
@@ -69,6 +86,8 @@ def main() -> None:
     for name, fn in (
         ("eeg_forecasting_results.json", add_forecasting),
         ("eeg_decoding_results.json", add_decoding),
+        ("eeg_sufficiency_controls.json", add_controls),
+        ("eeg_csp_results.json", add_csp),
         ("synthetic_context_results.json", add_synthetic),
     ):
         path = raw / name
