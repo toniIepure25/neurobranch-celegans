@@ -1,0 +1,21 @@
+{
+  "schema": "apa-synthetic-1",
+  "unit": "independent synthetic recording",
+  "origins_per_recording": 16,
+  "horizon": 4,
+  "channels": 2,
+  "development": {"seed": 8600, "recordings": 128},
+  "calibration": {"seed": 8601, "recordings": 256},
+  "evaluation": {"seed": 8602, "recordings": 1024},
+  "risk": {"clip_squared_error": 4.0, "alpha": 0.05, "tolerance": 0.0, "population_cost": 0.015},
+  "hypotheses": {
+    "S0_independent": "No population mean or distribution gain and the certificate defaults to local.",
+    "S1_static": "An always-on population mean beats local; routing cannot beat the automatic static expert before charging cost.",
+    "S3_regime": "Aligned population mean reduces true risk in regime 1 only. A regime gate can lower cost-adjusted expected risk compared with always-on.",
+    "S4_horizon": "The population mean gain is zero at horizons 1 and 2, positive at horizons 3 and 4.",
+    "S5_variance": "Known heteroskedasticity improves Gaussian NLL with zero Bayes mean gain.",
+    "S6_covariance": "Population-dependent correlation improves joint Gaussian NLL with identical means and univariate marginals.",
+    "S13_shift": "S3 calibration certification is carried to a test that reverses population coupling, and can fail."
+  },
+  "stopping_rule": "Evaluate these seeds once after freezing the protocol, preserving failures. All remaining synthetic systems require separate protocols."
+}
