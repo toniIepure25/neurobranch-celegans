@@ -132,6 +132,14 @@ def add_v3(path: Path, rows: list[dict]) -> None:
             )
 
 
+def add_probabilistic(path: Path, rows: list[dict]) -> None:
+    d = json.loads(path.read_text(encoding="utf-8"))
+    for name, metrics in d["results"].items():
+        for metric in ("crps", "nll", "coverage90", "pit_ks", "sharpness"):
+            v = metrics[metric]
+            rows.append(row("D1 distributional", name, metric, v["mean"], v["ci95"], metrics["n_subjects"], "h = 0.5 s"))
+
+
 def add_synthetic(path: Path, rows: list[dict]) -> None:
     d = json.loads(path.read_text(encoding="utf-8"))
     for kind in ("linear", "switching", "markov"):
@@ -170,6 +178,7 @@ def main() -> None:
         ("eeg_abstraction_levels.json", add_abstraction),
         ("eeg_locked_adaptive_check.json", add_locked),
         ("eeg_v3_effect_estimate.json", add_v3),
+        ("eeg_probabilistic_metrics.json", add_probabilistic),
         ("synthetic_context_results.json", add_synthetic),
     ):
         path = raw / name
