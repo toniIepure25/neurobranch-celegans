@@ -1,0 +1,21 @@
+{
+  "schema": "apa-synthetic-acquisition-1",
+  "seed": {"development": 67201, "calibration": 67202, "evaluation": 67203},
+  "recordings": {"development": 192, "calibration": 256, "evaluation": 1024},
+  "origins": 16,
+  "horizon": 4,
+  "state_switch_probability": 0.15,
+  "noise_sd": 0.5,
+  "ridge_penalty": 20.0,
+  "state_loadings": [[0.0, 0.0, 0.0, 0.0], [0.3, 0.6, 1.0, 1.4]],
+  "observation_noise_sd": 1.0,
+  "presence_probability": {"complete": 1.0, "missing": 0.45},
+  "per_channel_costs": [0.0, 0.05, 0.2],
+  "candidate_channel_counts": [0, 1, 4, 16],
+  "hypotheses": [
+    "With h-step mean = phi^h times the last local value plus the loading times a latent Gaussian, k available informative measurements give posterior latent variance 1/(1+k), while distractors add no Bayes value.",
+    "Features known before acquisition are switching state and channel availability mask. The rule must pay per requested channel, even if it is missing, and cannot use its measurement values before selection.",
+    "The method learns conditional benefit per observable state and count of available informative channels in each fixed candidate. Learned selection is evaluated against static candidates and the conditional expected-risk oracle on the same recordings. As cost rises, the oracle's access falls while the mean-risk frontier may shift."
+  ],
+  "stopping_rule": "Fit once and score both fixed availability scenarios at the frozen seed. Report all candidates and prices, including adverse comparisons."
+}
