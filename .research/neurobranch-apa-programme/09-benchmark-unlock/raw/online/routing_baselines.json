@@ -1,0 +1,869 @@
+{
+  "schema": "apa-routing-fixed-share-1",
+  "original_recomputed_excess": {
+    "stable": {
+      "R0_local": 0.0,
+      "R1_frozen_population": -180.5876716710139,
+      "R2_half_mixture": -134.95968797972407,
+      "R3_original_high_gate": -173.3543612157586,
+      "R4_context_risk": -173.3543612157586,
+      "R5_delayed_hedge": -177.02337208525515,
+      "R6_discounted_risk": -178.03274752329628,
+      "R7_change_fallback": -173.27246817928994
+    },
+    "abrupt": {
+      "R0_local": 0.0,
+      "R1_frozen_population": 60.29779502133639,
+      "R2_half_mixture": -14.516954633548925,
+      "R3_original_high_gate": 57.46306947609846,
+      "R4_context_risk": 57.46306947609846,
+      "R5_delayed_hedge": 19.973218343098882,
+      "R6_discounted_risk": -95.80570699670652,
+      "R7_change_fallback": -89.19584489026805
+    },
+    "gradual": {
+      "R0_local": 0.0,
+      "R1_frozen_population": 118.9355180576451,
+      "R2_half_mixture": 14.80190688460543,
+      "R3_original_high_gate": 113.51068519619501,
+      "R4_context_risk": 113.51068519619501,
+      "R5_delayed_hedge": 16.963749843723164,
+      "R6_discounted_risk": -66.49207860805035,
+      "R7_change_fallback": -62.348889082051585
+    },
+    "recurrent": {
+      "R0_local": 0.0,
+      "R1_frozen_population": 176.17018415131088,
+      "R2_half_mixture": 43.41923993143829,
+      "R3_original_high_gate": 168.09048123441733,
+      "R4_context_risk": 168.09048123441733,
+      "R5_delayed_hedge": 44.979421129094256,
+      "R6_discounted_risk": -32.74034399841436,
+      "R7_change_fallback": -18.58312985931504
+    },
+    "undetectable_at_start": {
+      "R0_local": 0.0,
+      "R1_frozen_population": 536.3557981357861,
+      "R2_half_mixture": 223.51204692367597,
+      "R3_original_high_gate": 513.1213013753004,
+      "R4_context_risk": 513.1213013753004,
+      "R5_delayed_hedge": 15.217073797280568,
+      "R6_discounted_risk": 8.614135066133533,
+      "R7_change_fallback": 23.389580555739297
+    }
+  },
+  "summary": {
+    "stable": {
+      "R0_local": {
+        "unclipped_excess": {
+          "seed_mean": 0.0,
+          "seed_sd": 0.0,
+          "seed_min": 0.0,
+          "seed_max": 0.0
+        },
+        "bounded_static_regret": {
+          "seed_mean": 176.87312180769294,
+          "seed_sd": 1.7488106897396454,
+          "seed_min": 175.00052139992422,
+          "seed_max": 180.3120647012331
+        },
+        "bounded_three_switch_regret": {
+          "seed_mean": 178.65391695714405,
+          "seed_sd": 1.738505404709385,
+          "seed_min": 176.73028713274553,
+          "seed_max": 182.05997979472488
+        },
+        "mixture_nll": {
+          "seed_mean": 1.3956240946156098,
+          "seed_sd": 0.0040831454662294125,
+          "seed_min": 1.3907063863547104,
+          "seed_max": 1.4031225163140737
+        }
+      },
+      "R2_half_mixture": {
+        "unclipped_excess": {
+          "seed_mean": -135.1026767423018,
+          "seed_sd": 1.1792526146674642,
+          "seed_min": -137.5242345195842,
+          "seed_max": -133.94470481618433
+        },
+        "bounded_static_regret": {
+          "seed_mean": 88.43656090384647,
+          "seed_sd": 0.874405344869824,
+          "seed_min": 87.50026069996211,
+          "seed_max": 90.15603235061656
+        },
+        "bounded_three_switch_regret": {
+          "seed_mean": 90.21735605329756,
+          "seed_sd": 0.8646472745260777,
+          "seed_min": 89.23002643278336,
+          "seed_max": 91.90394744410837
+        },
+        "mixture_nll": {
+          "seed_mean": 0.8704762071311236,
+          "seed_sd": 0.0048311501466786295,
+          "seed_min": 0.8626699944315964,
+          "seed_max": 0.8768269908742838
+        }
+      },
+      "R5_delayed_hedge": {
+        "unclipped_excess": {
+          "seed_mean": -176.89739029143834,
+          "seed_sd": 1.786804286246815,
+          "seed_min": -180.61158890706437,
+          "seed_max": -175.05041196506696
+        },
+        "bounded_static_regret": {
+          "seed_mean": 10.141354165050618,
+          "seed_sd": 0.020651666658564743,
+          "seed_min": 10.108819762563265,
+          "seed_max": 10.166278752593543
+        },
+        "bounded_three_switch_regret": {
+          "seed_mean": 11.922149314501691,
+          "seed_sd": 0.06146282570546609,
+          "seed_min": 11.838585495384523,
+          "seed_max": 12.02898453093127
+        },
+        "mixture_nll": {
+          "seed_mean": 0.6455910570671852,
+          "seed_sd": 0.007334670402698402,
+          "seed_min": 0.6344924422799679,
+          "seed_max": 0.6564421941249684
+        }
+      },
+      "R6_discounted_risk": {
+        "unclipped_excess": {
+          "seed_mean": -177.9734950552783,
+          "seed_sd": 1.7903748259178693,
+          "seed_min": -181.60687938811768,
+          "seed_max": -176.08858969114564
+        },
+        "bounded_static_regret": {
+          "seed_mean": 11.42368074904808,
+          "seed_sd": 0.19023645893031316,
+          "seed_min": 11.174922783779785,
+          "seed_max": 11.698829164183252
+        },
+        "bounded_three_switch_regret": {
+          "seed_mean": 13.20447589849915,
+          "seed_sd": 0.20710637421198733,
+          "seed_min": 12.92283787727157,
+          "seed_max": 13.56854062957276
+        },
+        "mixture_nll": {
+          "seed_mean": 0.6450787879352146,
+          "seed_sd": 0.007736630408803189,
+          "seed_min": 0.6335415694125044,
+          "seed_max": 0.6564552549471314
+        }
+      },
+      "R7_change_fallback": {
+        "unclipped_excess": {
+          "seed_mean": -172.9001350584438,
+          "seed_sd": 1.8901442610167345,
+          "seed_min": -176.8081749783988,
+          "seed_max": -171.0043176352808
+        },
+        "bounded_static_regret": {
+          "seed_mean": 7.4816991859135005,
+          "seed_sd": 0.12561507679720804,
+          "seed_min": 7.195583805496015,
+          "seed_max": 7.603398501338148
+        },
+        "bounded_three_switch_regret": {
+          "seed_mean": 9.262494335364577,
+          "seed_sd": 0.15268585371108495,
+          "seed_min": 8.943498898987812,
+          "seed_max": 9.464025552695183
+        },
+        "mixture_nll": {
+          "seed_mean": 0.8269541115773398,
+          "seed_sd": 0.005192048457592073,
+          "seed_min": 0.8189536895180435,
+          "seed_max": 0.8349693258418353
+        }
+      },
+      "R8_delayed_fixed_share": {
+        "unclipped_excess": {
+          "seed_mean": -171.22410056182764,
+          "seed_sd": 1.672879325422824,
+          "seed_min": -174.667094151275,
+          "seed_max": -169.54806319217536
+        },
+        "bounded_static_regret": {
+          "seed_mean": 35.819897763757254,
+          "seed_sd": 0.1584818881048715,
+          "seed_min": 35.60180934857837,
+          "seed_max": 36.070905759314314
+        },
+        "bounded_three_switch_regret": {
+          "seed_mean": 37.600692913208334,
+          "seed_sd": 0.16520953656799583,
+          "seed_min": 37.37411912104913,
+          "seed_max": 37.81882085280611
+        },
+        "mixture_nll": {
+          "seed_mean": 0.7023468338951828,
+          "seed_sd": 0.00657367006399547,
+          "seed_min": 0.6922118852195251,
+          "seed_max": 0.7117571982956766
+        }
+      }
+    },
+    "abrupt": {
+      "R0_local": {
+        "unclipped_excess": {
+          "seed_mean": 0.0,
+          "seed_sd": 0.0,
+          "seed_min": 0.0,
+          "seed_max": 0.0
+        },
+        "bounded_static_regret": {
+          "seed_mean": 22.111234645608718,
+          "seed_sd": 1.2476743068566327,
+          "seed_min": 20.698509465956352,
+          "seed_max": 23.817199779423294
+        },
+        "bounded_three_switch_regret": {
+          "seed_mean": 118.37716007121696,
+          "seed_sd": 1.167650566368743,
+          "seed_min": 116.65265695104883,
+          "seed_max": 119.80415127430099
+        },
+        "mixture_nll": {
+          "seed_mean": 1.396244779187715,
+          "seed_sd": 0.0039297312571440045,
+          "seed_min": 1.391321500382052,
+          "seed_max": 1.4021509509741694
+        }
+      },
+      "R2_half_mixture": {
+        "unclipped_excess": {
+          "seed_mean": -15.202671771800489,
+          "seed_sd": 1.1292608556925563,
+          "seed_min": -16.780147114167008,
+          "seed_max": -13.273454259199164
+        },
+        "bounded_static_regret": {
+          "seed_mean": 11.402858315450736,
+          "seed_sd": 0.5656890183630118,
+          "seed_min": 10.576272947581556,
+          "seed_max": 12.095620204660607
+        },
+        "bounded_three_switch_regret": {
+          "seed_mean": 107.66878374105896,
+          "seed_sd": 0.949484067462893,
+          "seed_min": 106.5226706514286,
+          "seed_max": 109.39984814411848
+        },
+        "mixture_nll": {
+          "seed_mean": 1.157601142668858,
+          "seed_sd": 0.006270401123705837,
+          "seed_min": 1.1493787771396067,
+          "seed_max": 1.1664408882265933
+        }
+      },
+      "R5_delayed_hedge": {
+        "unclipped_excess": {
+          "seed_mean": 20.283750099754933,
+          "seed_sd": 1.274572750627968,
+          "seed_min": 18.74275982359676,
+          "seed_max": 22.188271110334068
+        },
+        "bounded_static_regret": {
+          "seed_mean": 10.078130741270606,
+          "seed_sd": 0.3856668716829247,
+          "seed_min": 9.481976475593724,
+          "seed_max": 10.547490885464713
+        },
+        "bounded_three_switch_regret": {
+          "seed_mean": 106.34405616687883,
+          "seed_sd": 1.0637125121273758,
+          "seed_min": 105.19302081883832,
+          "seed_max": 108.39798045566023
+        },
+        "mixture_nll": {
+          "seed_mean": 1.4014975242404613,
+          "seed_sd": 0.009952812675034641,
+          "seed_min": 1.3905507637049805,
+          "seed_max": 1.421316244630213
+        }
+      },
+      "R6_discounted_risk": {
+        "unclipped_excess": {
+          "seed_mean": -96.32167503451548,
+          "seed_sd": 1.404890309657153,
+          "seed_min": -97.51699094680828,
+          "seed_max": -93.23028871251807
+        },
+        "bounded_static_regret": {
+          "seed_mean": -71.13674025078879,
+          "seed_sd": 1.1420619486012347,
+          "seed_min": -73.31093178227312,
+          "seed_max": -69.23366618590161
+        },
+        "bounded_three_switch_regret": {
+          "seed_mean": 25.12918517481945,
+          "seed_sd": 0.3172173882034895,
+          "seed_min": 24.715614324766275,
+          "seed_max": 25.512643414263845
+        },
+        "mixture_nll": {
+          "seed_mean": 0.9747044436522204,
+          "seed_sd": 0.0073053030689066885,
+          "seed_min": 0.9656254649567422,
+          "seed_max": 0.9849331369502994
+        }
+      },
+      "R7_change_fallback": {
+        "unclipped_excess": {
+          "seed_mean": -89.48292006925006,
+          "seed_sd": 1.6019582137472141,
+          "seed_min": -90.5976535651504,
+          "seed_max": -85.8354680674043
+        },
+        "bounded_static_regret": {
+          "seed_mean": -74.1116053436126,
+          "seed_sd": 1.2045047968921225,
+          "seed_min": -76.5928427758498,
+          "seed_max": -72.42281203877357
+        },
+        "bounded_three_switch_regret": {
+          "seed_mean": 22.15432008199565,
+          "seed_sd": 0.19695197423160052,
+          "seed_min": 21.878924474787766,
+          "seed_max": 22.470552899238342
+        },
+        "mixture_nll": {
+          "seed_mean": 1.2759716838721795,
+          "seed_sd": 0.0164433106742666,
+          "seed_min": 1.2500362698722682,
+          "seed_max": 1.3062122640911091
+        }
+      },
+      "R8_delayed_fixed_share": {
+        "unclipped_excess": {
+          "seed_mean": -57.09542165081037,
+          "seed_sd": 1.382946302980057,
+          "seed_min": -58.51002933019692,
+          "seed_max": -54.20354366031301
+        },
+        "bounded_static_regret": {
+          "seed_mean": -27.30294562562288,
+          "seed_sd": 0.8058464832745905,
+          "seed_min": -28.95994459831741,
+          "seed_max": -26.10025945820226
+        },
+        "bounded_three_switch_regret": {
+          "seed_mean": 68.96297979998536,
+          "seed_sd": 0.49600581313369574,
+          "seed_min": 68.40840969929803,
+          "seed_max": 69.86363059821956
+        },
+        "mixture_nll": {
+          "seed_mean": 1.0634773349960773,
+          "seed_sd": 0.006333829617967898,
+          "seed_min": 1.0556352801455366,
+          "seed_max": 1.0727736873938305
+        }
+      }
+    },
+    "gradual": {
+      "R0_local": {
+        "unclipped_excess": {
+          "seed_mean": 0.0,
+          "seed_sd": 0.0,
+          "seed_min": 0.0,
+          "seed_max": 0.0
+        },
+        "bounded_static_regret": {
+          "seed_mean": 0.0,
+          "seed_sd": 0.0,
+          "seed_min": 0.0,
+          "seed_max": 0.0
+        },
+        "bounded_three_switch_regret": {
+          "seed_mean": 73.51440756097345,
+          "seed_sd": 1.0040208322251791,
+          "seed_min": 71.50654446229781,
+          "seed_max": 74.60578352643101
+        },
+        "mixture_nll": {
+          "seed_mean": 1.2662822253416066,
+          "seed_sd": 0.0031729257019964927,
+          "seed_min": 1.2634341530944349,
+          "seed_max": 1.2715275642394959
+        }
+      },
+      "R2_half_mixture": {
+        "unclipped_excess": {
+          "seed_mean": 14.915455319226782,
+          "seed_sd": 0.5996086435979954,
+          "seed_min": 14.467339736675333,
+          "seed_max": 16.04589140558826
+        },
+        "bounded_static_regret": {
+          "seed_mean": 29.55852042406628,
+          "seed_sd": 0.8406370648408137,
+          "seed_min": 28.427455797398647,
+          "seed_max": 30.675732990642985
+        },
+        "bounded_three_switch_regret": {
+          "seed_mean": 103.07292798503973,
+          "seed_sd": 0.788301102167284,
+          "seed_min": 101.79020424187172,
+          "seed_max": 104.32789007982626
+        },
+        "mixture_nll": {
+          "seed_mean": 1.1671126074487486,
+          "seed_sd": 0.004383924576632445,
+          "seed_min": 1.1632864349842595,
+          "seed_max": 1.1748771471408623
+        }
+      },
+      "R5_delayed_hedge": {
+        "unclipped_excess": {
+          "seed_mean": 18.58506843097539,
+          "seed_sd": 1.1364956213715307,
+          "seed_min": 17.18726556737564,
+          "seed_max": 19.932714485319014
+        },
+        "bounded_static_regret": {
+          "seed_mean": 13.632754832840973,
+          "seed_sd": 0.24311924839363516,
+          "seed_min": 13.213003542192654,
+          "seed_max": 13.990693054008666
+        },
+        "bounded_three_switch_regret": {
+          "seed_mean": 87.14716239381445,
+          "seed_sd": 0.9182111467402103,
+          "seed_min": 85.15627350567244,
+          "seed_max": 87.9608326474493
+        },
+        "mixture_nll": {
+          "seed_mean": 1.2814533313325258,
+          "seed_sd": 0.006677663809579884,
+          "seed_min": 1.274661226579375,
+          "seed_max": 1.2949194727054385
+        }
+      },
+      "R6_discounted_risk": {
+        "unclipped_excess": {
+          "seed_mean": -67.52425081462812,
+          "seed_sd": 0.9384756026634767,
+          "seed_min": -68.75270517082392,
+          "seed_max": -65.78385637295041
+        },
+        "bounded_static_regret": {
+          "seed_mean": -56.17271007544127,
+          "seed_sd": 1.0773312713523637,
+          "seed_min": -57.59609841871973,
+          "seed_max": -54.168192252533224
+        },
+        "bounded_three_switch_regret": {
+          "seed_mean": 17.34169748553218,
+          "seed_sd": 0.17336196520356068,
+          "seed_min": 17.009685107711313,
+          "seed_max": 17.567762612280156
+        },
+        "mixture_nll": {
+          "seed_mean": 0.9762731177651118,
+          "seed_sd": 0.004042045103108013,
+          "seed_min": 0.971734481075583,
+          "seed_max": 0.984581414333499
+        }
+      },
+      "R7_change_fallback": {
+        "unclipped_excess": {
+          "seed_mean": -63.47827093334026,
+          "seed_sd": 1.242784433236666,
+          "seed_min": -64.66971788266132,
+          "seed_max": -60.82750086356336
+        },
+        "bounded_static_regret": {
+          "seed_mean": -62.164457694449894,
+          "seed_sd": 1.243783724500543,
+          "seed_min": -63.467434802813365,
+          "seed_max": -59.57330118256999
+        },
+        "bounded_three_switch_regret": {
+          "seed_mean": 11.349949866523573,
+          "seed_sd": 0.2934598043253136,
+          "seed_min": 10.98837891409366,
+          "seed_max": 11.933243279727847
+        },
+        "mixture_nll": {
+          "seed_mean": 1.0808478693674717,
+          "seed_sd": 0.005676683286433461,
+          "seed_min": 1.0755447471355042,
+          "seed_max": 1.0909837897592671
+        }
+      },
+      "R8_delayed_fixed_share": {
+        "unclipped_excess": {
+          "seed_mean": -36.53192210589395,
+          "seed_sd": 0.7530557439841621,
+          "seed_min": -37.35959199443632,
+          "seed_max": -35.15184340259463
+        },
+        "bounded_static_regret": {
+          "seed_mean": -15.611702206368214,
+          "seed_sd": 0.7803689467151083,
+          "seed_min": -16.6417445888148,
+          "seed_max": -14.197484782633643
+        },
+        "bounded_three_switch_regret": {
+          "seed_mean": 57.902705354605246,
+          "seed_sd": 0.3370718261745723,
+          "seed_min": 57.30905967966418,
+          "seed_max": 58.37926254070359
+        },
+        "mixture_nll": {
+          "seed_mean": 1.064578241865863,
+          "seed_sd": 0.0037654306562778335,
+          "seed_min": 1.0608504842593136,
+          "seed_max": 1.0719903821622216
+        }
+      }
+    },
+    "recurrent": {
+      "R0_local": {
+        "unclipped_excess": {
+          "seed_mean": 0.0,
+          "seed_sd": 0.0,
+          "seed_min": 0.0,
+          "seed_max": 0.0
+        },
+        "bounded_static_regret": {
+          "seed_mean": 0.0,
+          "seed_sd": 0.0,
+          "seed_min": 0.0,
+          "seed_max": 0.0
+        },
+        "bounded_three_switch_regret": {
+          "seed_mean": 62.8537460562211,
+          "seed_sd": 0.8839231482364702,
+          "seed_min": 61.53208396906115,
+          "seed_max": 64.2855188229016
+        },
+        "mixture_nll": {
+          "seed_mean": 1.3959797061646504,
+          "seed_sd": 0.0040306080036090495,
+          "seed_min": 1.3907031140253263,
+          "seed_max": 1.4014986240235905
+        }
+      },
+      "R2_half_mixture": {
+        "unclipped_excess": {
+          "seed_mean": 45.38646478743449,
+          "seed_sd": 0.83463842571748,
+          "seed_min": 44.362882285016525,
+          "seed_max": 46.63466795500452
+        },
+        "bounded_static_regret": {
+          "seed_mean": 28.473806809794564,
+          "seed_sd": 0.7570599133913071,
+          "seed_min": 27.407292728822213,
+          "seed_max": 29.13575348601368
+        },
+        "bounded_three_switch_regret": {
+          "seed_mean": 91.32755286601568,
+          "seed_sd": 0.6944677003463893,
+          "seed_min": 90.2532346998927,
+          "seed_max": 92.32165834801117
+        },
+        "mixture_nll": {
+          "seed_mean": 1.3020352305185328,
+          "seed_sd": 0.003976290733929099,
+          "seed_min": 1.2975265039273154,
+          "seed_max": 1.3075394713339483
+        }
+      },
+      "R5_delayed_hedge": {
+        "unclipped_excess": {
+          "seed_mean": 44.78917448138591,
+          "seed_sd": 1.0566002746931555,
+          "seed_min": 42.85007318500232,
+          "seed_max": 46.219118398995306
+        },
+        "bounded_static_regret": {
+          "seed_mean": 18.04035604980725,
+          "seed_sd": 0.3694519217434036,
+          "seed_min": 17.617415689978376,
+          "seed_max": 18.66808606648945
+        },
+        "bounded_three_switch_regret": {
+          "seed_mean": 80.89410210602836,
+          "seed_sd": 0.6458018892867751,
+          "seed_min": 79.84127035735655,
+          "seed_max": 81.90293451288
+        },
+        "mixture_nll": {
+          "seed_mean": 1.4055151201199219,
+          "seed_sd": 0.00980587222027245,
+          "seed_min": 1.3935412656619943,
+          "seed_max": 1.4182125741159728
+        }
+      },
+      "R6_discounted_risk": {
+        "unclipped_excess": {
+          "seed_mean": -30.37294983210652,
+          "seed_sd": 0.6899533406752245,
+          "seed_min": -31.401526629640703,
+          "seed_max": -29.555547786844144
+        },
+        "bounded_static_regret": {
+          "seed_mean": -41.006249951603564,
+          "seed_sd": 0.9898482804983597,
+          "seed_min": -42.23296791592687,
+          "seed_max": -39.2453827287784
+        },
+        "bounded_three_switch_regret": {
+          "seed_mean": 21.847496104617548,
+          "seed_sd": 0.7406392223055318,
+          "seed_min": 20.61567486185612,
+          "seed_max": 23.071143558501323
+        },
+        "mixture_nll": {
+          "seed_mean": 1.2202084610392483,
+          "seed_sd": 0.006728745388000509,
+          "seed_min": 1.2123297761199516,
+          "seed_max": 1.2310344298438165
+        }
+      },
+      "R7_change_fallback": {
+        "unclipped_excess": {
+          "seed_mean": -16.439205540263373,
+          "seed_sd": 0.9354021487255973,
+          "seed_min": -17.852688827454312,
+          "seed_max": -15.232131463183514
+        },
+        "bounded_static_regret": {
+          "seed_mean": -41.46001487375722,
+          "seed_sd": 1.171288697998461,
+          "seed_min": -43.3429599465206,
+          "seed_max": -39.74832419531262
+        },
+        "bounded_three_switch_regret": {
+          "seed_mean": 21.393731182463878,
+          "seed_sd": 0.9992299698833204,
+          "seed_min": 19.50568283126236,
+          "seed_max": 22.568202091967038
+        },
+        "mixture_nll": {
+          "seed_mean": 1.8552986957707926,
+          "seed_sd": 0.010732316512574036,
+          "seed_min": 1.8331210172648147,
+          "seed_max": 1.8663700044001492
+        }
+      },
+      "R8_delayed_fixed_share": {
+        "unclipped_excess": {
+          "seed_mean": 22.825109010355728,
+          "seed_sd": 0.643443457715266,
+          "seed_min": 21.855018111414623,
+          "seed_max": 23.813944859836003
+        },
+        "bounded_static_regret": {
+          "seed_mean": 10.368751079807549,
+          "seed_sd": 0.6401224123437366,
+          "seed_min": 9.533795668718666,
+          "seed_max": 11.408354657300485
+        },
+        "bounded_three_switch_regret": {
+          "seed_mean": 73.22249713602864,
+          "seed_sd": 0.46349941217726687,
+          "seed_min": 72.45789677442652,
+          "seed_max": 73.81931449162029
+        },
+        "mixture_nll": {
+          "seed_mean": 1.2820954176794583,
+          "seed_sd": 0.004994179528309254,
+          "seed_min": 1.276146143071527,
+          "seed_max": 1.2886829061019893
+        }
+      }
+    },
+    "undetectable_at_start": {
+      "R0_local": {
+        "unclipped_excess": {
+          "seed_mean": 0.0,
+          "seed_sd": 0.0,
+          "seed_min": 0.0,
+          "seed_max": 0.0
+        },
+        "bounded_static_regret": {
+          "seed_mean": 0.0,
+          "seed_sd": 0.0,
+          "seed_min": 0.0,
+          "seed_max": 0.0
+        },
+        "bounded_three_switch_regret": {
+          "seed_mean": 0.47551793811367316,
+          "seed_sd": 0.01777431409791391,
+          "seed_min": 0.4549898304024653,
+          "seed_max": 0.5096950660006655
+        },
+        "mixture_nll": {
+          "seed_mean": 1.397410687362993,
+          "seed_sd": 0.0022606434198590413,
+          "seed_min": 1.3940038216477086,
+          "seed_max": 1.3998601303237157
+        }
+      },
+      "R2_half_mixture": {
+        "unclipped_excess": {
+          "seed_mean": 225.32930736007805,
+          "seed_sd": 1.2458811857086547,
+          "seed_min": 223.860843215513,
+          "seed_max": 227.831581359468
+        },
+        "bounded_static_regret": {
+          "seed_mean": 144.84423569308512,
+          "seed_sd": 1.1694056216483109,
+          "seed_min": 143.60754962395808,
+          "seed_max": 147.11199437480087
+        },
+        "bounded_three_switch_regret": {
+          "seed_mean": 145.31975363119875,
+          "seed_sd": 1.1589353005636622,
+          "seed_min": 144.08816546502104,
+          "seed_max": 147.58194538293398
+        },
+        "mixture_nll": {
+          "seed_mean": 1.7324171413334923,
+          "seed_sd": 0.004927308062895522,
+          "seed_min": 1.7261376932562424,
+          "seed_max": 1.7410693843823182
+        }
+      },
+      "R5_delayed_hedge": {
+        "unclipped_excess": {
+          "seed_mean": 15.301111738803918,
+          "seed_sd": 0.33136435437566686,
+          "seed_min": 14.804209720761213,
+          "seed_max": 15.663730117171717
+        },
+        "bounded_static_regret": {
+          "seed_mean": 10.470541527299169,
+          "seed_sd": 0.026512460267414974,
+          "seed_min": 10.444718011328455,
+          "seed_max": 10.500105884261618
+        },
+        "bounded_three_switch_regret": {
+          "seed_mean": 10.946059465412844,
+          "seed_sd": 0.021375383727595586,
+          "seed_min": 10.914669019461584,
+          "seed_max": 10.980408543730698
+        },
+        "mixture_nll": {
+          "seed_mean": 1.4184133077650651,
+          "seed_sd": 0.00247994492047291,
+          "seed_min": 1.4147047525034921,
+          "seed_max": 1.4212556253381334
+        }
+      },
+      "R6_discounted_risk": {
+        "unclipped_excess": {
+          "seed_mean": 8.570581259595002,
+          "seed_sd": 0.19701629345002297,
+          "seed_min": 8.28098255147283,
+          "seed_max": 8.871089762141805
+        },
+        "bounded_static_regret": {
+          "seed_mean": 5.992604287526732,
+          "seed_sd": 0.12265907692003156,
+          "seed_min": 5.799548855641402,
+          "seed_max": 6.1449882179257
+        },
+        "bounded_three_switch_regret": {
+          "seed_mean": 6.468122225640406,
+          "seed_sd": 0.1309691524312071,
+          "seed_min": 6.269499863774516,
+          "seed_max": 6.654683283926367
+        },
+        "mixture_nll": {
+          "seed_mean": 1.408949810627103,
+          "seed_sd": 0.00229624693779422,
+          "seed_min": 1.4057355319515015,
+          "seed_max": 1.411362598903337
+        }
+      },
+      "R7_change_fallback": {
+        "unclipped_excess": {
+          "seed_mean": 24.281747625417808,
+          "seed_sd": 0.7177012592906217,
+          "seed_min": 23.346655377847743,
+          "seed_max": 25.331134017672735
+        },
+        "bounded_static_regret": {
+          "seed_mean": 12.523416549048036,
+          "seed_sd": 0.4989659748090543,
+          "seed_min": 11.88313378985499,
+          "seed_max": 13.035140765460447
+        },
+        "bounded_three_switch_regret": {
+          "seed_mean": 12.998934487161709,
+          "seed_sd": 0.4887137052143945,
+          "seed_min": 12.363749630917964,
+          "seed_max": 13.516862356902687
+        },
+        "mixture_nll": {
+          "seed_mean": 1.70528647896045,
+          "seed_sd": 0.010133762912597852,
+          "seed_min": 1.6914306116349718,
+          "seed_max": 1.7205418728751913
+        }
+      },
+      "R8_delayed_fixed_share": {
+        "unclipped_excess": {
+          "seed_mean": 58.02595850170934,
+          "seed_sd": 0.34360696605956986,
+          "seed_min": 57.49951630952136,
+          "seed_max": 58.43910988950467
+        },
+        "bounded_static_regret": {
+          "seed_mean": 42.33389059926821,
+          "seed_sd": 0.10555156772232482,
+          "seed_min": 42.17332017152366,
+          "seed_max": 42.51196084419992
+        },
+        "bounded_three_switch_regret": {
+          "seed_mean": 42.80940853738187,
+          "seed_sd": 0.09724832863996725,
+          "seed_min": 42.653936012586634,
+          "seed_max": 42.981911852333035
+        },
+        "mixture_nll": {
+          "seed_mean": 1.470499705643187,
+          "seed_sd": 0.002817676055826669,
+          "seed_min": 1.4664650760654314,
+          "seed_max": 1.4740192604108906
+        }
+      }
+    }
+  },
+  "delay": 4,
+  "recordings_per_seed": 96,
+  "origins": 240,
+  "noise_sd": 0.45,
+  "fixed_share": {
+    "eta": 0.35,
+    "share": 0.04
+  },
+  "fresh_seeds": [
+    7200,
+    7201,
+    7202,
+    7203,
+    7204,
+    7205,
+    7206,
+    7207
+  ],
+  "runtime": {
+    "wall_seconds": 0.9305604000110179,
+    "process_cpu_seconds": 0.90625
+  }
+}

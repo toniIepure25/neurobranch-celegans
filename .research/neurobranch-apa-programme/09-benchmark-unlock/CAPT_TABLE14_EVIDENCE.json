@@ -1,0 +1,53 @@
+{
+  "schema": "apa-table-14-evidence-1",
+  "publication": "arXiv:2607.23258v3 (18 October 2026)",
+  "table": "Appendix E Table 14",
+  "source": "https://arxiv.org/html/2607.23258v3#A5",
+  "lines": "474–481",
+  "row": "Copper forecasting corr (n=27)",
+  "task": "population calcium-trace forecasting",
+  "dataset": {
+    "deposit": "doi:10.5061/dryad.w9ghx3g4v",
+    "animals": 27,
+    "sessions": 27,
+    "neurons": 3984,
+    "frames_per_session": 1600,
+    "pseudotrials_per_session": 20,
+    "frames_per_pseudotrial": 80,
+    "reported_split_ratio": [
+      0.7,
+      0.15,
+      0.15
+    ],
+    "exact_trial_ids": null
+  },
+  "outcomes": [
+    {
+      "column": "POCO / POYO+",
+      "reported_mean": 0.2161,
+      "reported_sd": 0.107,
+      "pairwise_capt_p": 0.0001843,
+      "architecture": "POCO for forecasting; Appendix B specifies trials truncated to C40/H24",
+      "exact_override": null
+    },
+    {
+      "column": "CalM",
+      "reported_mean": 0.2075,
+      "reported_sd": 0.1142,
+      "pairwise_capt_p": 0.0000729,
+      "architecture": "frozen tokenization/backbone followed by target embedding adaptation for forecasting",
+      "exact_override": null
+    },
+    {
+      "column": "CAPT",
+      "reported_mean": 0.2823,
+      "reported_sd": 0.1298,
+      "architecture": "pretrained Tseng mouse backbone held fixed, with target-session and target-neuron embeddings adapted",
+      "exact_override": null
+    }
+  ],
+  "aggregation_paper": "within-trial per-unit Pearson across prediction frames, then mean across units, trials and sessions; Table 14 displays mean and SD",
+  "exact_export_field": null,
+  "checkpoint_sha256": null,
+  "comparison_status": "Verified published value. Exact Table 14 prediction horizon, effective registry and evaluator field remain unverified."
+}

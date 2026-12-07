@@ -1,0 +1,20 @@
+# Benchmark acquisition sequence
+
+| Owner-provided artifact | Track it unlocks | Acceptance check |
+|---|---|---|
+| CAPT Table 14 metric field plus per-session CSV with trial counts and values | Publication metric audit | Match 27 ordered Copper rows, verify exclusion rules, reproduce mean, SD and pairwise test by the established statistic. |
+| CAPT session/trial registry with normalized trial keys, lengths, checksums and effective config | Track A protocol reconstruction | Verify one approved trial end-to-end from source raw frames to the numbered targets. Compare EMA split resets, normalization fit membership, context alignments, horizon and masks. Reject mismatches before scoring. |
+| CAPT base checkpoint and adapted embedding checkpoint or exact embedding fit recipe | Official-model reproduction and Track A head-to-head | Require source commit, version, byte size, HTTPS source, SHA-256, license and data exposure manifest. Prefer tensor-only export with explicit parameter schema. Confirm dtype, device, memory and CPU-vs-GPU support on the lowest feasible inference fixture. |
+| POCO original session manifest and trained weights | Official original POCO and its TexFilter comparator | Retrieve 40 NeuroPAL Flavell session IDs, per-session frame split/EMA or scaling settings and C48/H16 configs with results and hashes. For a Copper comparison, request the CAPT comparison's separate C40/H24 POCO override. |
+| CalM tokenizer, codebook and backbone/adaptation files | Official CalM and CAPT-table CalM column | Confirm both checkpoints belong to the same tokenization, trace normalization and data release, plus equivalent trial/mask registry and author-approved inference workflow. |
+| Cohort provenance and untouched-animal roster | Independent biological confirmation only | Reconcile trace/data exposure and animal linkage before releasing the prospectively frozen evaluation set. External parity alone does not satisfy this requirement. |
+
+Use the [draft CAPT request](CAPT_AUTHOR_REQUEST.md) and the separate cohort request in the [cohort plan](INDEPENDENT_COHORT_ACQUISITION_PLAN.md). Receive metadata and a compact validation fixture before approving an actual model download. Save author-provided checksums, file sizes, permissions and exact versions to the archive and independently verify them. The scoped approval step concerns any actual large payload or external code execution under the user's constraints. No requests have been sent.
+
+## Draft request to the POCO maintainers
+
+We are aligning an independent forecasting comparison with the published NeuroPAL Flavell POCO and TexFilter results and with the Copper comparison in CAPT Table 14. Could you share the 40 ordered Flavell session identifiers and frame-wise split manifest, the exact C48/H16 normalization, masks and Pearson aggregation, and a small prediction/target fixture with original row labels? Please identify the POCO and TexFilter release configs, checkpoint URIs, sizes, SHA-256 hashes, code and checkpoint terms, pretraining exposure and the minimal inference environment. If the Copper POCO/POYO+ variant was prepared by your team, could you also share its separate trial registry, source revision, effective context and scored horizon, target-session adaptation recipe and session-level export? A pointer to the maintainer of that comparison would also help.
+
+## Draft request to the CalM maintainers
+
+We are reconciling the published CalM result with the CalM comparator in CAPT Table 14. Could you identify the exact CalM source revision and provide the matching tokenizer, codebook and backbone release IDs, artifact URIs, sizes, SHA-256 hashes, permissions and minimum inference environment? For Copper, could you share the ordered trial and session manifest, trace and token scaling, adaptation settings, known pretraining exposures, effective context and horizon, and per-session test output or a small approved numeric fixture that identifies the Pearson field? Those details will let us check the metric without first loading any model.

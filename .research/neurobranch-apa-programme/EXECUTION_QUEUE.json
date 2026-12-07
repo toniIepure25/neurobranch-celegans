@@ -11,20 +11,20 @@
     {
       "id": "R2",
       "state": "executed_partial",
-      "evidence": "CURRENT_PERFORMANCE_MATRIX.json",
-      "remaining": "Full historical probabilistic arrays per legacy fit and autonomous lag/spectral estimates where the historical laws support them."
+      "evidence": "09-benchmark-unlock/CURRENT_AUTHORITATIVE_PERFORMANCE_MATRIX.json",
+      "remaining": "Historical missing law arrays and separately timed fit stages remain unavailable where documented."
     },
     {
       "id": "R3",
       "state": "partial_external_blocker",
-      "evidence": "01-literature/EXTERNAL_REPRODUCTION_REPORT.md",
-      "remaining": "Exact POCO and CAPT/CalM reproduction await checkpoint, data manifest, executable metric protocol and appropriate compute. Training-only exploratory transfer ran."
+      "evidence": "09-benchmark-unlock/EXTERNAL_PROTOCOL_PARITY_MATRIX.json",
+      "remaining": "Track C local sensitivity ran. For A, obtain CAPT effective config, exact Table 14 export field, ordered processed registry and safe licensed checkpoint with provenance. Track B remains a protocol-qualified contextual comparison."
     },
     {
       "id": "R4",
       "state": "executed",
-      "evidence": "02-diagnostics/LOCAL_BASELINE_SELECTION.md",
-      "remaining": "Feature count control done. An untouched animal cohort is required to compare both long-memory banks prospectively."
+      "evidence": "09-benchmark-unlock/FROZEN_BIOLOGICAL_MODEL_CARD.md",
+      "remaining": "Primary untouched comparison is frozen multiscale C192 versus matched C48. Spaced-lag point-only evidence remains descriptive."
     },
     {
       "id": "R5",
@@ -82,9 +82,9 @@
     },
     {
       "id": "R14",
-      "state": "partial_data_blocker",
-      "evidence": "05-transfer/INDEPENDENT_VALIDATION_READINESS.md",
-      "remaining": "An untouched cohort plus owner-confirmed linkage, processing and exposure metadata."
+      "state": "blocked_untouched_cohort",
+      "evidence": "09-benchmark-unlock/INDEPENDENT_COHORT_ACQUISITION_PLAN.md",
+      "remaining": "Appoint an independent custodian and secure a blinded compatible roster targeting 35 analyzable animals. Reconcile processing, time axis, masks, exposure and permission."
     },
     {
       "id": "R15",
@@ -94,9 +94,9 @@
     },
     {
       "id": "PAPERS",
-      "state": "internal_drafts",
-      "evidence": "07-publication/PUBLICATION_READINESS.md",
-      "remaining": "Independent empirical evidence and an identifiable methods contribution."
+      "state": "biological_conditional_go_ml_no_go",
+      "evidence": "09-benchmark-unlock/PUBLICATION_READINESS_DECISION.md",
+      "remaining": "The biological submission gate is positive prospective confirmation. The methods track lacks an established original contribution."
     },
     {
       "id": "APA2-01",
@@ -133,6 +133,56 @@
       "id": "APA2-07",
       "state": "decision_recorded",
       "evidence": "08-distributional-followup/PUBLICATION_CONTRIBUTION_DECISION.md"
+    },
+    {
+      "id": "APA3-FREEZE",
+      "state": "executed_verified",
+      "evidence": "09-benchmark-unlock/FROZEN_BIOLOGICAL_MODEL_REGISTRY.json"
+    },
+    {
+      "id": "APA3-PERFORMANCE",
+      "state": "executed_verified",
+      "evidence": "09-benchmark-unlock/CURRENT_AUTHORITATIVE_PERFORMANCE_MATRIX.json"
+    },
+    {
+      "id": "APA3-CAPT",
+      "state": "publication_verified_protocol_blocked",
+      "evidence": "09-benchmark-unlock/CAPT_TABLE14_EVIDENCE.json"
+    },
+    {
+      "id": "APA3-TRANSFER",
+      "state": "executed_local_track_c",
+      "evidence": "09-benchmark-unlock/EXTERNAL_PROTOCOL_PARITY_MATRIX.json"
+    },
+    {
+      "id": "APA3-COHORT",
+      "state": "awaiting_owner_artifacts",
+      "evidence": "09-benchmark-unlock/INDEPENDENT_CONFIRMATION_PROTOCOL.md"
+    },
+    {
+      "id": "APA3-DISTRIBUTION",
+      "state": "executed_no_original_theorem_established",
+      "evidence": "09-benchmark-unlock/DISTRIBUTIONAL_NOVELTY_DECISION.md"
+    },
+    {
+      "id": "APA3-NON-GAUSSIAN",
+      "state": "executed",
+      "evidence": "09-benchmark-unlock/NON_GAUSSIAN_SYNTHETIC_RESULTS.md"
+    },
+    {
+      "id": "APA3-ROUTING",
+      "state": "executed",
+      "evidence": "09-benchmark-unlock/REGIME_ADAPTATION_BASELINE_COMPARISON.md"
+    },
+    {
+      "id": "APA3-PUBLICATION",
+      "state": "decision_recorded",
+      "evidence": "09-benchmark-unlock/PUBLICATION_READINESS_DECISION.md"
     }
+  ],
+  "next_owner_actions": [
+    "Acquire untouched compatible animal roster and authorize independent confirmation",
+    "Request CAPT row export and exact processed trial registry, plus versioned checkpoint provenance, licensing and appropriate inference environment",
+    "Request focused POCO and CalM metadata before any large payload"
   ]
 }

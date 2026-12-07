@@ -50,5 +50,6 @@
       "evidence": "06-synthesis/LIMITATIONS.md"
     }
   ],
-  "followup": "08-distributional-followup/UPDATED_SCIENTIFIC_CLAIMS.json"
+  "followup": "08-distributional-followup/UPDATED_SCIENTIFIC_CLAIMS.json",
+  "current": "09-benchmark-unlock/UPDATED_SCIENTIFIC_CLAIMS.json"
 }

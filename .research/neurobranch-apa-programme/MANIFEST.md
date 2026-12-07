@@ -1,9 +1,9 @@
 # NeuroBranch APA archive manifest
 
-Branch `research/adaptive-predictive-abstraction`. Code at `a60b8c2`.
+Branch `research/adaptive-predictive-abstraction`. Code at `068f104`.
 SHA-256 uses exact binary bytes and LF-canonical UTF-8 bytes for text files. The manifest excludes itself.
 
-112 files.
+142 files.
 
 | Artifact | Bytes | SHA-256 |
 |---|---:|---|
@@ -97,11 +97,41 @@ SHA-256 uses exact binary bytes and LF-canonical UTF-8 bytes for text files. The
 | `08-distributional-followup/SYNTHETIC_DISTRIBUTIONAL_VALUE_RESULTS.md` | 2121 | `41be4295ebc0d2e9ee9d0c3db328b7ef3ac9d9ae9239d1809e119f2b921c863f` |
 | `08-distributional-followup/UPDATED_EXTERNAL_COMPARISON_MATRIX.json` | 6382 | `11cc30ea28cf3819af5e5b7eed46fc59910c2f7020899a60eb3d18d769b15582` |
 | `08-distributional-followup/UPDATED_SCIENTIFIC_CLAIMS.json` | 2073 | `a1c9e1940b3bead331d8bdf846707c9a4440b0eb46ff1207c53af4c6ec9dbcf1` |
+| `09-benchmark-unlock/CAPT_AUTHOR_REQUEST.md` | 1749 | `5fef4fcd29f1d9dc92adedaefa5c7423b9cc2434ca3f047d4d8b10e3c7217915` |
+| `09-benchmark-unlock/CAPT_SOURCE_PROTOCOL_AUDIT.md` | 4054 | `eb2dcad3b2bb91b51dac570bfa378cdd8a848187ead3eeaef956a7cf7eeedaed` |
+| `09-benchmark-unlock/CAPT_TABLE14_EVIDENCE.json` | 1801 | `9984df070533cc03573f87d4c4f27bf97403fed51980a79fb92df3e05b9cddaa` |
+| `09-benchmark-unlock/CURRENT_AUTHORITATIVE_PERFORMANCE_MATRIX.json` | 19523 | `28924360583fec6483bf8eb087e75f0896b00866660b624e1d259efa2dda80b1` |
+| `09-benchmark-unlock/DISTRIBUTIONAL_NOVELTY_DECISION.md` | 4033 | `9e59a3cb981bea8f0125e3900c42c966f8c9097ad783b1c665398ebda38022a4` |
+| `09-benchmark-unlock/EXTERNAL_CHECKPOINT_ACQUISITION_PLAN.md` | 4053 | `8f9eee47aaae45f05c3188849517a26b669bd4fa25026201a9842ddeba854d53` |
+| `09-benchmark-unlock/EXTERNAL_PROTOCOL_PARITY_MATRIX.json` | 3009 | `a68387a76c6a19eac9c2d8d1b70b7f155bbe0eb3d8001c750fa1bf1e5cd8485c` |
+| `09-benchmark-unlock/FROZEN_BIOLOGICAL_MODEL_CARD.md` | 3271 | `0aacd3b4b81942ccca94d0bc4a4a9bdff78dd662aaa5ee6190253e9bd1bd6af2` |
+| `09-benchmark-unlock/FROZEN_BIOLOGICAL_MODEL_REGISTRY.json` | 8053 | `77ef7ae68bc4edfbc78d0e3ea3a749f8736fa4066642d4e318ae48642dc0f68a` |
+| `09-benchmark-unlock/INDEPENDENT_COHORT_ACQUISITION_PLAN.md` | 3468 | `23a3be51a1194cf34fe3af0770ccc343528fbcc70a0ba5d5f8a7b33badc9126b` |
+| `09-benchmark-unlock/INDEPENDENT_CONFIRMATION_PROTOCOL.md` | 3849 | `ffad46863d2c44b98e090a5cb985eb5c654878c8fba42b7aa414e62abb116298` |
+| `09-benchmark-unlock/NON_GAUSSIAN_SYNTHETIC_RESULTS.md` | 4426 | `302f68aae79ebdb9e8f0d1451f80248476a48bd5e82516dce26ff95f7912a45d` |
+| `09-benchmark-unlock/POWER_AND_PRECISION_ANALYSIS.md` | 1356 | `51862fa6976bb876c837bf0e852001818935707a5e1cc8a387fc8ae7f299fff1` |
+| `09-benchmark-unlock/PUBLICATION_READINESS_DECISION.md` | 4078 | `65b8913a2b23997547ea651bb506bff73ef64ae9d31e74dc7bf9e128cacd9cc2` |
+| `09-benchmark-unlock/raw/capt_pinned_source.json` | 36245 | `31089d658b0fdd950d315ade8f48df071b246615070b86898f22df6a6a3d709b` |
+| `09-benchmark-unlock/raw/frozen_copper_c192.npz` | 14823 | `3e05c28221ddc0e1d022da3b1c05d65cf68e54c71231b03ff557658c46b29fcb` |
+| `09-benchmark-unlock/raw/frozen_replay.json` | 8468 | `9e1dfaa142d04e7308490d5628ecdd329e1183ed61e28898db9e79a47080eafe` |
+| `09-benchmark-unlock/raw/frozen_replay_predictions.npz` | 7960897 | `7623839baa439d3899b23727ea32ef3ca1b85141409f2267e72fe7e879c42299` |
+| `09-benchmark-unlock/raw/non_gaussian/non_gaussian.json` | 244060 | `6c05d8fa81f3920a61f5001d76ec751b1d4ac58ac2b2580b9b5472e0a5d374a8` |
+| `09-benchmark-unlock/raw/non_gaussian/non_gaussian_arrays.npz` | 2117751 | `01c7434a3beb45a58d8cbe8935998344ff83cc4c39080ee39cb77423671f9e5d` |
+| `09-benchmark-unlock/raw/non_gaussian/pod_hashes.json` | 645 | `c1ad706fda7ccc09b22826c539a686f7e88ec521901227df3fbf7fd91ce9203b` |
+| `09-benchmark-unlock/raw/online/routing_baselines.json` | 28343 | `e0cbbcff0f29a4d9232ba98137dd2a1afce1c379a63b556807ee97b3294ced84` |
+| `09-benchmark-unlock/raw/online/routing_seed_recording_metrics.npz` | 721920 | `4eed11e95578e15cefd68a52c3f4ce287452bb727354a2da57669a82014e77d9` |
+| `09-benchmark-unlock/raw/power_analysis.json` | 1573 | `ed579075092a795083e3c6ff75b4a37d579e737a388cda86dee96702721d0d94` |
+| `09-benchmark-unlock/raw/track_c/track_c.json` | 17198 | `2e5696eac8559d013ca273251735a050a57a3abccad70965880f7b365ed5fe20` |
+| `09-benchmark-unlock/raw/track_c/track_c_arrays.npz` | 4724658 | `d7417b1f1d38a2d17b2ad7691ad2aa1ef4c55d4f429c22f97a3ae8899a289c47` |
+| `09-benchmark-unlock/raw/unlock_verification.json` | 69259 | `950604f3ed797540a51a27ea068548ae438248a81ac1c5a24d6c72fd0d7b9633` |
+| `09-benchmark-unlock/REGIME_ADAPTATION_BASELINE_COMPARISON.md` | 3293 | `904a8ba9cb8a8cef1db7d4a71c5e171140971f52e9fda669314592d277ff7ba2` |
+| `09-benchmark-unlock/UPDATED_SCIENTIFIC_CLAIMS.json` | 4803 | `8bd6f512166834f67223da808ac87c59057111c9f3e2637addef4f28715ec500` |
 | `CONTEXT_MAP.md` | 950 | `0c68238605cfbb1dffd0efe96bb41d8a5ca01929a6a76b05a7a85a58933dedbc` |
 | `CURRENT_PERFORMANCE_MATRIX.json` | 920427 | `b23a1cdf1e9ebd4d5f460a459b4c0fd7c0e520b1d75aa1878fdc695c32f14b86` |
 | `DECISION_LEDGER.jsonl` | 1629 | `b81c0732eaef868ced4321e32c61562fb77c290367a2a2acdd4973482e150420` |
-| `EVIDENCE_LEDGER.jsonl` | 4573 | `0d00202a2c784110f683e759eab36a082dd5987c3a320610fd7f03f89b9167a5` |
-| `EXECUTION_QUEUE.json` | 5334 | `ffe145e3b3707a1a0862dfdd95ef3cf30486cba34406e9f1e81e31bef888a575` |
+| `EVIDENCE_LEDGER.jsonl` | 7293 | `e22be91e7b39cdb0099fd99b253ac7345fc5067f0c5f1968070c6ddf57c24ed5` |
+| `EXECUTION_QUEUE.json` | 7403 | `a73e2f1cab4cbef1f0410dca2b1858610e0c21b38e8b9979ba131404c5e4cd7d` |
+| `EXPERIMENT_PROTOCOLS/APA_BENCHMARK_UNLOCK_01.md` | 3034 | `e7351197c4cfc84d2f5aed086c0a52731f5137782fe10081816fa747cd6692a7` |
 | `EXPERIMENT_PROTOCOLS/APA_COPPER_01.md` | 3613 | `5dca6d00dbe380c650cab062e93fcea0751d6e4c2b97385f55f50c419a7c0a0c` |
 | `EXPERIMENT_PROTOCOLS/APA_COPPER_LAWS_01.md` | 2718 | `660d7ccd66c1c53f56db4d937a8da424be1ff2e17d8d1ddb5e3fdde612207d28` |
 | `EXPERIMENT_PROTOCOLS/APA_COPPER_LAWS_02.md` | 1078 | `404bfea01fce92c5602ea9a3756b43d8198c8b5e1242bdacd40d6a6807a43e4d` |
@@ -109,13 +139,13 @@ SHA-256 uses exact binary bytes and LF-canonical UTF-8 bytes for text files. The
 | `EXPERIMENT_PROTOCOLS/APA_DISTRIBUTIONAL_FOLLOWUP_01.md` | 4772 | `e28af88843e1a6a3d66dcd4ab6b9e74948307eb3c5a919f6b9516027101ff5a3` |
 | `EXPERIMENT_PROTOCOLS/APA_SYNTHETIC_01.json` | 1422 | `07cc94388f85c304694c3aeb218bf4a5f66aabd0de1cbda8c001423c824b2a0a` |
 | `EXPERIMENT_PROTOCOLS/APA_SYNTHETIC_ACQUISITION_01.json` | 1507 | `f6b43c3d92e8b4f876731bac4dd400467870b2e12c7550f831c6ccb6ca412eb0` |
-| `HANDOFF_CURRENT.md` | 2230 | `95c3c912018c1708fa24bb1a05bc927a3fc689c5aa26464b9b15ea06446e1b03` |
+| `HANDOFF_CURRENT.md` | 2838 | `b8b27390ddfea51db9b4e2bbc4a276467682c4accec351ebb04211bda98b52ba` |
 | `MASTER_RESEARCH_PLAN.md` | 2319 | `733a330a4b3c6edaf1786747b841bc532adb84c3b469bf19395da597ac137d27` |
 | `MODEL_PERFORMANCE_MATRIX.json` | 68506 | `d1d56664e4feb6a2d7807e5a0b18fe06ba3a4179c4b8a8c1bfca4c21cc739217` |
-| `REPRODUCIBILITY_REGISTRY.json` | 6133 | `aff9df5ea3f6aa1edf04f63a91436ad1294181a15d05157422d6286c79ef97b8` |
-| `RESEARCH_INDEX.md` | 1511 | `a2ecca367f76de64b5ee27883edaf55693601b766b9f5982543053409d567184` |
+| `REPRODUCIBILITY_REGISTRY.json` | 10014 | `d46b05b581ec06c0b3b50a475fb39be917982d076742524e9b1f58986da05e2c` |
+| `RESEARCH_INDEX.md` | 1934 | `7fdc19a9709364b8df77a51ef1ee74e31435a9721e74e318e9893ce692df7a7e` |
 | `RESEARCH_QUESTIONS_AND_HYPOTHESES.md` | 1654 | `6d9ef61ed61448fb9505cde4dab9a1c39df754d608a0298749f49135778d3511` |
-| `RESEARCH_STATE.md` | 1112 | `391ae763e1ed8bd4f2e81c339441ad88e93b1a6677c73d56f5bf2807913dae92` |
-| `RESOURCE_LEDGER.jsonl` | 2948 | `9f992490a5e5eed203b8359609a6928e4317aec5c85a1de2957806d053458302` |
-| `SCIENTIFIC_CLAIMS.json` | 2211 | `213d46a59098e9cd631bade629e7cf968f71da6da60d175d6c8b2241527e932d` |
-| `SUPERSESSION_LEDGER.jsonl` | 3238 | `0a7f7fa89dac983401d0770704bfa78eb091d45716a59fe7acb56af08ab604d5` |
+| `RESEARCH_STATE.md` | 1842 | `7b51211cecab6dcb15dccf3d08cb32f5502d06a8d94613009bc99e0aae04bb3d` |
+| `RESOURCE_LEDGER.jsonl` | 4479 | `01ebc6c9e8d8ff81fd318a55ec28bcf0d8af0ca910c9ce622ddd8010723cf94e` |
+| `SCIENTIFIC_CLAIMS.json` | 2278 | `7cc945f772084c73a04886dbd85c07d05500dc1593e0593069b3b6508805d454` |
+| `SUPERSESSION_LEDGER.jsonl` | 4721 | `d777b77103133636669183cfa5b457e043b9a67f6e509dafdf3e7a6cb9474122` |

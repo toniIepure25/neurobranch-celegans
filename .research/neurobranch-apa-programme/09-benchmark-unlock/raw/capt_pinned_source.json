@@ -1,0 +1,1983 @@
+{
+  "pinned_source_commit": "bd67a808edcb7e3b5efecbcdd48e6ffb97f7725c",
+  "actual_head": "bd67a808edcb7e3b5efecbcdd48e6ffb97f7725c",
+  "github_spdx_license_field": null,
+  "public_release_tags": [],
+  "tree_truncated": false,
+  "matching_licence_weight_npz_or_copper_paths": [],
+  "requested_paths_not_in_tree": [
+    "README.md"
+  ],
+  "forecasting_tree": [
+    "src/capt_hydra/forecasting/__init__.py",
+    "src/capt_hydra/forecasting/checkpoint.py",
+    "src/capt_hydra/forecasting/ema.py",
+    "src/capt_hydra/forecasting/entrypoint.py",
+    "src/capt_hydra/forecasting/losses.py",
+    "src/capt_hydra/forecasting/ops.py",
+    "src/capt_hydra/forecasting/trainer.py",
+    "src/capt_hydra/forecasting/utils.py"
+  ],
+  "sources": {
+    "configs/stage/finetune.yaml": {
+      "url": "https://raw.githubusercontent.com/TSuXinH/CAPT/bd67a808edcb7e3b5efecbcdd48e6ffb97f7725c/configs/stage/finetune.yaml",
+      "sha256": "4a7e88b18edb049314b31d9d00da7bc5b02e795dc978a2af9ca554b140f3c694",
+      "lines": 96,
+      "anchors": [
+        {
+          "line": 6,
+          "topics": []
+        },
+        {
+          "line": 12,
+          "topics": [
+            "registry_json_heldout"
+          ]
+        },
+        {
+          "line": 15,
+          "topics": []
+        },
+        {
+          "line": 17,
+          "topics": [
+            "epochs"
+          ]
+        },
+        {
+          "line": 36,
+          "topics": []
+        },
+        {
+          "line": 49,
+          "topics": []
+        },
+        {
+          "line": 52,
+          "topics": [
+            "patch_len"
+          ]
+        },
+        {
+          "line": 53,
+          "topics": [
+            "context_len"
+          ]
+        },
+        {
+          "line": 57,
+          "topics": [
+            "loss_type"
+          ]
+        },
+        {
+          "line": 72,
+          "topics": [
+            "d_model"
+          ]
+        },
+        {
+          "line": 73,
+          "topics": [
+            "n_heads"
+          ]
+        },
+        {
+          "line": 74,
+          "topics": [
+            "n_layers"
+          ]
+        },
+        {
+          "line": 75,
+          "topics": [
+            "d_ff"
+          ]
+        },
+        {
+          "line": 83,
+          "topics": [
+            "train_mode"
+          ]
+        },
+        {
+          "line": 84,
+          "topics": []
+        },
+        {
+          "line": 85,
+          "topics": []
+        },
+        {
+          "line": 87,
+          "topics": [
+            "ema",
+            "weights"
+          ]
+        },
+        {
+          "line": 88,
+          "topics": [
+            "ema"
+          ]
+        },
+        {
+          "line": 89,
+          "topics": [
+            "ema"
+          ]
+        },
+        {
+          "line": 90,
+          "topics": [
+            "ema"
+          ]
+        },
+        {
+          "line": 91,
+          "topics": [
+            "ema",
+            "weights"
+          ]
+        },
+        {
+          "line": 92,
+          "topics": [
+            "ema",
+            "weights"
+          ]
+        },
+        {
+          "line": 93,
+          "topics": [
+            "ema",
+            "weights"
+          ]
+        }
+      ]
+    },
+    "configs/stage/pretrain.yaml": {
+      "url": "https://raw.githubusercontent.com/TSuXinH/CAPT/bd67a808edcb7e3b5efecbcdd48e6ffb97f7725c/configs/stage/pretrain.yaml",
+      "sha256": "957836016d36ea9e43e7a768a5a2315c80380b69edddd5f35e14d15515684ff7",
+      "lines": 96,
+      "anchors": [
+        {
+          "line": 6,
+          "topics": []
+        },
+        {
+          "line": 12,
+          "topics": [
+            "registry_json_heldout"
+          ]
+        },
+        {
+          "line": 15,
+          "topics": []
+        },
+        {
+          "line": 17,
+          "topics": [
+            "epochs"
+          ]
+        },
+        {
+          "line": 36,
+          "topics": []
+        },
+        {
+          "line": 49,
+          "topics": []
+        },
+        {
+          "line": 52,
+          "topics": [
+            "patch_len"
+          ]
+        },
+        {
+          "line": 53,
+          "topics": [
+            "context_len"
+          ]
+        },
+        {
+          "line": 57,
+          "topics": [
+            "loss_type"
+          ]
+        },
+        {
+          "line": 72,
+          "topics": [
+            "d_model"
+          ]
+        },
+        {
+          "line": 73,
+          "topics": [
+            "n_heads"
+          ]
+        },
+        {
+          "line": 74,
+          "topics": [
+            "n_layers"
+          ]
+        },
+        {
+          "line": 75,
+          "topics": [
+            "d_ff"
+          ]
+        },
+        {
+          "line": 83,
+          "topics": [
+            "train_mode"
+          ]
+        },
+        {
+          "line": 84,
+          "topics": []
+        },
+        {
+          "line": 85,
+          "topics": []
+        },
+        {
+          "line": 87,
+          "topics": [
+            "ema",
+            "weights"
+          ]
+        },
+        {
+          "line": 88,
+          "topics": [
+            "ema"
+          ]
+        },
+        {
+          "line": 89,
+          "topics": [
+            "ema"
+          ]
+        },
+        {
+          "line": 90,
+          "topics": [
+            "ema"
+          ]
+        },
+        {
+          "line": 91,
+          "topics": [
+            "ema",
+            "weights"
+          ]
+        },
+        {
+          "line": 92,
+          "topics": [
+            "ema",
+            "weights"
+          ]
+        },
+        {
+          "line": 93,
+          "topics": [
+            "ema",
+            "weights"
+          ]
+        }
+      ]
+    },
+    "src/capt_hydra/data/continuous.py": {
+      "url": "https://raw.githubusercontent.com/TSuXinH/CAPT/bd67a808edcb7e3b5efecbcdd48e6ffb97f7725c/src/capt_hydra/data/continuous.py",
+      "sha256": "4267748544e6226dbbebb77015dff5217f16b1b8ae74019b85d987193a271c56",
+      "lines": 624,
+      "anchors": [
+        {
+          "line": 18,
+          "topics": [
+            "padded_x"
+          ]
+        },
+        {
+          "line": 20,
+          "topics": [
+            "trial_ids"
+          ]
+        },
+        {
+          "line": 25,
+          "topics": [
+            "trial_ids"
+          ]
+        },
+        {
+          "line": 45,
+          "topics": [
+            "trial_ids"
+          ]
+        },
+        {
+          "line": 46,
+          "topics": [
+            "trial_ids"
+          ]
+        },
+        {
+          "line": 49,
+          "topics": [
+            "trial_ids"
+          ]
+        },
+        {
+          "line": 55,
+          "topics": []
+        },
+        {
+          "line": 98,
+          "topics": [
+            "trial_ids"
+          ]
+        },
+        {
+          "line": 99,
+          "topics": [
+            "trial_ids"
+          ]
+        },
+        {
+          "line": 115,
+          "topics": []
+        },
+        {
+          "line": 166,
+          "topics": []
+        },
+        {
+          "line": 172,
+          "topics": []
+        },
+        {
+          "line": 183,
+          "topics": []
+        },
+        {
+          "line": 190,
+          "topics": [
+            "registry"
+          ]
+        },
+        {
+          "line": 193,
+          "topics": [
+            "registry"
+          ]
+        },
+        {
+          "line": 198,
+          "topics": [
+            "registry"
+          ]
+        },
+        {
+          "line": 248,
+          "topics": []
+        },
+        {
+          "line": 257,
+          "topics": []
+        },
+        {
+          "line": 263,
+          "topics": []
+        },
+        {
+          "line": 270,
+          "topics": [
+            "padded_x"
+          ]
+        },
+        {
+          "line": 279,
+          "topics": [
+            "padded_x"
+          ]
+        },
+        {
+          "line": 281,
+          "topics": [
+            "padded_x"
+          ]
+        },
+        {
+          "line": 304,
+          "topics": []
+        },
+        {
+          "line": 320,
+          "topics": []
+        },
+        {
+          "line": 327,
+          "topics": []
+        },
+        {
+          "line": 334,
+          "topics": []
+        },
+        {
+          "line": 411,
+          "topics": []
+        },
+        {
+          "line": 425,
+          "topics": []
+        },
+        {
+          "line": 466,
+          "topics": []
+        },
+        {
+          "line": 483,
+          "topics": []
+        },
+        {
+          "line": 493,
+          "topics": []
+        },
+        {
+          "line": 494,
+          "topics": []
+        },
+        {
+          "line": 501,
+          "topics": []
+        },
+        {
+          "line": 560,
+          "topics": []
+        },
+        {
+          "line": 562,
+          "topics": []
+        }
+      ]
+    },
+    "src/capt_hydra/forecasting/__init__.py": {
+      "url": "https://raw.githubusercontent.com/TSuXinH/CAPT/bd67a808edcb7e3b5efecbcdd48e6ffb97f7725c/src/capt_hydra/forecasting/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "lines": 0,
+      "anchors": []
+    },
+    "src/capt_hydra/forecasting/checkpoint.py": {
+      "url": "https://raw.githubusercontent.com/TSuXinH/CAPT/bd67a808edcb7e3b5efecbcdd48e6ffb97f7725c/src/capt_hydra/forecasting/checkpoint.py",
+      "sha256": "c52698ebf53900ed2e8bdf26b873eb269c429a957408143c7a23387a07b088af",
+      "lines": 132,
+      "anchors": [
+        {
+          "line": 6,
+          "topics": [
+            "ema"
+          ]
+        },
+        {
+          "line": 14,
+          "topics": []
+        },
+        {
+          "line": 81,
+          "topics": [
+            "ema"
+          ]
+        },
+        {
+          "line": 85,
+          "topics": [
+            "ema"
+          ]
+        },
+        {
+          "line": 89,
+          "topics": [
+            "ema"
+          ]
+        },
+        {
+          "line": 92,
+          "topics": [
+            "ema"
+          ]
+        },
+        {
+          "line": 93,
+          "topics": [
+            "ema"
+          ]
+        },
+        {
+          "line": 94,
+          "topics": [
+            "ema"
+          ]
+        },
+        {
+          "line": 104,
+          "topics": [
+            "corr_24"
+          ]
+        },
+        {
+          "line": 106,
+          "topics": [
+            "ema"
+          ]
+        },
+        {
+          "line": 110,
+          "topics": [
+            "ema"
+          ]
+        },
+        {
+          "line": 112,
+          "topics": [
+            "ema"
+          ]
+        },
+        {
+          "line": 119,
+          "topics": [
+            "ema"
+          ]
+        },
+        {
+          "line": 122,
+          "topics": [
+            "corr_24"
+          ]
+        },
+        {
+          "line": 125,
+          "topics": [
+            "ema"
+          ]
+        },
+        {
+          "line": 126,
+          "topics": [
+            "checkpoint",
+            "ema"
+          ]
+        },
+        {
+          "line": 127,
+          "topics": [
+            "ema"
+          ]
+        },
+        {
+          "line": 128,
+          "topics": [
+            "ema",
+            "weights"
+          ]
+        },
+        {
+          "line": 129,
+          "topics": [
+            "ema"
+          ]
+        }
+      ]
+    },
+    "src/capt_hydra/forecasting/ema.py": {
+      "url": "https://raw.githubusercontent.com/TSuXinH/CAPT/bd67a808edcb7e3b5efecbcdd48e6ffb97f7725c/src/capt_hydra/forecasting/ema.py",
+      "sha256": "66a57438279a4de18322343284decd30b57b4fca4c8c7ba5ed22d3cd934e5e03",
+      "lines": 56,
+      "anchors": [
+        {
+          "line": 7,
+          "topics": [
+            "ema"
+          ]
+        },
+        {
+          "line": 10,
+          "topics": [
+            "ema"
+          ]
+        },
+        {
+          "line": 21,
+          "topics": [
+            "ema",
+            "weights"
+          ]
+        },
+        {
+          "line": 31,
+          "topics": [
+            "checkpoint",
+            "weights"
+          ]
+        },
+        {
+          "line": 32,
+          "topics": [
+            "ema"
+          ]
+        }
+      ]
+    },
+    "src/capt_hydra/forecasting/entrypoint.py": {
+      "url": "https://raw.githubusercontent.com/TSuXinH/CAPT/bd67a808edcb7e3b5efecbcdd48e6ffb97f7725c/src/capt_hydra/forecasting/entrypoint.py",
+      "sha256": "32cffca1df9a48675ca1c71771fd05968825d2009cfe5f5143ee458ba7e70387",
+      "lines": 374,
+      "anchors": [
+        {
+          "line": 8,
+          "topics": [
+            "ema"
+          ]
+        },
+        {
+          "line": 19,
+          "topics": []
+        },
+        {
+          "line": 20,
+          "topics": []
+        },
+        {
+          "line": 21,
+          "topics": []
+        },
+        {
+          "line": 22,
+          "topics": []
+        },
+        {
+          "line": 23,
+          "topics": []
+        },
+        {
+          "line": 24,
+          "topics": [
+            "registry_json"
+          ]
+        },
+        {
+          "line": 25,
+          "topics": []
+        },
+        {
+          "line": 26,
+          "topics": [
+            "registry_json_heldout"
+          ]
+        },
+        {
+          "line": 27,
+          "topics": [
+            "registry"
+          ]
+        },
+        {
+          "line": 28,
+          "topics": [
+            "cuda",
+            "device"
+          ]
+        },
+        {
+          "line": 29,
+          "topics": []
+        },
+        {
+          "line": 30,
+          "topics": [
+            "epochs"
+          ]
+        },
+        {
+          "line": 31,
+          "topics": [
+            "epochs"
+          ]
+        },
+        {
+          "line": 32,
+          "topics": []
+        },
+        {
+          "line": 33,
+          "topics": []
+        },
+        {
+          "line": 34,
+          "topics": []
+        },
+        {
+          "line": 36,
+          "topics": [
+            "ddp"
+          ]
+        },
+        {
+          "line": 38,
+          "topics": [
+            "ddp"
+          ]
+        },
+        {
+          "line": 39,
+          "topics": [
+            "ddp"
+          ]
+        },
+        {
+          "line": 40,
+          "topics": [
+            "ddp"
+          ]
+        },
+        {
+          "line": 41,
+          "topics": []
+        },
+        {
+          "line": 42,
+          "topics": [
+            "ddp"
+          ]
+        },
+        {
+          "line": 43,
+          "topics": [
+            "cuda"
+          ]
+        },
+        {
+          "line": 44,
+          "topics": []
+        },
+        {
+          "line": 45,
+          "topics": [
+            "cuda"
+          ]
+        },
+        {
+          "line": 46,
+          "topics": [
+            "ddp"
+          ]
+        },
+        {
+          "line": 47,
+          "topics": [
+            "ddp"
+          ]
+        },
+        {
+          "line": 48,
+          "topics": []
+        },
+        {
+          "line": 49,
+          "topics": []
+        },
+        {
+          "line": 50,
+          "topics": []
+        },
+        {
+          "line": 51,
+          "topics": []
+        },
+        {
+          "line": 52,
+          "topics": []
+        },
+        {
+          "line": 53,
+          "topics": []
+        },
+        {
+          "line": 54,
+          "topics": []
+        },
+        {
+          "line": 55,
+          "topics": []
+        },
+        {
+          "line": 56,
+          "topics": []
+        },
+        {
+          "line": 57,
+          "topics": []
+        },
+        {
+          "line": 58,
+          "topics": []
+        },
+        {
+          "line": 59,
+          "topics": []
+        },
+        {
+          "line": 60,
+          "topics": []
+        },
+        {
+          "line": 61,
+          "topics": []
+        },
+        {
+          "line": 62,
+          "topics": []
+        },
+        {
+          "line": 63,
+          "topics": []
+        },
+        {
+          "line": 64,
+          "topics": []
+        },
+        {
+          "line": 65,
+          "topics": [
+            "ddp"
+          ]
+        },
+        {
+          "line": 66,
+          "topics": []
+        },
+        {
+          "line": 67,
+          "topics": [
+            "patch_len"
+          ]
+        },
+        {
+          "line": 68,
+          "topics": [
+            "context_len"
+          ]
+        },
+        {
+          "line": 69,
+          "topics": []
+        },
+        {
+          "line": 70,
+          "topics": []
+        },
+        {
+          "line": 71,
+          "topics": []
+        },
+        {
+          "line": 72,
+          "topics": [
+            "rollout"
+          ]
+        },
+        {
+          "line": 73,
+          "topics": []
+        },
+        {
+          "line": 74,
+          "topics": [
+            "loss_type"
+          ]
+        },
+        {
+          "line": 75,
+          "topics": []
+        },
+        {
+          "line": 76,
+          "topics": []
+        },
+        {
+          "line": 77,
+          "topics": []
+        },
+        {
+          "line": 78,
+          "topics": []
+        },
+        {
+          "line": 79,
+          "topics": []
+        },
+        {
+          "line": 80,
+          "topics": []
+        },
+        {
+          "line": 81,
+          "topics": []
+        },
+        {
+          "line": 82,
+          "topics": [
+            "rollout"
+          ]
+        },
+        {
+          "line": 83,
+          "topics": []
+        },
+        {
+          "line": 84,
+          "topics": []
+        },
+        {
+          "line": 85,
+          "topics": []
+        },
+        {
+          "line": 86,
+          "topics": []
+        },
+        {
+          "line": 87,
+          "topics": []
+        },
+        {
+          "line": 88,
+          "topics": []
+        },
+        {
+          "line": 89,
+          "topics": []
+        },
+        {
+          "line": 90,
+          "topics": [
+            "d_model"
+          ]
+        },
+        {
+          "line": 91,
+          "topics": [
+            "n_heads"
+          ]
+        }
+      ]
+    },
+    "src/capt_hydra/forecasting/losses.py": {
+      "url": "https://raw.githubusercontent.com/TSuXinH/CAPT/bd67a808edcb7e3b5efecbcdd48e6ffb97f7725c/src/capt_hydra/forecasting/losses.py",
+      "sha256": "5e870c60a8f18fa73b48f0791ad6e9018d825154419b5c4180428687049a7e49",
+      "lines": 137,
+      "anchors": [
+        {
+          "line": 70,
+          "topics": [
+            "loss_type"
+          ]
+        },
+        {
+          "line": 125,
+          "topics": [
+            "corr"
+          ]
+        },
+        {
+          "line": 132,
+          "topics": []
+        },
+        {
+          "line": 134,
+          "topics": [
+            "corr"
+          ]
+        }
+      ]
+    },
+    "src/capt_hydra/forecasting/ops.py": {
+      "url": "https://raw.githubusercontent.com/TSuXinH/CAPT/bd67a808edcb7e3b5efecbcdd48e6ffb97f7725c/src/capt_hydra/forecasting/ops.py",
+      "sha256": "6e50b34bfb8496178fa6f26db9188afec77511840e4e1a01cb641087169bc0b9",
+      "lines": 738,
+      "anchors": [
+        {
+          "line": 8,
+          "topics": [
+            "ema"
+          ]
+        },
+        {
+          "line": 21,
+          "topics": [
+            "loss_type"
+          ]
+        },
+        {
+          "line": 97,
+          "topics": [
+            "patch_len"
+          ]
+        },
+        {
+          "line": 159,
+          "topics": [
+            "loss_type"
+          ]
+        },
+        {
+          "line": 174,
+          "topics": [
+            "patch_len"
+          ]
+        },
+        {
+          "line": 188,
+          "topics": [
+            "ema",
+            "rollout"
+          ]
+        },
+        {
+          "line": 210,
+          "topics": [
+            "patch_len"
+          ]
+        },
+        {
+          "line": 216,
+          "topics": [
+            "patch_len"
+          ]
+        },
+        {
+          "line": 354,
+          "topics": [
+            "context_len"
+          ]
+        },
+        {
+          "line": 376,
+          "topics": [
+            "trial_ids"
+          ]
+        },
+        {
+          "line": 382,
+          "topics": [
+            "corr_24"
+          ]
+        },
+        {
+          "line": 388,
+          "topics": [
+            "corr_24"
+          ]
+        },
+        {
+          "line": 391,
+          "topics": [
+            "corr_24"
+          ]
+        },
+        {
+          "line": 408,
+          "topics": [
+            "patch_len"
+          ]
+        },
+        {
+          "line": 411,
+          "topics": [
+            "align_history_len",
+            "context_len",
+            "patch_len"
+          ]
+        },
+        {
+          "line": 420,
+          "topics": []
+        },
+        {
+          "line": 427,
+          "topics": []
+        },
+        {
+          "line": 431,
+          "topics": [
+            "corr"
+          ]
+        },
+        {
+          "line": 432,
+          "topics": [
+            "corr",
+            "corr_24"
+          ]
+        },
+        {
+          "line": 453,
+          "topics": [
+            "corr_24"
+          ]
+        },
+        {
+          "line": 458,
+          "topics": [
+            "corr_24"
+          ]
+        },
+        {
+          "line": 460,
+          "topics": [
+            "trial_ids"
+          ]
+        },
+        {
+          "line": 471,
+          "topics": [
+            "corr_24"
+          ]
+        },
+        {
+          "line": 472,
+          "topics": [
+            "corr_24"
+          ]
+        },
+        {
+          "line": 473,
+          "topics": [
+            "corr_24"
+          ]
+        },
+        {
+          "line": 479,
+          "topics": [
+            "corr_24"
+          ]
+        },
+        {
+          "line": 483,
+          "topics": [
+            "corr_24"
+          ]
+        },
+        {
+          "line": 487,
+          "topics": [
+            "corr_24"
+          ]
+        },
+        {
+          "line": 491,
+          "topics": [
+            "corr_24"
+          ]
+        },
+        {
+          "line": 506,
+          "topics": [
+            "corr_24"
+          ]
+        },
+        {
+          "line": 507,
+          "topics": [
+            "corr_24"
+          ]
+        },
+        {
+          "line": 520,
+          "topics": [
+            "corr_24"
+          ]
+        },
+        {
+          "line": 521,
+          "topics": [
+            "corr_24"
+          ]
+        },
+        {
+          "line": 529,
+          "topics": [
+            "corr_24"
+          ]
+        },
+        {
+          "line": 530,
+          "topics": [
+            "corr_24"
+          ]
+        },
+        {
+          "line": 537,
+          "topics": [
+            "corr_24"
+          ]
+        },
+        {
+          "line": 540,
+          "topics": [
+            "corr_24"
+          ]
+        },
+        {
+          "line": 551,
+          "topics": [
+            "corr_24"
+          ]
+        },
+        {
+          "line": 553,
+          "topics": [
+            "corr_24"
+          ]
+        },
+        {
+          "line": 560,
+          "topics": [
+            "corr_24"
+          ]
+        },
+        {
+          "line": 562,
+          "topics": [
+            "corr_24"
+          ]
+        },
+        {
+          "line": 573,
+          "topics": [
+            "corr_24"
+          ]
+        },
+        {
+          "line": 574,
+          "topics": [
+            "corr_24"
+          ]
+        },
+        {
+          "line": 591,
+          "topics": [
+            "trial_ids"
+          ]
+        },
+        {
+          "line": 603,
+          "topics": [
+            "corr",
+            "corr_24"
+          ]
+        },
+        {
+          "line": 616,
+          "topics": [
+            "corr_24"
+          ]
+        },
+        {
+          "line": 621,
+          "topics": [
+            "corr_24"
+          ]
+        },
+        {
+          "line": 624,
+          "topics": [
+            "corr_24"
+          ]
+        },
+        {
+          "line": 628,
+          "topics": [
+            "corr_24"
+          ]
+        },
+        {
+          "line": 631,
+          "topics": [
+            "corr_24"
+          ]
+        },
+        {
+          "line": 638,
+          "topics": [
+            "corr_24"
+          ]
+        },
+        {
+          "line": 642,
+          "topics": [
+            "corr_24"
+          ]
+        },
+        {
+          "line": 646,
+          "topics": [
+            "corr_24"
+          ]
+        },
+        {
+          "line": 648,
+          "topics": [
+            "corr"
+          ]
+        },
+        {
+          "line": 649,
+          "topics": [
+            "corr_24"
+          ]
+        },
+        {
+          "line": 676,
+          "topics": []
+        },
+        {
+          "line": 685,
+          "topics": []
+        },
+        {
+          "line": 690,
+          "topics": []
+        }
+      ]
+    },
+    "src/capt_hydra/forecasting/trainer.py": {
+      "url": "https://raw.githubusercontent.com/TSuXinH/CAPT/bd67a808edcb7e3b5efecbcdd48e6ffb97f7725c/src/capt_hydra/forecasting/trainer.py",
+      "sha256": "8d58ad8796d9959fa19a9fe915831c539acee75c7432a550378d752a72ca5c9f",
+      "lines": 388,
+      "anchors": [
+        {
+          "line": 8,
+          "topics": [
+            "ema"
+          ]
+        },
+        {
+          "line": 32,
+          "topics": []
+        },
+        {
+          "line": 33,
+          "topics": [
+            "ema",
+            "weights"
+          ]
+        },
+        {
+          "line": 45,
+          "topics": []
+        },
+        {
+          "line": 46,
+          "topics": [
+            "ema",
+            "weights"
+          ]
+        },
+        {
+          "line": 67,
+          "topics": []
+        },
+        {
+          "line": 101,
+          "topics": []
+        },
+        {
+          "line": 102,
+          "topics": []
+        },
+        {
+          "line": 140,
+          "topics": [
+            "ema"
+          ]
+        },
+        {
+          "line": 141,
+          "topics": [
+            "corr_24"
+          ]
+        },
+        {
+          "line": 142,
+          "topics": [
+            "rollout"
+          ]
+        },
+        {
+          "line": 198,
+          "topics": [
+            "ema"
+          ]
+        },
+        {
+          "line": 199,
+          "topics": [
+            "ema"
+          ]
+        },
+        {
+          "line": 241,
+          "topics": [
+            "ema"
+          ]
+        },
+        {
+          "line": 242,
+          "topics": [
+            "ema"
+          ]
+        },
+        {
+          "line": 266,
+          "topics": [
+            "context_len",
+            "corr",
+            "rollout"
+          ]
+        },
+        {
+          "line": 286,
+          "topics": [
+            "corr",
+            "corr_24"
+          ]
+        },
+        {
+          "line": 289,
+          "topics": [
+            "corr_24"
+          ]
+        },
+        {
+          "line": 290,
+          "topics": [
+            "corr_24"
+          ]
+        },
+        {
+          "line": 292,
+          "topics": [
+            "checkpoint",
+            "corr_24"
+          ]
+        },
+        {
+          "line": 308,
+          "topics": [
+            "ema",
+            "weights"
+          ]
+        },
+        {
+          "line": 312,
+          "topics": [
+            "ema"
+          ]
+        },
+        {
+          "line": 313,
+          "topics": [
+            "ema"
+          ]
+        },
+        {
+          "line": 316,
+          "topics": [
+            "checkpoint",
+            "corr_24"
+          ]
+        },
+        {
+          "line": 319,
+          "topics": [
+            "ema",
+            "weights"
+          ]
+        },
+        {
+          "line": 324,
+          "topics": [
+            "corr_24",
+            "rollout"
+          ]
+        },
+        {
+          "line": 328,
+          "topics": [
+            "ema",
+            "weights"
+          ]
+        },
+        {
+          "line": 331,
+          "topics": [
+            "ema",
+            "weights"
+          ]
+        },
+        {
+          "line": 353,
+          "topics": [
+            "context_len",
+            "corr",
+            "rollout"
+          ]
+        },
+        {
+          "line": 374,
+          "topics": [
+            "context_len",
+            "corr",
+            "rollout"
+          ]
+        }
+      ]
+    },
+    "src/capt_hydra/forecasting/utils.py": {
+      "url": "https://raw.githubusercontent.com/TSuXinH/CAPT/bd67a808edcb7e3b5efecbcdd48e6ffb97f7725c/src/capt_hydra/forecasting/utils.py",
+      "sha256": "404188726e56675fbc6c03e13d1a0f2cfee2bad79b7509436125f48b94bd05f5",
+      "lines": 371,
+      "anchors": [
+        {
+          "line": 124,
+          "topics": []
+        },
+        {
+          "line": 222,
+          "topics": [
+            "cuda",
+            "ddp",
+            "torchrun"
+          ]
+        },
+        {
+          "line": 250,
+          "topics": []
+        },
+        {
+          "line": 279,
+          "topics": []
+        },
+        {
+          "line": 343,
+          "topics": [
+            "registry_json_heldout"
+          ]
+        }
+      ]
+    },
+    "src/capt_hydra/models/continuous_backbone.py": {
+      "url": "https://raw.githubusercontent.com/TSuXinH/CAPT/bd67a808edcb7e3b5efecbcdd48e6ffb97f7725c/src/capt_hydra/models/continuous_backbone.py",
+      "sha256": "7e50809e975cc49a85b045e038f781d922502e839b272252cfb49226e918129a",
+      "lines": 333,
+      "anchors": [
+        {
+          "line": 9,
+          "topics": []
+        },
+        {
+          "line": 16,
+          "topics": []
+        },
+        {
+          "line": 19,
+          "topics": [
+            "patch_len"
+          ]
+        },
+        {
+          "line": 20,
+          "topics": [
+            "d_model"
+          ]
+        },
+        {
+          "line": 21,
+          "topics": [
+            "n_heads"
+          ]
+        },
+        {
+          "line": 22,
+          "topics": [
+            "n_layers"
+          ]
+        },
+        {
+          "line": 23,
+          "topics": [
+            "d_ff"
+          ]
+        },
+        {
+          "line": 34,
+          "topics": []
+        },
+        {
+          "line": 35,
+          "topics": [
+            "d_model",
+            "n_heads"
+          ]
+        },
+        {
+          "line": 94,
+          "topics": []
+        },
+        {
+          "line": 95,
+          "topics": [
+            "d_model",
+            "n_heads"
+          ]
+        },
+        {
+          "line": 141,
+          "topics": []
+        },
+        {
+          "line": 176,
+          "topics": [
+            "patch_len"
+          ]
+        },
+        {
+          "line": 183,
+          "topics": [
+            "align_history_len",
+            "patch_len"
+          ]
+        },
+        {
+          "line": 185,
+          "topics": [
+            "patch_len"
+          ]
+        },
+        {
+          "line": 192,
+          "topics": []
+        },
+        {
+          "line": 251,
+          "topics": []
+        },
+        {
+          "line": 278,
+          "topics": []
+        }
+      ]
+    },
+    "readme.md": {
+      "url": "https://raw.githubusercontent.com/TSuXinH/CAPT/bd67a808edcb7e3b5efecbcdd48e6ffb97f7725c/readme.md",
+      "sha256": "65b15cf09e7b62aa04709b07d76432565fbbea30d63a1fff878d81ab3f914531",
+      "lines": 325,
+      "anchors": [
+        {
+          "line": 10,
+          "topics": [
+            "checkpoint"
+          ]
+        },
+        {
+          "line": 22,
+          "topics": [
+            "python"
+          ]
+        },
+        {
+          "line": 28,
+          "topics": [
+            "gpu"
+          ]
+        },
+        {
+          "line": 31,
+          "topics": [
+            "torchrun"
+          ]
+        },
+        {
+          "line": 34,
+          "topics": [
+            "gpu"
+          ]
+        },
+        {
+          "line": 37,
+          "topics": [
+            "python"
+          ]
+        },
+        {
+          "line": 40,
+          "topics": [
+            "ddp",
+            "torchrun"
+          ]
+        },
+        {
+          "line": 71,
+          "topics": [
+            "registry"
+          ]
+        },
+        {
+          "line": 73,
+          "topics": [
+            "registry"
+          ]
+        },
+        {
+          "line": 86,
+          "topics": [
+            "registry"
+          ]
+        },
+        {
+          "line": 91,
+          "topics": [
+            "python"
+          ]
+        },
+        {
+          "line": 93,
+          "topics": [
+            "registry",
+            "registry_json"
+          ]
+        },
+        {
+          "line": 97,
+          "topics": [
+            "ddp"
+          ]
+        },
+        {
+          "line": 100,
+          "topics": [
+            "torchrun"
+          ]
+        },
+        {
+          "line": 102,
+          "topics": [
+            "registry",
+            "registry_json"
+          ]
+        },
+        {
+          "line": 109,
+          "topics": [
+            "checkpoint",
+            "rollout"
+          ]
+        },
+        {
+          "line": 118,
+          "topics": [
+            "python"
+          ]
+        },
+        {
+          "line": 120,
+          "topics": [
+            "registry",
+            "registry_json"
+          ]
+        },
+        {
+          "line": 126,
+          "topics": [
+            "checkpoint"
+          ]
+        },
+        {
+          "line": 129,
+          "topics": [
+            "python"
+          ]
+        },
+        {
+          "line": 131,
+          "topics": [
+            "registry",
+            "registry_json"
+          ]
+        },
+        {
+          "line": 132,
+          "topics": [
+            "registry",
+            "registry_json_heldout"
+          ]
+        },
+        {
+          "line": 133,
+          "topics": [
+            "checkpoint",
+            "rollout"
+          ]
+        },
+        {
+          "line": 140,
+          "topics": [
+            "checkpoint",
+            "rollout"
+          ]
+        },
+        {
+          "line": 143,
+          "topics": [
+            "checkpoint"
+          ]
+        },
+        {
+          "line": 147,
+          "topics": [
+            "checkpoint"
+          ]
+        },
+        {
+          "line": 150,
+          "topics": [
+            "python"
+          ]
+        },
+        {
+          "line": 154,
+          "topics": [
+            "registry",
+            "registry_json"
+          ]
+        },
+        {
+          "line": 155,
+          "topics": [
+            "checkpoint",
+            "rollout"
+          ]
+        },
+        {
+          "line": 173,
+          "topics": [
+            "registry_json"
+          ]
+        },
+        {
+          "line": 185,
+          "topics": [
+            "python"
+          ]
+        },
+        {
+          "line": 189,
+          "topics": [
+            "registry",
+            "registry_json"
+          ]
+        },
+        {
+          "line": 190,
+          "topics": [
+            "checkpoint",
+            "rollout"
+          ]
+        },
+        {
+          "line": 192,
+          "topics": [
+            "registry",
+            "registry_json"
+          ]
+        },
+        {
+          "line": 211,
+          "topics": [
+            "python"
+          ]
+        },
+        {
+          "line": 222,
+          "topics": [
+            "python"
+          ]
+        },
+        {
+          "line": 242,
+          "topics": [
+            "checkpoint"
+          ]
+        },
+        {
+          "line": 247,
+          "topics": [
+            "checkpoint",
+            "rollout"
+          ]
+        },
+        {
+          "line": 249,
+          "topics": [
+            "checkpoint",
+            "rollout"
+          ]
+        },
+        {
+          "line": 278,
+          "topics": [
+            "checkpoint"
+          ]
+        },
+        {
+          "line": 289,
+          "topics": [
+            "checkpoint"
+          ]
+        },
+        {
+          "line": 298,
+          "topics": [
+            "python"
+          ]
+        },
+        {
+          "line": 299,
+          "topics": [
+            "python"
+          ]
+        },
+        {
+          "line": 305,
+          "topics": [
+            "python"
+          ]
+        },
+        {
+          "line": 307,
+          "topics": [
+            "registry",
+            "registry_json"
+          ]
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,506 @@
+{
+  "schema": "apa-authoritative-performance-1",
+  "scope": "prior-used exploratory evaluations, separately identified by array",
+  "frozen_model": "FROZEN_BIOLOGICAL_MODEL_REGISTRY.json",
+  "model_records": [
+    {
+      "title": "Frozen C192 deterministic",
+      "context": 192,
+      "horizon": 16,
+      "classes": 23,
+      "eval_animals": 6,
+      "eval_origins": 408,
+      "preprocessing": "Copper 16-animal training-only scaled class averaged raw fluorescence",
+      "aggregation": "equal animal origin counts; v14 deterministic averages and per-origin/class Pearson",
+      "fit_parameters": 320,
+      "training_time_seconds": null,
+      "training_time_note": "Original strict transfer run includes data loading and multiple fits; only combined run time was archived.",
+      "original_all_strict_candidates_job_timing": {
+        "wall_seconds": 1.3976114001125097,
+        "process_cpu_seconds": 1.28125
+      },
+      "inference_wall_seconds_joint_plus_point_batch": 0.02755640004761517,
+      "metrics": {
+        "mse": 0.21269884776099565,
+        "rmse": 0.4611928531113591,
+        "mae": 0.30706620871488954,
+        "relative_mse": 0.799153900863253,
+        "prediction_score": 0.200846099136747,
+        "r2_pooled": 0.7487414157417628,
+        "pearson_within_origin_channel": {
+          "mean": 0.13643657699623626,
+          "defined_count": 9384,
+          "total_count": 9384
+        },
+        "spearman_within_origin_channel": {
+          "mean": 0.13047834862845392,
+          "defined_count": 9384,
+          "total_count": 9384
+        }
+      },
+      "evidence": "raw/frozen_replay.json"
+    },
+    {
+      "title": "Frozen C192 Gaussian",
+      "context": 192,
+      "horizon": 4,
+      "classes": 8,
+      "eval_animals": 6,
+      "eval_origins": 408,
+      "preprocessing": "same strict scaling; variance/correlation calibrated on five separate Copper recordings",
+      "aggregation": "equal-animal metric means, PIT pooled over observed marginals",
+      "fit_scalar_entries_excluding_normalizers": 880,
+      "training_time_seconds": null,
+      "training_time_note": "Historical timing covers all joint arms, not this model fit alone.",
+      "original_all_bio_arms_job_timing": {
+        "wall_seconds": 13.057460499927402,
+        "process_cpu_seconds": 12.84375
+      },
+      "metrics": {
+        "squared_error": 0.08984215446578585,
+        "crps": 0.1411387892075404,
+        "joint_nll": -9.346395683194679,
+        "marginal_nll": -0.026884524517242322,
+        "fair_energy": 1.1132850879234344,
+        "temporal_variogram": 0.04148461933209195,
+        "spatial_variogram": 0.0442861281215489,
+        "spatiotemporal_variogram": 0.04813821462811365,
+        "marginal_90_coverage": 0.9274662990196078,
+        "ellipsoid_90_coverage": 0.877450980392157,
+        "width_90": 0.902956755794691,
+        "pit": 0.48113104915727245
+      },
+      "PIT": {
+        "n": 13056,
+        "mean": 0.48113104915727245,
+        "median": 0.45192351950624166,
+        "fraction_below_0.05": 0.02458639705882353,
+        "fraction_above_0.95": 0.04794730392156863,
+        "ks_statistic": 0.08160612802374267,
+        "ks_p_value_descriptive_only": 4.416584785071159e-76,
+        "null_cdf": "uniform(0,1)",
+        "note": "Dependent overlapping windows invalidate the IID KS p-value; use the statistic as an effect size."
+      },
+      "per_animal": {
+        "2023-07-27-08": {
+          "squared_error": 0.049429839007694626,
+          "crps": 0.11207543853615137,
+          "joint_nll": -14.009225324361584,
+          "marginal_nll": -0.24837929022721367,
+          "fair_energy": 0.8832879084528119,
+          "temporal_variogram": 0.037496440347749516,
+          "spatial_variogram": 0.037337126571569866,
+          "spatiotemporal_variogram": 0.03988664820249402,
+          "marginal_90_coverage": 0.9673713235294118,
+          "ellipsoid_90_coverage": 0.9852941176470589,
+          "width_90": 0.9036426752678297,
+          "pit": 0.4730467658656686,
+          "point_H16_mse": 0.13206710877480665
+        },
+        "2023-09-14-01": {
+          "squared_error": 0.11952800587087686,
+          "crps": 0.15155919313200106,
+          "joint_nll": -12.965237526037326,
+          "marginal_nll": -0.06679883234049243,
+          "fair_energy": 1.2697327573316706,
+          "temporal_variogram": 0.03828116265242057,
+          "spatial_variogram": 0.05238360149092537,
+          "spatiotemporal_variogram": 0.058384723320488816,
+          "marginal_90_coverage": 0.9296875,
+          "ellipsoid_90_coverage": 0.9264705882352942,
+          "width_90": 0.8928202730124327,
+          "pit": 0.488078301684339,
+          "point_H16_mse": 0.28549001992269624
+        },
+        "2023-09-25-01": {
+          "squared_error": 0.07983940097991556,
+          "crps": 0.1366332413968781,
+          "joint_nll": -9.775412015965593,
+          "marginal_nll": -0.0657330209530403,
+          "fair_energy": 1.0548266316275194,
+          "temporal_variogram": 0.039707977048567496,
+          "spatial_variogram": 0.03786154116613532,
+          "spatiotemporal_variogram": 0.042140150523134585,
+          "marginal_90_coverage": 0.9370404411764706,
+          "ellipsoid_90_coverage": 0.9117647058823529,
+          "width_90": 0.9061399908836969,
+          "pit": 0.46519565909068356,
+          "point_H16_mse": 0.19749217217593384
+        },
+        "2023-10-05-01": {
+          "squared_error": 0.09058226481180322,
+          "crps": 0.13670037264537663,
+          "joint_nll": -12.740682296621767,
+          "marginal_nll": -0.10421898476841555,
+          "fair_energy": 1.1015767986182396,
+          "temporal_variogram": 0.039357497687104954,
+          "spatial_variogram": 0.04075826734386309,
+          "spatiotemporal_variogram": 0.045953317955592,
+          "marginal_90_coverage": 0.9365808823529411,
+          "ellipsoid_90_coverage": 0.9264705882352942,
+          "width_90": 0.883408152543702,
+          "pit": 0.49257388490012016,
+          "point_H16_mse": 0.22552392288085998
+        },
+        "2024-05-28-02": {
+          "squared_error": 0.11975665959096983,
+          "crps": 0.17234847108144513,
+          "joint_nll": 2.5527379134316988,
+          "marginal_nll": 0.36229279819574944,
+          "fair_energy": 1.3197301931418397,
+          "temporal_variogram": 0.05216785492614044,
+          "spatial_variogram": 0.05739733323444032,
+          "spatiotemporal_variogram": 0.060128766969557546,
+          "marginal_90_coverage": 0.8681066176470589,
+          "ellipsoid_90_coverage": 0.6323529411764706,
+          "width_90": 0.9189138263762732,
+          "pit": 0.46902517990692183,
+          "point_H16_mse": 0.24536432386946957
+        },
+        "2024-05-28-10": {
+          "squared_error": 0.07991675653345495,
+          "crps": 0.13751601845339007,
+          "joint_nll": -9.140554849613507,
+          "marginal_nll": -0.038469817010041395,
+          "fair_energy": 1.050556238368524,
+          "temporal_variogram": 0.04189678333056877,
+          "spatial_variogram": 0.03997889892235945,
+          "spatiotemporal_variogram": 0.0423356807974149,
+          "marginal_90_coverage": 0.9260110294117647,
+          "ellipsoid_90_coverage": 0.8823529411764706,
+          "width_90": 0.9128156166842127,
+          "pit": 0.4988665034959014,
+          "point_H16_mse": 0.1902555389422079
+        }
+      },
+      "evidence": "raw/frozen_replay.json"
+    },
+    {
+      "title": "C48 multiscale matched-control",
+      "context": 48,
+      "horizon": 16,
+      "classes": 23,
+      "eval_animals": 6,
+      "eval_origins": 408,
+      "preprocessing": "same strict targets and train normalization as frozen H16",
+      "aggregation": "v14-eval-1 pooled over equal animal origin counts",
+      "fit_parameters": 320,
+      "metrics": {
+        "mse": 0.22548077751028983,
+        "rmse": 0.474848162584936,
+        "mae": 0.3116053694461805,
+        "relative_mse": 0.8471782748889485,
+        "prediction_score": 0.15282172511105152,
+        "per_animal_mse": {
+          "2023-07-27-08": 0.14171205454606214,
+          "2023-09-14-01": 0.3052612766651732,
+          "2023-09-25-01": 0.20194328559288421,
+          "2023-10-05-01": 0.24000201071561073,
+          "2024-05-28-02": 0.26435024881461777,
+          "2024-05-28-10": 0.1996157887273913
+        }
+      },
+      "category": "matched control",
+      "evidence": "../08-distributional-followup/raw/memory/memory_results.json"
+    },
+    {
+      "title": "C192 spaced-lag research comparator",
+      "context": 192,
+      "horizon": 16,
+      "classes": 23,
+      "eval_animals": 6,
+      "eval_origins": 408,
+      "preprocessing": "same strict targets and train normalization as frozen H16",
+      "aggregation": "v14-eval-1 pooled over equal animal origin counts",
+      "fit_parameters": 320,
+      "metrics": {
+        "mse": 0.21224095321386724,
+        "rmse": 0.4606961614924388,
+        "mae": 0.30889905400944856,
+        "relative_mse": 0.7974334956171801,
+        "prediction_score": 0.20256650438281987,
+        "per_animal_mse": {
+          "2023-07-27-08": 0.1349551099731225,
+          "2023-09-14-01": 0.27848267801532145,
+          "2023-09-25-01": 0.1994322609788794,
+          "2023-10-05-01": 0.22378063824789,
+          "2024-05-28-02": 0.24666631633438765,
+          "2024-05-28-10": 0.1901287157336024
+        }
+      },
+      "category": "point-only control",
+      "evidence": "../08-distributional-followup/raw/memory/memory_results.json"
+    },
+    {
+      "title": "Track C researcher-defined C40 sensitivity",
+      "context": 40,
+      "horizons": [
+        24,
+        40
+      ],
+      "classes": 23,
+      "eval_animals": 6,
+      "eval_trials": 120,
+      "preprocessing": "EMA alpha .15 reset per 80-frame trial, pooled train-only z-score",
+      "aggregation": "equal session macro; anchored nonoverlapping 80-frame trials",
+      "fit_parameters_nominal": 1640,
+      "metrics": {
+        "first_24": {
+          "local": {
+            "equal_session": {
+              "mse": 0.16442041872801105,
+              "rmse": 0.40087454503929165,
+              "mae": 0.24383724845720325,
+              "relative_mse": 0.8107203641940598,
+              "prediction_score": 0.18927963580594012,
+              "pearson": 0.1965695446499218
+            },
+            "sessions": {
+              "2023-07-27-08": {
+                "mse": 0.09722280882819333,
+                "rmse": 0.311805722891985,
+                "mae": 0.19323056890747864,
+                "relative_mse": 0.8495831093122675,
+                "prediction_score": 0.15041689068773245,
+                "pearson": 0.16292021939596263
+              },
+              "2023-09-14-01": {
+                "mse": 0.22379744784593866,
+                "rmse": 0.4730723494836056,
+                "mae": 0.2705274823816976,
+                "relative_mse": 0.7616634293366549,
+                "prediction_score": 0.23833657066334513,
+                "pearson": 0.249118197258804
+              },
+              "2023-09-25-01": {
+                "mse": 0.128250492673818,
+                "rmse": 0.35812077944991966,
+                "mae": 0.22616814955058726,
+                "relative_mse": 0.8299940640946717,
+                "prediction_score": 0.1700059359053283,
+                "pearson": 0.1725771366139915
+              },
+              "2023-10-05-01": {
+                "mse": 0.21885563669164687,
+                "rmse": 0.46782009008981956,
+                "mae": 0.2861517464813398,
+                "relative_mse": 0.7675889612222916,
+                "prediction_score": 0.2324110387777084,
+                "pearson": 0.24769394653885338
+              },
+              "2024-05-28-02": {
+                "mse": 0.18912356727765636,
+                "rmse": 0.43488339503556167,
+                "mae": 0.2634742318050072,
+                "relative_mse": 0.8104333304498037,
+                "prediction_score": 0.1895666695501963,
+                "pearson": 0.1835648104203363
+              },
+              "2024-05-28-10": {
+                "mse": 0.1292725590508132,
+                "rmse": 0.35954493328485826,
+                "mae": 0.22347131161710895,
+                "relative_mse": 0.8450592907486698,
+                "prediction_score": 0.1549407092513302,
+                "pearson": 0.163542957671583
+              }
+            },
+            "trial_pooled_pearson": 0.1965695446499218
+          },
+          "persistence": {
+            "equal_session": {
+              "mse": 0.20570655897515144,
+              "rmse": 0.4469322319011266,
+              "mae": 0.2707999557299839,
+              "relative_mse": 1.0,
+              "prediction_score": 0.0,
+              "pearson": null
+            },
+            "sessions": {
+              "2023-07-27-08": {
+                "mse": 0.11443590128209424,
+                "rmse": 0.33828375852543413,
+                "mae": 0.2099416766107458,
+                "relative_mse": 1.0,
+                "prediction_score": 0.0,
+                "pearson": null
+              },
+              "2023-09-14-01": {
+                "mse": 0.2938272197745499,
+                "rmse": 0.5420583176878203,
+                "mae": 0.30804391996550284,
+                "relative_mse": 1.0,
+                "prediction_score": 0.0,
+                "pearson": null
+              },
+              "2023-09-25-01": {
+                "mse": 0.1545197709500599,
+                "rmse": 0.3930900290646659,
+                "mae": 0.24695894040727132,
+                "relative_mse": 1.0,
+                "prediction_score": 0.0,
+                "pearson": null
+              },
+              "2023-10-05-01": {
+                "mse": 0.2851208755570768,
+                "rmse": 0.5339671109320094,
+                "mae": 0.32163017888776085,
+                "relative_mse": 1.0,
+                "prediction_score": 0.0,
+                "pearson": null
+              },
+              "2024-05-28-02": {
+                "mse": 0.23336104300237714,
+                "rmse": 0.48307457292055556,
+                "mae": 0.2917289150239765,
+                "relative_mse": 1.0,
+                "prediction_score": 0.0,
+                "pearson": null
+              },
+              "2024-05-28-10": {
+                "mse": 0.1529745432847508,
+                "rmse": 0.39111960227627407,
+                "mae": 0.2464961034846461,
+                "relative_mse": 1.0,
+                "prediction_score": 0.0,
+                "pearson": null
+              }
+            },
+            "trial_pooled_pearson": null
+          }
+        },
+        "first_40": {
+          "local": {
+            "equal_session": {
+              "mse": 0.24313149266585957,
+              "rmse": 0.4880355446714389,
+              "mae": 0.3052797770355999,
+              "relative_mse": 0.8006306799561829,
+              "prediction_score": 0.19936932004381713,
+              "pearson": 0.19027400474668457
+            },
+            "sessions": {
+              "2023-07-27-08": {
+                "mse": 0.1373984264191181,
+                "rmse": 0.37067293726291656,
+                "mae": 0.23363488523362816,
+                "relative_mse": 0.8903661311865495,
+                "prediction_score": 0.1096338688134505,
+                "pearson": 0.1149968845478869
+              },
+              "2023-09-14-01": {
+                "mse": 0.3282110040952688,
+                "rmse": 0.5728970274798681,
+                "mae": 0.340601414095391,
+                "relative_mse": 0.7576004018576458,
+                "prediction_score": 0.24239959814235423,
+                "pearson": 0.22602402916074285
+              },
+              "2023-09-25-01": {
+                "mse": 0.21674025549867326,
+                "rmse": 0.4655537085006125,
+                "mae": 0.28962991297737145,
+                "relative_mse": 0.8257065376816667,
+                "prediction_score": 0.17429346231833331,
+                "pearson": 0.16534729171493573
+              },
+              "2023-10-05-01": {
+                "mse": 0.316802555354873,
+                "rmse": 0.5628521611887735,
+                "mae": 0.3589729136248495,
+                "relative_mse": 0.7152532983121247,
+                "prediction_score": 0.2847467016878753,
+                "pearson": 0.29792796892908735
+              },
+              "2024-05-28-02": {
+                "mse": 0.26322992763864944,
+                "rmse": 0.5130593802267428,
+                "mae": 0.32733980720649497,
+                "relative_mse": 0.76915790819094,
+                "prediction_score": 0.23084209180906,
+                "pearson": 0.17033400189093423
+              },
+              "2024-05-28-10": {
+                "mse": 0.1964067869885748,
+                "rmse": 0.4431780533697205,
+                "mae": 0.28149972907586424,
+                "relative_mse": 0.8456998025081705,
+                "prediction_score": 0.15430019749182955,
+                "pearson": 0.16701385223652054
+              }
+            },
+            "trial_pooled_pearson": 0.19027400474668457
+          },
+          "persistence": {
+            "equal_session": {
+              "mse": 0.31123808410187587,
+              "rmse": 0.5493021877532208,
+              "mae": 0.3384824418033336,
+              "relative_mse": 1.0,
+              "prediction_score": 0.0,
+              "pearson": null
+            },
+            "sessions": {
+              "2023-07-27-08": {
+                "mse": 0.15431677105239122,
+                "rmse": 0.39283173376445957,
+                "mae": 0.2449291723617403,
+                "relative_mse": 1.0,
+                "prediction_score": 0.0,
+                "pearson": null
+              },
+              "2023-09-14-01": {
+                "mse": 0.4332244324191108,
+                "rmse": 0.6581978672246749,
+                "mae": 0.3844595989646305,
+                "relative_mse": 1.0,
+                "prediction_score": 0.0,
+                "pearson": null
+              },
+              "2023-09-25-01": {
+                "mse": 0.2624906617636989,
+                "rmse": 0.5123384250314423,
+                "mae": 0.3169453144847519,
+                "relative_mse": 1.0,
+                "prediction_score": 0.0,
+                "pearson": null
+              },
+              "2023-10-05-01": {
+                "mse": 0.4429235853962125,
+                "rmse": 0.6655250449053082,
+                "mae": 0.41501892562299786,
+                "relative_mse": 1.0,
+                "prediction_score": 0.0,
+                "pearson": null
+              },
+              "2024-05-28-02": {
+                "mse": 0.3422313218592089,
+                "rmse": 0.5850054032735158,
+                "mae": 0.3618961917697193,
+                "relative_mse": 1.0,
+                "prediction_score": 0.0,
+                "pearson": null
+              },
+              "2024-05-28-10": {
+                "mse": 0.23224173212063307,
+                "rmse": 0.4819146523199238,
+                "mae": 0.30764544761616164,
+                "relative_mse": 1.0,
+                "prediction_score": 0.0,
+                "pearson": null
+              }
+            },
+            "trial_pooled_pearson": null
+          }
+        }
+      },
+      "evidence": "raw/track_c/track_c.json"
+    }
+  ],
+  "archive_context_only": {
+    "V14_V15": "../CURRENT_PERFORMANCE_MATRIX.json",
+    "initial_APA": "../MODEL_PERFORMANCE_MATRIX.json",
+    "external": "CAPT_TABLE14_EVIDENCE.json",
+    "comparability": "EXTERNAL_PROTOCOL_PARITY_MATRIX.json"
+  }
+}

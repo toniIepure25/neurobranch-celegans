@@ -1,0 +1,383 @@
+{
+  "schema": "apa-frozen-bio-model-1",
+  "name": "Copper-local-C192-multiscale-ownV-fixedD",
+  "checkpoint": {
+    "relative_path": "raw/frozen_copper_c192.npz",
+    "sha256": "3e05c28221ddc0e1d022da3b1c05d65cf68e54c71231b03ff557658c46b29fcb",
+    "arrays": {
+      "labels": {
+        "shape": [
+          23
+        ],
+        "dtype": "<U3"
+      },
+      "normalization_center": {
+        "shape": [
+          23
+        ],
+        "dtype": "float64"
+      },
+      "normalization_sd": {
+        "shape": [
+          23
+        ],
+        "dtype": "float64"
+      },
+      "mean_feature_center": {
+        "shape": [
+          19
+        ],
+        "dtype": "float64"
+      },
+      "mean_feature_scale": {
+        "shape": [
+          19
+        ],
+        "dtype": "float64"
+      },
+      "mean_weights": {
+        "shape": [
+          19,
+          16
+        ],
+        "dtype": "float64"
+      },
+      "mean_intercept": {
+        "shape": [
+          16
+        ],
+        "dtype": "float64"
+      },
+      "activity_threshold": {
+        "shape": [
+          8
+        ],
+        "dtype": "float64"
+      },
+      "variance_scale_bank": {
+        "shape": [
+          2,
+          32
+        ],
+        "dtype": "float64"
+      },
+      "fixed_correlation": {
+        "shape": [
+          32,
+          32
+        ],
+        "dtype": "float64"
+      },
+      "matched_C48_weights": {
+        "shape": [
+          19,
+          16
+        ],
+        "dtype": "float64"
+      },
+      "matched_C48_center": {
+        "shape": [
+          19
+        ],
+        "dtype": "float64"
+      },
+      "matched_C48_scale": {
+        "shape": [
+          19
+        ],
+        "dtype": "float64"
+      },
+      "matched_C48_bias": {
+        "shape": [
+          16
+        ],
+        "dtype": "float64"
+      }
+    }
+  },
+  "source_programme_commits": {
+    "implementation": "a60b8c2",
+    "archive": "00c28af",
+    "freeze_extraction": "41effa7"
+  },
+  "provenance": [
+    {
+      "relative_to_apa": "05-transfer/raw/strict_predictions.npz",
+      "sha256": "1ecfe21c37ae87bf2f939ff71f80d79469d4c39554fbeb925866c1853e6751ef"
+    },
+    {
+      "relative_to_apa": "08-distributional-followup/raw/biology/bio_laws.npz",
+      "sha256": "00967aa0ae73d9e9dc0b47d82f75434867a51043310e59272b9a59ab5aa7e129"
+    },
+    {
+      "relative_to_apa": "08-distributional-followup/raw/memory/memory_arrays.npz",
+      "sha256": "47942fa8776cfc20188eb31bfba5d6f3c29720c6e91fc623860b812cc57def49"
+    }
+  ],
+  "dataset": {
+    "doi": "10.5061/dryad.w9ghx3g4v",
+    "exposure": "all six evaluation animals were previously used",
+    "class_order": [
+      "AIB",
+      "AIN",
+      "ASE",
+      "ASG",
+      "AVA",
+      "AVD",
+      "AVJ",
+      "AWA",
+      "AWB",
+      "AWC",
+      "CEP",
+      "FLP",
+      "I2",
+      "IL1",
+      "IL2",
+      "NSM",
+      "OLL",
+      "OLQ",
+      "RIA",
+      "RIV",
+      "RMD",
+      "RME",
+      "SMD"
+    ],
+    "joint_class_order": [
+      "AIB",
+      "AIN",
+      "ASE",
+      "ASG",
+      "AVA",
+      "AVD",
+      "AVJ",
+      "AWA"
+    ],
+    "training_recordings": [
+      "2023-03-30-01",
+      "2023-06-21-01",
+      "2023-06-23-08",
+      "2023-06-29-13",
+      "2023-07-14-08",
+      "2023-07-14-14",
+      "2023-07-27-01",
+      "2023-08-14-01",
+      "2023-08-16-01",
+      "2023-08-21-01",
+      "2023-09-07-01",
+      "2023-12-11-01",
+      "2024-05-22-15",
+      "2024-06-18-01",
+      "2024-06-18-07",
+      "2024-06-18-12"
+    ],
+    "calibration_recordings": [
+      "2023-06-29-01",
+      "2023-08-08-07",
+      "2023-08-15-01",
+      "2024-02-01-07",
+      "2024-05-22-21"
+    ],
+    "evaluation_recordings": [
+      "2023-07-27-08",
+      "2023-09-14-01",
+      "2023-09-25-01",
+      "2023-10-05-01",
+      "2024-05-28-02",
+      "2024-05-28-10"
+    ],
+    "raw_field": "gcamp/trace_array_original; available members of fixed TSV-backed classes averaged; training-only scaling",
+    "source_inputs": "../00-recovery/raw/copper_input_hashes.json"
+  },
+  "point_model": {
+    "context": 192,
+    "horizon": 16,
+    "mode": "direct shared multi-horizon",
+    "alpha": 10,
+    "lags": [
+      1,
+      2,
+      4,
+      8,
+      16,
+      32,
+      64,
+      128
+    ],
+    "trailing_means": [
+      2,
+      4,
+      8,
+      16,
+      32,
+      64
+    ],
+    "adjacent_block_differences": [
+      4,
+      8,
+      16,
+      32,
+      64
+    ],
+    "parameter_count_including_intercept": 320,
+    "normalization_statistics": 46,
+    "feature_statistics": 38
+  },
+  "joint_model": {
+    "horizon": 4,
+    "class_count": 8,
+    "layout": "time-major",
+    "family": "Gaussian",
+    "covariance": "diag(sd) R diag(sd)",
+    "variance_activity_frames": 9,
+    "variance_state_count": 2,
+    "activity_cutoff": "median of training origin/class absolute increments",
+    "variance_calibration_pseudo_count": 60,
+    "fixed_correlation_identity_shrinkage": 0.2,
+    "fitted_marginal_scale_entries": 64,
+    "off_diagonal_correlation_entries": 496
+  },
+  "population_components": {
+    "mean": false,
+    "variance": false,
+    "dependence": false
+  },
+  "evaluation_origin": {
+    "absolute_first_targets": [
+      512,
+      528,
+      544,
+      560,
+      576,
+      592,
+      608,
+      624,
+      640,
+      656,
+      672,
+      688,
+      704,
+      720,
+      736,
+      752,
+      768,
+      784,
+      800,
+      816,
+      832,
+      848,
+      864,
+      880,
+      896,
+      912,
+      928,
+      944,
+      960,
+      976,
+      992,
+      1008,
+      1024,
+      1040,
+      1056,
+      1072,
+      1088,
+      1104,
+      1120,
+      1136,
+      1152,
+      1168,
+      1184,
+      1200,
+      1216,
+      1232,
+      1248,
+      1264,
+      1280,
+      1296,
+      1312,
+      1328,
+      1344,
+      1360,
+      1376,
+      1392,
+      1408,
+      1424,
+      1440,
+      1456,
+      1472,
+      1488,
+      1504,
+      1520,
+      1536,
+      1552,
+      1568,
+      1584
+    ],
+    "units": "zero-based frames",
+    "H16_target": "first target through first+15 inclusive",
+    "H4_target": "first target through first+3 inclusive",
+    "artifact": "raw/frozen_replay_predictions.npz",
+    "archive_sha256": "7623839baa439d3899b23727ea32ef3ca1b85141409f2267e72fe7e879c42299"
+  },
+  "environment": {
+    "openblas_threads": 1,
+    "omp_threads": 1,
+    "python": "3.13.5",
+    "numpy": "2.3.1",
+    "scipy": "1.16.0",
+    "platform": "Windows-10-10.0.19045-SP0"
+  },
+  "metrics": {
+    "interface": "v14-eval-1",
+    "seed": 43911,
+    "ensemble_members": 48,
+    "report": "raw/frozen_replay.json",
+    "calibration_geometry": "90% Gaussian ellipsoid joint coverage; central 90% marginal coverage; PIT KS descriptive"
+  },
+  "replay": {
+    "command_from_code_checkout": "python scripts/apa_freeze_biological.py --archive ../.research/neurobranch-apa-programme --out <new-output-directory>",
+    "differences": {
+      "validation_point": {
+        "max_absolute": 0.0,
+        "bitwise_equal": true
+      },
+      "validation_matched_C48": {
+        "max_absolute": 0.0,
+        "bitwise_equal": true
+      },
+      "validation_joint_mean": {
+        "max_absolute": 0.0,
+        "bitwise_equal": true
+      },
+      "validation_joint_scale": {
+        "max_absolute": 0.0,
+        "bitwise_equal": true
+      },
+      "validation_joint_covariance": {
+        "max_absolute": 0.0,
+        "bitwise_equal": true
+      },
+      "validation_batched_inference_wall_seconds": 0.014697599923238158,
+      "evaluation_point": {
+        "max_absolute": 0.0,
+        "bitwise_equal": true
+      },
+      "evaluation_matched_C48": {
+        "max_absolute": 0.0,
+        "bitwise_equal": true
+      },
+      "evaluation_joint_mean": {
+        "max_absolute": 0.0,
+        "bitwise_equal": true
+      },
+      "evaluation_joint_scale": {
+        "max_absolute": 0.0,
+        "bitwise_equal": true
+      },
+      "evaluation_joint_covariance": {
+        "max_absolute": 0.0,
+        "bitwise_equal": true
+      },
+      "evaluation_batched_inference_wall_seconds": 0.02755640004761517
+    }
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "schema": "apa-benchmark-unlock-claims-1",
+  "supersedes_for_current_interpretation": "../08-distributional-followup/UPDATED_SCIENTIFIC_CLAIMS.json",
+  "claims": [
+    {
+      "id": "APA3-FREEZE",
+      "state": "bitwise_replayed_historical",
+      "statement": "The frozen multiscale C192 point model and own-history scale with fixed correlation law replay the archived forecasts and full covariance on both validation and evaluation.",
+      "scope": "Copper class means, frozen 16/5/6 split, H16 point and H4 joint endpoints with distinct panels.",
+      "evidence": ["FROZEN_BIOLOGICAL_MODEL_REGISTRY.json", "raw/frozen_replay.json"]
+    },
+    {
+      "id": "APA3-MEMORY",
+      "state": "exploratory_supported_prior_used",
+      "statement": "The matched 19-feature alpha-10 multiscale C192 model reduced mean squared error by 5.67% versus C48. The slightly stronger spaced-lag point result remains a separate comparator.",
+      "scope": "Six historical Copper animals, identical origin and target grid. Independent animal evidence remains pending.",
+      "evidence": ["CURRENT_AUTHORITATIVE_PERFORMANCE_MATRIX.json", "INDEPENDENT_CONFIRMATION_PROTOCOL.md"]
+    },
+    {
+      "id": "APA3-BIO-AUX",
+      "state": "exploratory_negative_prior_used",
+      "statement": "The tested auxiliary dependence model increased joint NLL by 0.04184 nats relative to the selected fixed correlation on the H4 panel. Auxiliary mean and variance components missed their original advancement gates.",
+      "scope": "Specific previously evaluated components and assay. Failure of an advancement gate is insufficient to infer equivalence or general absence of population information.",
+      "evidence": ["../08-distributional-followup/BIOLOGICAL_DEPENDENCE_RESULTS.md", "FROZEN_BIOLOGICAL_MODEL_CARD.md"]
+    },
+    {
+      "id": "APA3-CAPT",
+      "state": "publication_value_verified_exact_protocol_unresolved",
+      "statement": "CAPT Table 14 reports Copper forecasting Pearson 0.2823 ± 0.1298 for 27 sessions. The exact export field, effective split/configuration and checkpoint remain unresolved.",
+      "scope": "Published summary. Track C is a separate recording-disjoint local sensitivity with researcher-defined trials and class means.",
+      "evidence": ["CAPT_TABLE14_EVIDENCE.json", "EXTERNAL_PROTOCOL_PARITY_MATRIX.json", "raw/track_c/track_c.json"]
+    },
+    {
+      "id": "APA3-COEXTREME",
+      "state": "synthetic_verified_established_mathematics",
+      "statement": "Equal conditional means, covariance and full individual marginals can coexist with different joint laws. Independent replay of the exact conditional and local mixtures on the original synthetic confirmation set gives 0.3216323585721528 nats per four-coordinate trajectory.",
+      "scope": "Specified generator, finite-threshold co-extremes and exact-oracle log-score gain. Applicability to biological populations remains untested.",
+      "evidence": ["DISTRIBUTIONAL_NOVELTY_DECISION.md", "NON_GAUSSIAN_SYNTHETIC_RESULTS.md", "raw/unlock_verification.json"]
+    },
+    {
+      "id": "APA3-NONGAUSSIAN",
+      "state": "synthetic_representational_diagnostic",
+      "statement": "At 512 rows per context state the two-component conditional mixture closed approximately 98.3% of the Gaussian co-extreme oracle gap, with 0.01986 nats remaining. At 32 rows per state its loss exceeded Student t and the pooled mixture. The conditional Gaussian was best among fitted laws in the four Gaussian controls at the largest budget.",
+      "scope": "Independent seed in the specified synthetic design. The two-component mixture contains the co-extreme generating law.",
+      "evidence": ["NON_GAUSSIAN_SYNTHETIC_RESULTS.md", "raw/non_gaussian/non_gaussian.json"]
+    },
+    {
+      "id": "APA3-ROUTING",
+      "state": "synthetic_comparative_support_with_failure",
+      "statement": "Discounting reduced cumulative unclipped excess after abrupt and other observable shifts in the tested generator, and still incurred positive excess in the hidden first reversal. Fixed Share is included as a standard comparator.",
+      "scope": "Delay-four full-information simulation. No per-prediction non-inferiority or method novelty is established.",
+      "evidence": ["REGIME_ADAPTATION_BASELINE_COMPARISON.md", "raw/online/routing_baselines.json"]
+    },
+    {
+      "id": "APA3-PUBLICATION",
+      "state": "biological_conditional_go_ml_no_go",
+      "statement": "Protect matched local temporal support as the biological primary result, with tested population controls in the Atlas. Independent positive confirmation is required for biological submission. A standalone methods contribution has not been established.",
+      "evidence": ["PUBLICATION_READINESS_DECISION.md", "INDEPENDENT_COHORT_ACQUISITION_PLAN.md"]
+    }
+  ]
+}

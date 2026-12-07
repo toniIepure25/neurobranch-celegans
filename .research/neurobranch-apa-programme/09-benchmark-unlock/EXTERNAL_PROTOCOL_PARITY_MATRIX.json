@@ -1,0 +1,50 @@
+{
+  "schema": "apa-external-parity-matrix-1",
+  "tracks": [
+    {
+      "id": "A",
+      "title": "Strict CAPT parity",
+      "status": "blocked on author Table 14 manifest and metric binding",
+      "information": "Exact processed trial context and horizon, units, observed history, adaptation opportunity and original masks",
+      "reproduction_requires": [
+        "author trial IDs and processed registry",
+        "effective Copper config and export field",
+        "provenance for checkpoints and target embeddings if executing CAPT"
+      ],
+      "execution": "Independent source-format adapter implemented and tested; no CAPT/CalM/POCO weights executed."
+    },
+    {
+      "id": "B",
+      "title": "Best available development-selected",
+      "status": "eligible as labelled evidence only",
+      "neurobranch": {
+        "preferred_joint": "Frozen local multiscale C192/H4; point C192/H16 in existing archive",
+        "strongest_exploratory_point": "spaced19_alpha10 C192/H16 on identical prior-used targets; joint calibration untested",
+        "fit_parameters": "320 point coefficients and 880 free fitted entries in the integrated law, excluding normalizers and state cutoffs",
+        "exposure_and_adaptation": "16 source Copper training animals, five calibration animals for the joint law, no target-session fitting"
+      },
+      "capt": {
+        "result_source": "CAPT_TABLE14_EVIDENCE.json",
+        "comparable": "same recording deposit with different targets, origins, split and adaptation",
+        "reported_pretraining_and_adaptation": "Tseng mouse calcium sessions followed by target-session and target-neuron embedding fit, with the backbone frozen",
+        "context_and_parameter_count_note": "C40 and the source architecture dimensions are generic defaults. The exact Table 14 context, horizon, effective model size and adapted parameter count are unresolved.",
+        "ranking_allowed": false
+      },
+      "note": "Do not combine CAPT score with NeuroBranch prediction score or label a heterogeneous contrast strict."
+    },
+    {
+      "id": "C",
+      "title": "Prospective training-only",
+      "status": "executed for NeuroBranch class-mean sensitivity on prior-used animals",
+      "source": "raw/track_c/track_c.json",
+      "protocol": "C40 and first H24 or full H40, locally defined non-overlapping 80-frame trial grid, EMA restarted per trial, train-only scaling, recording-disjoint 16/5/6",
+      "class_target_count": 23,
+      "eval_animals": 6,
+      "eval_trials": 120,
+      "h24_session_macro_pearson": 0.1965695446499218,
+      "h40_session_macro_pearson": 0.19027400474668457,
+      "eligibility": "Local C40 shared ridge and persistence use the same targets; the frozen C48 and C192 configurations require more than the first 40 permitted frames. No external weights were available or authorized for execution.",
+      "note": "No target-session fitting. The trial registry was built locally and all six evaluated animals are prior-used."
+    }
+  ]
+}

@@ -59,6 +59,42 @@
       "result": "03-synthetic/acquisition/acquisition_results.json",
       "implementation_commit": "4950318927dd9ac7f609fea448914df6c5566980",
       "command": "python scripts/apa_acquisition.py --protocol <archive>/EXPERIMENT_PROTOCOLS/APA_SYNTHETIC_ACQUISITION_01.json --out <out>/03-synthetic/acquisition"
+    },
+    "frozen_biological": {
+      "protocol": "EXPERIMENT_PROTOCOLS/APA_BENCHMARK_UNLOCK_01.md",
+      "result": "09-benchmark-unlock/raw/frozen_replay.json",
+      "implementation_commit": "41effa7365c20223ededfb4239c25b6749f8ed91",
+      "command": "python scripts/apa_freeze_biological.py --archive <archive> --out <new-directory>"
+    },
+    "track_c_local": {
+      "protocol": "EXPERIMENT_PROTOCOLS/APA_BENCHMARK_UNLOCK_01.md",
+      "result": "09-benchmark-unlock/raw/track_c/track_c.json",
+      "implementation_commit": "41effa7365c20223ededfb4239c25b6749f8ed91",
+      "command": "python scripts/apa_external_protocol.py --archive <archive> --out <new-directory>"
+    },
+    "confirmation_power": {
+      "protocol": "EXPERIMENT_PROTOCOLS/APA_BENCHMARK_UNLOCK_01.md",
+      "result": "09-benchmark-unlock/raw/power_analysis.json",
+      "implementation_commit": "41effa7365c20223ededfb4239c25b6749f8ed91",
+      "command": "python scripts/apa_confirmation_power.py --archive <archive> --out <new-json>"
+    },
+    "fixed_share": {
+      "protocol": "EXPERIMENT_PROTOCOLS/APA_BENCHMARK_UNLOCK_01.md",
+      "result": "09-benchmark-unlock/raw/online/routing_baselines.json",
+      "implementation_commit": "41effa7365c20223ededfb4239c25b6749f8ed91",
+      "command": "python scripts/apa_fixed_share_check.py --archive <archive> --out <new-directory>"
+    },
+    "bounded_non_gaussian": {
+      "protocol": "EXPERIMENT_PROTOCOLS/APA_BENCHMARK_UNLOCK_01.md",
+      "result": "09-benchmark-unlock/raw/non_gaussian/non_gaussian.json",
+      "implementation_commit": "41effa7365c20223ededfb4239c25b6749f8ed91",
+      "command": "python scripts/apa_non_gaussian.py --out <new-directory>"
+    },
+    "verify_unlock": {
+      "protocol": "EXPERIMENT_PROTOCOLS/APA_BENCHMARK_UNLOCK_01.md",
+      "result": "09-benchmark-unlock/raw/unlock_verification.json",
+      "implementation_commit": "068f10444dd5d0bc85d5ffea324878617e242319",
+      "command": "python scripts/apa_verify_unlock.py --archive <archive> --out <new-json>"
     }
   },
   "synthetic_primary_platform": "Linux Kubernetes train-01-0-0; original pod arrays hash verified",
@@ -92,6 +128,31 @@
       "path": ".research/neurobranch-apa-programme/05-transfer/raw/strict_predictions.npz",
       "bytes": 8624426,
       "sha256": "1ecfe21c37ae87bf2f939ff71f80d79469d4c39554fbeb925866c1853e6751ef"
+    },
+    "09-benchmark-unlock/raw/frozen_copper_c192.npz": {
+      "path": ".research/neurobranch-apa-programme/09-benchmark-unlock/raw/frozen_copper_c192.npz",
+      "bytes": 14823,
+      "sha256": "3e05c28221ddc0e1d022da3b1c05d65cf68e54c71231b03ff557658c46b29fcb"
+    },
+    "09-benchmark-unlock/raw/frozen_replay_predictions.npz": {
+      "path": ".research/neurobranch-apa-programme/09-benchmark-unlock/raw/frozen_replay_predictions.npz",
+      "bytes": 7960897,
+      "sha256": "7623839baa439d3899b23727ea32ef3ca1b85141409f2267e72fe7e879c42299"
+    },
+    "09-benchmark-unlock/raw/track_c/track_c_arrays.npz": {
+      "path": ".research/neurobranch-apa-programme/09-benchmark-unlock/raw/track_c/track_c_arrays.npz",
+      "bytes": 4724658,
+      "sha256": "d7417b1f1d38a2d17b2ad7691ad2aa1ef4c55d4f429c22f97a3ae8899a289c47"
+    },
+    "09-benchmark-unlock/raw/online/routing_seed_recording_metrics.npz": {
+      "path": ".research/neurobranch-apa-programme/09-benchmark-unlock/raw/online/routing_seed_recording_metrics.npz",
+      "bytes": 721920,
+      "sha256": "4eed11e95578e15cefd68a52c3f4ce287452bb727354a2da57669a82014e77d9"
+    },
+    "09-benchmark-unlock/raw/non_gaussian/non_gaussian_arrays.npz": {
+      "path": ".research/neurobranch-apa-programme/09-benchmark-unlock/raw/non_gaussian/non_gaussian_arrays.npz",
+      "bytes": 2117751,
+      "sha256": "01c7434a3beb45a58d8cbe8935998344ff83cc4c39080ee39cb77423671f9e5d"
     }
   },
   "limits": "Local Git and same-agent numerical checks provide procedural evidence. Experimental scientific replication is pending.",
@@ -99,6 +160,8 @@
   "phase_file_notes": {
     "copper_point": "Original committed script writes atlas.json. The final implementation writes identical content at ATLAS_RAW_RESULTS.json.",
     "copper_factorial": "Source commit records the version for the original shared covariance study. The later script defaults to that same fit.",
-    "synthetic_gates": "Original synthetic arrays were transferred from the pod and validated against its SHA-256."
+    "synthetic_gates": "Original synthetic arrays were transferred from the pod and validated against its SHA-256.",
+    "verify_unlock": "Independent formulas and archived-score checks include point, joint, Track C and bounded non-Gaussian densities. The verified replay script has a separate numeric-input mode.",
+    "bounded_non_gaussian": "Run under the single-thread environment on the authorized CPU pod. Use the original pod artifact hash evidence instead of inferring portable bitwise equality across numerical libraries."
   }
 }

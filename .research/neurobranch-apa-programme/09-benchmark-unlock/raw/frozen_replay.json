@@ -1,0 +1,267 @@
+{
+  "point": {
+    "mse": 0.21269884776099565,
+    "rmse": 0.4611928531113591,
+    "mae": 0.30706620871488954,
+    "relative_mse": 0.799153900863253,
+    "prediction_score": 0.200846099136747,
+    "r2_pooled": 0.7487414157417628,
+    "pearson_within_origin_channel": {
+      "mean": 0.13643657699623626,
+      "defined_count": 9384,
+      "total_count": 9384
+    },
+    "spearman_within_origin_channel": {
+      "mean": 0.13047834862845392,
+      "defined_count": 9384,
+      "total_count": 9384
+    }
+  },
+  "point_specification": {
+    "model_id": "Copper local freeze",
+    "dataset_id": "doi:10.5061/dryad.w9ghx3g4v",
+    "recording_id": "six archived sessions",
+    "statistical_unit": "animal",
+    "prediction_mode": "conditional",
+    "information_contract": "192 local history frames per class, training-only transforms",
+    "forecast_origin": 192,
+    "context_length": 192,
+    "horizon": 16,
+    "target_population": "23 class means",
+    "predictive_law": "deterministic",
+    "units": "training-scaled fluorescence",
+    "axis_semantics": "time-major",
+    "missing_data_mask": "none",
+    "score_estimator": "fair",
+    "aggregation": "equal animals after origin/class averaging",
+    "seed": 43911,
+    "metric_version": "v14-eval-1"
+  },
+  "law_aggregation": "equal animal means and identical origin counts per animal",
+  "law_H4": {
+    "squared_error": 0.08984215446578585,
+    "crps": 0.1411387892075404,
+    "joint_nll": -9.346395683194679,
+    "marginal_nll": -0.026884524517242322,
+    "fair_energy": 1.1132850879234344,
+    "temporal_variogram": 0.04148461933209195,
+    "spatial_variogram": 0.0442861281215489,
+    "spatiotemporal_variogram": 0.04813821462811365,
+    "marginal_90_coverage": 0.9274662990196078,
+    "ellipsoid_90_coverage": 0.877450980392157,
+    "width_90": 0.902956755794691,
+    "pit": 0.48113104915727245
+  },
+  "law_per_animal": {
+    "2023-07-27-08": {
+      "squared_error": 0.049429839007694626,
+      "crps": 0.11207543853615137,
+      "joint_nll": -14.009225324361584,
+      "marginal_nll": -0.24837929022721367,
+      "fair_energy": 0.8832879084528119,
+      "temporal_variogram": 0.037496440347749516,
+      "spatial_variogram": 0.037337126571569866,
+      "spatiotemporal_variogram": 0.03988664820249402,
+      "marginal_90_coverage": 0.9673713235294118,
+      "ellipsoid_90_coverage": 0.9852941176470589,
+      "width_90": 0.9036426752678297,
+      "pit": 0.4730467658656686,
+      "point_H16_mse": 0.13206710877480665
+    },
+    "2023-09-14-01": {
+      "squared_error": 0.11952800587087686,
+      "crps": 0.15155919313200106,
+      "joint_nll": -12.965237526037326,
+      "marginal_nll": -0.06679883234049243,
+      "fair_energy": 1.2697327573316706,
+      "temporal_variogram": 0.03828116265242057,
+      "spatial_variogram": 0.05238360149092537,
+      "spatiotemporal_variogram": 0.058384723320488816,
+      "marginal_90_coverage": 0.9296875,
+      "ellipsoid_90_coverage": 0.9264705882352942,
+      "width_90": 0.8928202730124327,
+      "pit": 0.488078301684339,
+      "point_H16_mse": 0.28549001992269624
+    },
+    "2023-09-25-01": {
+      "squared_error": 0.07983940097991556,
+      "crps": 0.1366332413968781,
+      "joint_nll": -9.775412015965593,
+      "marginal_nll": -0.0657330209530403,
+      "fair_energy": 1.0548266316275194,
+      "temporal_variogram": 0.039707977048567496,
+      "spatial_variogram": 0.03786154116613532,
+      "spatiotemporal_variogram": 0.042140150523134585,
+      "marginal_90_coverage": 0.9370404411764706,
+      "ellipsoid_90_coverage": 0.9117647058823529,
+      "width_90": 0.9061399908836969,
+      "pit": 0.46519565909068356,
+      "point_H16_mse": 0.19749217217593384
+    },
+    "2023-10-05-01": {
+      "squared_error": 0.09058226481180322,
+      "crps": 0.13670037264537663,
+      "joint_nll": -12.740682296621767,
+      "marginal_nll": -0.10421898476841555,
+      "fair_energy": 1.1015767986182396,
+      "temporal_variogram": 0.039357497687104954,
+      "spatial_variogram": 0.04075826734386309,
+      "spatiotemporal_variogram": 0.045953317955592,
+      "marginal_90_coverage": 0.9365808823529411,
+      "ellipsoid_90_coverage": 0.9264705882352942,
+      "width_90": 0.883408152543702,
+      "pit": 0.49257388490012016,
+      "point_H16_mse": 0.22552392288085998
+    },
+    "2024-05-28-02": {
+      "squared_error": 0.11975665959096983,
+      "crps": 0.17234847108144513,
+      "joint_nll": 2.5527379134316988,
+      "marginal_nll": 0.36229279819574944,
+      "fair_energy": 1.3197301931418397,
+      "temporal_variogram": 0.05216785492614044,
+      "spatial_variogram": 0.05739733323444032,
+      "spatiotemporal_variogram": 0.060128766969557546,
+      "marginal_90_coverage": 0.8681066176470589,
+      "ellipsoid_90_coverage": 0.6323529411764706,
+      "width_90": 0.9189138263762732,
+      "pit": 0.46902517990692183,
+      "point_H16_mse": 0.24536432386946957
+    },
+    "2024-05-28-10": {
+      "squared_error": 0.07991675653345495,
+      "crps": 0.13751601845339007,
+      "joint_nll": -9.140554849613507,
+      "marginal_nll": -0.038469817010041395,
+      "fair_energy": 1.050556238368524,
+      "temporal_variogram": 0.04189678333056877,
+      "spatial_variogram": 0.03997889892235945,
+      "spatiotemporal_variogram": 0.0423356807974149,
+      "marginal_90_coverage": 0.9260110294117647,
+      "ellipsoid_90_coverage": 0.8823529411764706,
+      "width_90": 0.9128156166842127,
+      "pit": 0.4988665034959014,
+      "point_H16_mse": 0.1902555389422079
+    }
+  },
+  "law_descriptive_cluster_bootstrap_95": {
+    "squared_error": [
+      0.07121830408648493,
+      0.10820327507258419
+    ],
+    "crps": [
+      0.12698912809845386,
+      0.1561484233353806
+    ],
+    "joint_nll": [
+      -12.84978431246215,
+      -4.211163074940931
+    ],
+    "marginal_nll": [
+      -0.1543827482450232,
+      0.14623179341138315
+    ],
+    "fair_energy": [
+      1.003162142658182,
+      1.230176062290659
+    ],
+    "temporal_variogram": [
+      0.03848538224433765,
+      0.04593412758421785
+    ],
+    "spatial_variogram": [
+      0.03860875708175415,
+      0.05075556650649421
+    ],
+    "spatiotemporal_variogram": [
+      0.04205709936737736,
+      0.05451000383036139
+    ],
+    "marginal_90_coverage": [
+      0.9007352941176472,
+      0.9490655637254903
+    ],
+    "ellipsoid_90_coverage": [
+      0.7745098039215685,
+      0.9460784313725492
+    ],
+    "width_90": [
+      0.8934670099385665,
+      0.9121106893606736
+    ],
+    "pit": [
+      0.4710359536557462,
+      0.49104614616318093
+    ],
+    "point_H16_mse": [
+      0.17327160663098282,
+      0.25076086393828917
+    ]
+  },
+  "pit_H4": {
+    "n": 13056,
+    "mean": 0.48113104915727245,
+    "median": 0.45192351950624166,
+    "fraction_below_0.05": 0.02458639705882353,
+    "fraction_above_0.95": 0.04794730392156863,
+    "ks_statistic": 0.08160612802374267,
+    "ks_p_value_descriptive_only": 4.416584785071159e-76,
+    "null_cdf": "uniform(0,1)",
+    "note": "Dependent overlapping windows invalidate the IID KS p-value; use the statistic as an effect size."
+  },
+  "replay_differences": {
+    "validation_point": {
+      "max_absolute": 0.0,
+      "bitwise_equal": true
+    },
+    "validation_matched_C48": {
+      "max_absolute": 0.0,
+      "bitwise_equal": true
+    },
+    "validation_joint_mean": {
+      "max_absolute": 0.0,
+      "bitwise_equal": true
+    },
+    "validation_joint_scale": {
+      "max_absolute": 0.0,
+      "bitwise_equal": true
+    },
+    "validation_joint_covariance": {
+      "max_absolute": 0.0,
+      "bitwise_equal": true
+    },
+    "validation_batched_inference_wall_seconds": 0.014697599923238158,
+    "evaluation_point": {
+      "max_absolute": 0.0,
+      "bitwise_equal": true
+    },
+    "evaluation_matched_C48": {
+      "max_absolute": 0.0,
+      "bitwise_equal": true
+    },
+    "evaluation_joint_mean": {
+      "max_absolute": 0.0,
+      "bitwise_equal": true
+    },
+    "evaluation_joint_scale": {
+      "max_absolute": 0.0,
+      "bitwise_equal": true
+    },
+    "evaluation_joint_covariance": {
+      "max_absolute": 0.0,
+      "bitwise_equal": true
+    },
+    "evaluation_batched_inference_wall_seconds": 0.02755640004761517
+  },
+  "artifact_sha256": "3e05c28221ddc0e1d022da3b1c05d65cf68e54c71231b03ff557658c46b29fcb",
+  "environment": {
+    "python": "3.13.5",
+    "numpy": "2.3.1",
+    "scipy": "1.16.0",
+    "platform": "Windows-10-10.0.19045-SP0"
+  },
+  "runtime": {
+    "wall_seconds": 1.7084442998748273,
+    "process_cpu_seconds": 1.578125
+  }
+}

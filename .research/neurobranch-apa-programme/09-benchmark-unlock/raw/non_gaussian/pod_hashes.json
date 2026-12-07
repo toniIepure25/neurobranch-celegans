@@ -1,0 +1,24 @@
+{
+  "platform": "Linux Kubernetes train-01-0-0",
+  "implementation_commit": "41effa7365c20223ededfb4239c25b6749f8ed91",
+  "thread_limits": {
+    "OPENBLAS_NUM_THREADS": 1,
+    "OMP_NUM_THREADS": 1
+  },
+  "versions": {
+    "python": "3.13.16",
+    "numpy": "2.5.4",
+    "scipy": "1.18.1",
+    "scikit-learn": "1.9.1"
+  },
+  "verified_local_artifacts": {
+    "non_gaussian.json": {
+      "sha256": "6c05d8fa81f3920a61f5001d76ec751b1d4ac58ac2b2580b9b5472e0a5d374a8",
+      "bytes": 244060
+    },
+    "non_gaussian_arrays.npz": {
+      "sha256": "01c7434a3beb45a58d8cbe8935998344ff83cc4c39080ee39cb77423671f9e5d",
+      "bytes": 2117751
+    }
+  }
+}
