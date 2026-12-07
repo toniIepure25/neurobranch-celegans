@@ -64,6 +64,21 @@ def add_robustness(path: Path, rows: list[dict]) -> None:
             rows.append(row("D1 robustness", name, "normalized_mse", v["mean_nmse"], v["ci95"], v["n_subjects"], h))
 
 
+def add_encoder(path: Path, rows: list[dict]) -> None:
+    d = json.loads(path.read_text(encoding="utf-8"))
+    for h, block in d["horizons"].items():
+        for name, v in block.items():
+            if isinstance(v, dict):
+                rows.append(row("D1 encoder ablation", name, "normalized_mse", v["mean_nmse"], v["ci95"], v["n_subjects"], h))
+
+
+def add_structured(path: Path, rows: list[dict]) -> None:
+    d = json.loads(path.read_text(encoding="utf-8"))
+    for h, block in d["horizons"].items():
+        for name, v in block.items():
+            rows.append(row("D1 structured loss", name, "normalized_mse", v["mean_nmse"], v["ci95"], v["n_subjects"], h))
+
+
 def add_synthetic(path: Path, rows: list[dict]) -> None:
     d = json.loads(path.read_text(encoding="utf-8"))
     for kind in ("linear", "switching", "markov"):
@@ -96,6 +111,8 @@ def main() -> None:
         ("eeg_sufficiency_controls.json", add_controls),
         ("eeg_csp_results.json", add_csp),
         ("eeg_robustness_results.json", add_robustness),
+        ("eeg_encoder_ablation.json", add_encoder),
+        ("eeg_structured_dropout.json", add_structured),
         ("synthetic_context_results.json", add_synthetic),
     ):
         path = raw / name
