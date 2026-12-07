@@ -149,6 +149,17 @@ def add_alignment(path: Path, rows: list[dict]) -> None:
     rows.append(row("D1 alignment", "ea_minus_frozen", "balanced_accuracy_difference", v["mean"], v["ci95"], v["n_subjects"], "cross-subject"))
 
 
+def add_bundle(path: Path, rows: list[dict]) -> None:
+    d = json.loads(path.read_text(encoding="utf-8"))
+    for kind, seeds in d.items():
+        for model in ("pca_ridge", "mlp_pred", "sup_mlp", "bundle_g0.9", "bundle_g0.5"):
+            for metric in ("latent_r2", "behaviour_r2"):
+                vals = [seeds[s][model][metric] for s in seeds if metric in seeds[s].get(model, {})]
+                if not vals:
+                    continue
+                rows.append(row("synthetic bundle probe", f"{kind}_{model}", metric, float(np.mean(vals)), [float(np.min(vals)), float(np.max(vals))], 3, "3 seeds, range shown"))
+
+
 def add_synthetic(path: Path, rows: list[dict]) -> None:
     d = json.loads(path.read_text(encoding="utf-8"))
     for kind in ("linear", "switching", "markov"):
@@ -189,6 +200,7 @@ def main() -> None:
         ("eeg_v3_effect_estimate.json", add_v3),
         ("eeg_probabilistic_metrics.json", add_probabilistic),
         ("eeg_alignment.json", add_alignment),
+        ("synthetic_bundle_net_probe.json", add_bundle),
         ("synthetic_context_results.json", add_synthetic),
     ):
         path = raw / name
