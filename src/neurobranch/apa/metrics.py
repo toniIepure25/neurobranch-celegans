@@ -31,6 +31,51 @@ def _correlation_summary(values):
     }
 
 
+def trial_hierarchical_pearson(sessions):
+    """Reduce per-neuron Pearson over trials, then over equally weighted sessions.
+
+    Each session contains (prediction, target, optional Boolean mask) trials.
+    Trial arrays are [horizon, channel] and may vary in length and channel count.
+    Undefined correlations are omitted at each level and counted explicitly.
+    """
+    session_values = []
+    counts = {"neurons_defined": 0, "neurons_total": 0, "trials_defined": 0, "trials_total": 0}
+    for trials in sessions:
+        trial_values = []
+        for prediction, target, mask in trials:
+            p, y = np.asarray(prediction, float), np.asarray(target, float)
+            if p.ndim != 2 or p.shape != y.shape or not p.size:
+                raise ValueError("trial must have matching, nonempty [horizon, channel] arrays")
+            valid = np.ones_like(y, dtype=bool) if mask is None else np.asarray(mask)
+            if valid.shape != y.shape or valid.dtype != np.dtype(bool):
+                raise ValueError("trial mask must be Boolean with the same shape as its target")
+            if not np.isfinite(p[valid]).all() or not np.isfinite(y[valid]).all():
+                raise ValueError("nonfinite values in observed trial coordinates")
+            neuron_values = []
+            for neuron in range(y.shape[1]):
+                included = valid[:, neuron]
+                if included.sum() < 2:
+                    continue
+                value = _correlation(p[included, neuron], y[included, neuron], axis=0)
+                if np.isfinite(value):
+                    neuron_values.append(value)
+            counts["neurons_defined"] += len(neuron_values)
+            counts["neurons_total"] += y.shape[1]
+            counts["trials_total"] += 1
+            if neuron_values:
+                trial_values.append(float(np.mean(neuron_values)))
+        counts["trials_defined"] += len(trial_values)
+        session_values.append(float(np.mean(trial_values)) if trial_values else None)
+    defined = [value for value in session_values if value is not None]
+    return {
+        "pearson": float(np.mean(defined)) if defined else None,
+        "per_session": session_values,
+        "sessions_defined": len(defined),
+        "sessions_total": len(session_values),
+        **counts,
+    }
+
+
 def point_panel(spec: EvaluationSpec, prediction, target, persistence):
     """Score complete matched arrays ordered as origin × horizon × channel."""
     p, y, ref = (np.asarray(a, dtype=float) for a in (prediction, target, persistence))
